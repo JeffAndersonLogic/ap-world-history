@@ -96,7 +96,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
       "kind": "key-tag",
       "eyebrow": "I · The Keys at Her Waist",
       "title": "She locked the door because she was coming back.",
-      "kc": "Unit 8: Learning Objectives G and H",
+      "kc": "Unit 8: Learning Objective G",
       "template": {
         "key": "house",
         "whose": "A grandmother's house keys",
@@ -246,7 +246,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
       "kind": "branch-tree",
       "eyebrow": "II · The Key to the Country · Cambodia",
       "title": "One French colony becomes several states.",
-      "footer": "Cambodia was free in **November 1953**. Millions did not flee across its border that year, as they had in Punjab. A new line does **not always** make refugees.",
+      "footer": "A new border does **not always** make refugees. Nobody fled by the million here in 1953.",
       "kc": "KC-6.2.III.A.i",
       "template": {
         "claimLabel": "Before",
@@ -268,7 +268,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           },
           {
             "label": "Vietnam",
-            "note": "Gets the land around the mouth of the Mekong in 1949; Cambodia claimed it too",
+            "note": "Gets land in 1949 that Cambodia claimed too",
             "items": [
               "Divided in 1954 (8.5)"
             ]
@@ -394,7 +394,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           {
             "label": "Iraq",
             "key": true,
-            "text": "A law of 1950: leave, and **give up your citizenship**. In 1951 their property was **frozen**. About 120,000 left."
+            "text": "Leave, and **give up your citizenship**. In 1951 their property was frozen. About 120,000 left."
           },
           {
             "label": "At first",
@@ -527,7 +527,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
     {
       "kind": "promise-check",
       "eyebrow": "IV · The Key to the Economy · Tanzania",
-      "title": "Tanzania: \"Independence means self-reliance.\"",
+      "title": "Tanzania tried to do it alone.",
       "kc": "KC-6.3.I.C",
       "template": {
         "promise": {
@@ -592,7 +592,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
         "continued": {
           "tag": "Kept going",
           "items": [
-            "Tea is still **44 percent** of what the country earns abroad (1976)",
+            "Tea is still 44 percent of what the country earns abroad (1976)",
             "Buyers in other countries still set the price"
           ]
         }
@@ -666,7 +666,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
       "kind": "argument-test",
       "eyebrow": "VI · Whose Argument Holds?",
       "title": "Did new countries get all the keys? Test it with Egypt.",
-      "kc": "Unit 8: Learning Objectives G and H",
+      "kc": "Unit 8: Learning Objective H",
       "template": {
         "claim": "A new state looks independent. \"In reality its economic system and thus its political policy is directed **from outside**.\"",
         "by": "Kwame Nkrumah, leader of Ghana, Neo-Colonialism, 1965. The first sentence is our short version.",
@@ -696,7 +696,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
       "kind": "key-ring",
       "eyebrow": "VII · Put It Together · Retell It",
       "title": "Four keys. Who held them, who holds them, what kept going?",
-      "kc": "Unit 8: Learning Objectives G and H",
+      "kc": "Unit 8: Learning Objective G",
       "template": {
         "heads": [
           "Before",
@@ -740,7 +740,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
       "eyebrow": "VII · Put It Together · Test an Argument",
       "title": "A fact does nothing to an argument until you say why.",
       "footer": "Good linking words: **shows that**, **even though**, **only partly**. Use this in the Skill Builder.",
-      "kc": "Unit 8: Learning Objectives G and H",
+      "kc": "Unit 8: Learning Objective H",
       "template": {
         "largeLabels": true,
         "frame": "{{the fact}} {{supports, modifies or refutes}} the argument that {{the claim, in your own words}}, because {{what the fact shows about the claim}}.",
@@ -781,7 +781,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
       "eyebrow": "",
       "title": "New lines. New owners. Old ties. Who holds the keys?",
       "subtitle": "Next, Topic 8.7: governments changed. But inside new countries and old ones, many people still had no say. What do you do about a power that will not listen?",
-      "kc": "Unit 8: Learning Objectives G and H",
+      "kc": "Unit 8: Learning Objective H",
       "template": {
         "visual": {
           "url": "../assets/images/commons/collectie-tropenmuseum-de-voorzitter-van-hondogo-begroet-een-bezoeker-b573a5.jpg",

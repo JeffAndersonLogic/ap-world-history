@@ -1740,7 +1740,7 @@ function stateLevers(s){
   const t=s.template||{},L=arr(t.levers).slice(0,6),n=Math.max(1,L.length);
   const levers=L.map(l=>{
     const p=Math.max(0,Math.min(1,num(l.pull,1)));
-    return `<div class="bht-sl-lv${l.key?' key':''}"><div class="nm"><b>${esc(l.name)}</b>${l.year?`<em>${esc(l.year)}</em>`:''}</div><div class="slot"><i class="rail"></i><i class="hd" style="top:calc(${Math.round(4+p*96)}*var(--u))"></i><span class="on">${esc(t.onLabel||'On')}</span><span class="off">${esc(t.offLabel||'Off')}</span></div><div class="tx"><span>${esc(t.tookLabel||'Took')}</span><p>${rich(l.took)}</p>${l.from?`<span>${esc(t.fromLabel||'From')}</span><p>${rich(l.from)}</p>`:''}</div></div>`;
+    return `<div class="bht-sl-lv${l.key?' key':''}"><div class="nm"><b>${esc(l.name)}</b>${l.year?`<em>${esc(l.year)}</em>`:''}</div><div class="slot"><i class="track"></i><i class="hd" style="top:calc(${Math.round(4+p*96)}*var(--u))"></i><span class="on">${esc(t.onLabel||'On')}</span><span class="off">${esc(t.offLabel||'Off')}</span></div><div class="tx"><span>${esc(t.tookLabel||'Took')}</span><p>${rich(l.took)}</p>${l.from?`<span>${esc(t.fromLabel||'From')}</span><p>${rich(l.from)}</p>`:''}</div></div>`;
   }).join('');
   const plate=t.plate?`<div class="bht-sl-plate"><i></i><b>${esc(t.plate)}</b><i></i></div>`:'';
   return board('state-levers','dark',pad(head(s)+grow(`<div class="bht-sl">${plate}<div class="bht-sl-row" style="grid-template-columns:repeat(${n},minmax(0,1fr))">${levers}</div></div>`)+foot(s.footer),'tight'));
@@ -4233,7 +4233,7 @@ a.bht-lp-mod:hover,a.bht-lp-mod:focus-visible{background:rgba(201,164,106,.16);o
 .bht-sl-lv .nm b{font:800 18u/1.15 'Cinzel',Georgia,serif;color:var(--head)}
 .bht-sl-lv .nm em{font:800 12.5u/1 'Montserrat',Helvetica,sans-serif;font-style:normal;letter-spacing:.1em;color:#101213;background:var(--acc);border-radius:999u;padding:3u 9u}
 .bht-sl-lv .slot{position:relative;width:64u;height:132u}
-.bht-sl-lv .rail{position:absolute;left:26u;top:0;width:12u;height:132u;border-radius:6u;background:#050606;box-shadow:inset 0 2u 4u rgba(0,0,0,.9),0 0 0 2u #3a4042}
+.bht-sl-lv .track{position:absolute;left:26u;top:0;width:12u;height:132u;border-radius:6u;background:#050606;box-shadow:inset 0 2u 4u rgba(0,0,0,.9),0 0 0 2u #3a4042}
 .bht-sl-lv .hd{position:absolute;left:8u;width:48u;height:28u;border-radius:8u;background:linear-gradient(180deg,#f0d49c,#b08a4f);box-shadow:0 4u 8u rgba(0,0,0,.6)}
 .bht-sl-lv.key .hd{background:linear-gradient(180deg,#f4ab98,#c4553c)}
 .bht-sl-lv .slot span{position:absolute;right:-30u;font:800 9.5u/1 'Montserrat',Helvetica,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#7e8789}

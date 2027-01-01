@@ -53,9 +53,9 @@ module.exports = {
           heading: 'Two tellings',
           blocks: [
             { p: `The writer Ritu Menon has told the story of her grandmother more than once. In ${n(2017)}, in a newspaper, she wrote that her grandmother had been told to leave Lahore and had refused. The city, she believed, would surely go to India. Only after the rioting began, and it became clear that it might not, did she go. She "locked up her house, tucked her keys into her waist and walked out."` },
-            { p: `In another essay the keys do not go with her. She leaves behind a year's supply of grain, jars of pickles, all her clothes, "and her house keys, with a neighbour, saying she'd return soon."` },
+            { p: `In another essay the keys do not go with her. She leaves behind a year's supply of grain, jars of pickles, all her clothes, and, with a neighbor, "her house keys." She says that she will "return soon."` },
             { p: `Which is right? Perhaps both are. She may have had the keys at her waist as she walked out, and handed them over at a neighbor's door. We cannot tell. Menon was not there. She is telling what her family told her. But look at what stays the same in both. She packed for a short time away, and she thought that she would be back.` },
-            { note: { kind: 'howknow', label: 'Reading a memory', html: `When two tellings of one story differ, do not throw both away. List what changes and what does not. The part that does not change is often the part that mattered most to the family.` } }
+            { note: { kind: 'howknow', label: 'How we know', html: `When two tellings of one story differ, do not throw both away. List what changes and what does not. The part that does not change is often the part that mattered most to the family.` } }
           ]
         },
         {
@@ -180,7 +180,7 @@ module.exports = {
             { p: `In the new place the villages kept their old names. A number was added to each one.` },
             { p: `For some years afterward the tops of the minarets and the palm trees stood out above the water. Then they fell.` },
             { p: `The dam did a great deal of good. It held back floods, carried Egypt through dry years and brought electric light to villages that had never had it. Both things are true, and the people who got the light were mostly not the people who lost the houses.` },
-            { note: { kind: 'howknow', label: 'A question to carry with you', html: `When an empire moved people to make room for its plans, we call it colonial rule. What should we call it when a new country does the same thing to its own citizens?` } }
+            { p: `One question to carry with you. When an empire moved people to make room for its plans, we call it colonial rule. What should we call it when a new country does the same thing to its own citizens?` }
           ]
         }
       ],

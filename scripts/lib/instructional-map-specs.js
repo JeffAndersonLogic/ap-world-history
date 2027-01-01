@@ -2059,7 +2059,10 @@ module.exports = [
     subtitle: 'New borders, new owners and old ties, 1947 to 1975',
     outlines: 'countries',
     highlights: [
-      { zone: [77, 22, 12, 12], countries: ['India', 'Pakistan', 'Bangladesh'], label: '', tone: 'gold' },
+      // Drawn one by one, so that the lines of 1947 show between them.
+      { zone: [79, 22, 8, 10], countries: ['India'], label: '', tone: 'gold' },
+      { zone: [69, 30, 6, 6], countries: ['Pakistan'], label: '', tone: 'sky' },
+      { zone: [90, 24, 2, 2], countries: ['Bangladesh'], label: '', tone: 'sky' },
       { zone: [35, 31.5, 1, 1], countries: ['Israel', 'Palestine'], label: '', tone: 'gold' },
       { zone: [105, 12.5, 3, 3], countries: ['Cambodia'], label: '', tone: 'gold' },
       { zone: [30, 27, 4, 4], countries: ['Egypt'], label: '', tone: 'sage' },
@@ -2083,11 +2086,12 @@ module.exports = [
     ],
     legend: [
       { kind: 'area', tone: 'gold', text: 'A new border made a new state' },
+      { kind: 'area', tone: 'sky', text: 'Pakistan, in two parts, cut out of British India in 1947' },
       { kind: 'area', tone: 'sage', text: 'The government took charge of the economy' },
       { kind: 'flow', step: 1, tone: 'plum', text: 'South Asians to Britain' },
       { kind: 'flow', step: 2, tone: 'plum', text: 'Algerians to France' },
       { kind: 'flow', step: 3, tone: 'plum', text: 'Filipinos to the United States' }
     ],
-    note: 'Drawn from modern outlines, not the borders of the time. Arrows join two places; they are not routes. Arrow 3 crosses the Pacific: the right edge and the left edge are the same ocean. India\'s government took charge of its banks too, in 1969.'
+    note: 'Drawn from modern outlines. Pakistan had two parts until 1971; the eastern one is now Bangladesh. Arrows are not routes; arrow 3 runs off the right edge and in from the left. India\'s government also took charge of banks, in 1969.'
   }
 ];

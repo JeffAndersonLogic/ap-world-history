@@ -31,7 +31,8 @@ const N = 'KC-6.2.III.A.i';
 const D = 'KC-6.2.III.A.ii';
 const E = 'KC-6.3.I.C';
 const M = 'KC-6.2.III.B';
-const LO = 'Unit 8: Learning Objectives G and H';
+const G = 'Unit 8: Learning Objective G';
+const H = 'Unit 8: Learning Objective H';
 const LESSON = '../unit-8/lesson-8-6-newly-independent-states.html#modules';
 
 window.BEHISTORICAL_TEACHING = {
@@ -68,7 +69,7 @@ window.BEHISTORICAL_TEACHING = {
   outline: {
     required: ['02 First & 10', '05 Skill Builder', '06 Checkpoint 1', '10 Checkpoint 2'],
     sections: [
-      { label: 'I', title: 'The keys at her waist', kc: LO, points: [
+      { label: 'I', title: 'The keys at her waist', kc: G, points: [
         'Lahore, August 1947: a house is locked',
         'The question: who holds the keys now?'
       ] },
@@ -92,11 +93,11 @@ window.BEHISTORICAL_TEACHING = {
         'South Asians to Britain, Algerians to France, Filipinos to the United States',
         'What traveled both ways'
       ] },
-      { label: 'VI', title: 'Whose argument holds?', kc: LO, points: [
+      { label: 'VI', title: 'Whose argument holds?', kc: H, points: [
         'Nkrumah: run from outside',
         'Support, modify, refute'
       ] },
-      { label: 'VII', title: 'Put it together', kc: LO, points: [
+      { label: 'VII', title: 'Put it together', kc: G, points: [
         'Retell it: the key ring',
         'Use a fact to test an argument'
       ] }
@@ -265,7 +266,7 @@ window.BEHISTORICAL_TEACHING = {
       }
     },
     {
-      phase: 'keyLahore', kind: 'key-tag', eyebrow: 'I · The Keys at Her Waist', kc: LO,
+      phase: 'keyLahore', kind: 'key-tag', eyebrow: 'I · The Keys at Her Waist', kc: G,
       title: 'She locked the door because she was coming back.',
       template: {
         key: 'house', whose: 'A grandmother\'s house keys', place: 'Lahore, British India', when: 'August 1947',
@@ -280,7 +281,7 @@ window.BEHISTORICAL_TEACHING = {
       },
       notes: {
         minutes: 2,
-        keys: ['Tell it, do not read it', 'She did not know which country she was in', 'Locked, not sold: she expected to return', 'Told twice: keys at her waist, or left with a neighbor'],
+        keys: ['Tell it, do not read it', 'She did not know which country she was in', 'Locked, not sold: she expected to return', 'The keys: told two ways'],
         land: [
           'The account is by Ritu Menon, a writer and publisher in India, in the Daily Star of Dhaka, 24 August 2017. She says that her grandmother lived the rest of her life moving between her sons\' homes.',
           'Menon has told it more than once. In a later essay her grandmother leaves the keys with a neighbor, saying that she will return soon. Family stories change as they are retold. What does not change is that she expected to come back. Tell students this: it is good practice with a source.'
@@ -366,7 +367,7 @@ window.BEHISTORICAL_TEACHING = {
       },
       notes: {
         minutes: 1,
-        keys: ['Gurney: the top British official in Jerusalem after the High Commissioner', 'A story told later: say so', 'Compare New Delhi, August 1947'],
+        keys: ['Gurney: chief secretary', 'A story told later: say so', 'Compare New Delhi, August 1947'],
         land: [
           'The exchange is printed by the historian Avi Shlaim, in the Journal of Palestine Studies in 1987. He took it from another writer, so call it a story that is told, not a recording.',
           'Sir Henry Gurney was the chief secretary of the British government in Palestine.'
@@ -378,13 +379,13 @@ window.BEHISTORICAL_TEACHING = {
     {
       phase: 'cambodia', kind: 'branch-tree', eyebrow: 'II · The Key to the Country · Cambodia', kc: N,
       title: 'One French colony becomes several states.',
-      footer: 'Cambodia was free in **November 1953**. Millions did not flee across its border that year, as they had in Punjab. A new line does **not always** make refugees.',
+      footer: 'A new border does **not always** make refugees. Nobody fled by the million here in 1953.',
       template: {
         claimLabel: 'Before', claim: '**French Indochina**: one colony, ruled as a group.',
         branches: [
           { label: 'Cambodia', note: 'King Sihanouk demands full independence and wins it in 1953', items: ['Inside French-drawn lines'] },
           { label: 'Laos', note: 'Independent by 1954', items: ['Inside French-drawn lines'] },
-          { label: 'Vietnam', note: 'Gets the land around the mouth of the Mekong in 1949; Cambodia claimed it too', items: ['Divided in 1954 (8.5)'] }
+          { label: 'Vietnam', note: 'Gets land in 1949 that Cambodia claimed too', items: ['Divided in 1954 (8.5)'] }
         ]
       },
       notes: {
@@ -488,7 +489,7 @@ window.BEHISTORICAL_TEACHING = {
         steps: [
           { label: 'Europe', text: 'Many had **survived the Holocaust** and had no home to go back to.' },
           { label: 'Arab lands', text: 'Life had become **dangerous** for Jews in Iraq, Yemen, Egypt and other countries.' },
-          { label: 'Iraq', key: true, text: 'A law of 1950: leave, and **give up your citizenship**. In 1951 their property was **frozen**. About 120,000 left.' },
+          { label: 'Iraq', key: true, text: 'Leave, and **give up your citizenship**. In 1951 their property was frozen. About 120,000 left.' },
           { label: 'At first', text: 'Many newcomers lived for years in camps of **tents and huts**.' }
         ]
       },
@@ -587,7 +588,7 @@ window.BEHISTORICAL_TEACHING = {
     },
     {
       phase: 'tanzania', kind: 'promise-check', eyebrow: 'IV · The Key to the Economy · Tanzania', kc: E,
-      title: 'Tanzania: "Independence means self-reliance."',
+      title: 'Tanzania tried to do it alone.',
       template: {
         promise: { label: 'The promise', quoted: true, text: 'Independence means self-reliance. Independence cannot be real if a nation depends upon gifts and loans from another for its development.', who: 'The Arusha Declaration, Julius Nyerere\'s party', when: 'February 1967' },
         rows: [
@@ -619,7 +620,7 @@ window.BEHISTORICAL_TEACHING = {
         date: '1975',
         before: { tag: 'Before', items: ['Many big tea estates belong to British companies', 'Profits can leave the country'] },
         after: { tag: 'After', items: ['The government owns the estates', 'Decisions are made in Colombo, the capital'] },
-        continued: { tag: 'Kept going', items: ['Tea is still **44 percent** of what the country earns abroad (1976)', 'Buyers in other countries still set the price'] }
+        continued: { tag: 'Kept going', items: ['Tea is still 44 percent of what the country earns abroad (1976)', 'Buyers in other countries still set the price'] }
       },
       notes: {
         minutes: 2,
@@ -682,7 +683,7 @@ window.BEHISTORICAL_TEACHING = {
       }
     },
     {
-      phase: 'argument', kind: 'argument-test', eyebrow: 'VI · Whose Argument Holds?', kc: LO,
+      phase: 'argument', kind: 'argument-test', eyebrow: 'VI · Whose Argument Holds?', kc: H,
       title: 'Did new countries get all the keys? Test it with Egypt.',
       template: {
         claim: 'A new state looks independent. "In reality its economic system and thus its political policy is directed **from outside**."',
@@ -707,7 +708,7 @@ window.BEHISTORICAL_TEACHING = {
       }
     },
     {
-      phase: 'retell', kind: 'key-ring', eyebrow: 'VII · Put It Together · Retell It', kc: LO, retelling: true,
+      phase: 'retell', kind: 'key-ring', eyebrow: 'VII · Put It Together · Retell It', kc: G, retelling: true,
       title: 'Four keys. Who held them, who holds them, what kept going?',
       template: {
         heads: ['Before', 'After', 'Kept going'],
@@ -730,7 +731,7 @@ window.BEHISTORICAL_TEACHING = {
       }
     },
     {
-      phase: 'frame', kind: 'sentence-frame', eyebrow: 'VII · Put It Together · Test an Argument', kc: LO,
+      phase: 'frame', kind: 'sentence-frame', eyebrow: 'VII · Put It Together · Test an Argument', kc: H,
       title: 'A fact does nothing to an argument until you say why.',
       footer: 'Good linking words: **shows that**, **even though**, **only partly**. Use this in the Skill Builder.',
       template: {
@@ -775,7 +776,7 @@ window.BEHISTORICAL_TEACHING = {
       }
     },
     {
-      phase: 'close', kind: 'frame-subtitle', kc: LO,
+      phase: 'close', kind: 'frame-subtitle', kc: H,
       title: 'New lines. New owners. Old ties. Who holds the keys?',
       subtitle: 'Next, Topic 8.7: governments changed. But inside new countries and old ones, many people still had no say. What do you do about a power that will not listen?',
       notes: {
