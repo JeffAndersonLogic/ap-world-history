@@ -63,5 +63,10 @@ NARROWED, REMOVED or NEEDS JEFF.
 | 55 | Vouchers needed from 1 July 1962 | BeInTheRoom | Hansard, 1964 | VERIFIED |
 | 56 | Old Mirpur comes up when the water is low; "Every year I visit this place" | BeInTheRoom record | Shaukat, *The Friday Times*, 26 January 2018, read in full | VERIFIED |
 | 57 | The 1952 page: many out of work, the dirtiest jobs, paid less for the same work; the union won equal pay on that site | Evidence Lab | *Regards*, 15 February 1952, caption read in French | VERIFIED |
+| 58 | Ritu Menon's aunt lived in an "abandoned haveli" on Curzon Road, Delhi; her grandmother "no longer had control of her life"; "earn your own money" | Deep reading | *Scroll* excerpt, read in full. Menon does not say who had left the house, and the page says so | VERIFIED |
+| 59 | Farhud, June 1941: more than a hundred Jews killed | Deep reading | Official inquiry 128 (or 110 of all faiths); US Holocaust Memorial Museum 150 to 180; higher estimates exist | NARROWED |
+| 60 | Deir Yassin: about a hundred people killed | Deep reading | Historians: 100 to 120. The attack was by the Irgun and Lehi, with some help from the Haganah; the page says "Jewish fighters" | NARROWED |
+| 61 | A hotel close by was blown up in early January 1948 | Deep reading | Semiramis Hotel, Qatamon, 5 January 1948; the Haganah accepted responsibility | VERIFIED |
+| 62 | Egypt and Sudan agreed on the flooding in 1959 | Deep reading | Nile Waters Agreement, 8 November 1959 | VERIFIED |
 
 ## Review findings

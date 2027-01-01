@@ -199,7 +199,7 @@
     "title": "A Camp for New Arrivals, 1950",
     "label": "Photograph · Israel",
     "alt": "A black-and-white photograph of several large dark tents on stony ground, with a line of white rocks beside a path. A woman and a child stand with their backs to the camera, looking at the tents.",
-    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ma%27abara_(997008136928205171.jpg",
+    "url": "../assets/images/commons/ma-abara-997008136928205171-78289d.jpg",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ma'abara_(997008136928205171.jpg",
     "caption": "A ma'abara, a camp for Jewish immigrants to Israel, in the summer of 1950. Almost 700,000 came between 1948 and 1951, from Europe and from Arab countries. The record does not say where these people came from. Photograph by Benno Rothenberg, National Library of Israel, CC BY 4.0.",
     "prompt": "NOTICE the ground, the tents and the stones along the path. Who might have put the stones there, and why? INFER what the new state could offer these people in 1950 and what it could not yet. Put this card beside another card about people who moved. What is alike, and what is different?"
@@ -216,7 +216,7 @@
   {
     "title": "A Ujamaa Village, 1976",
     "label": "Photograph · Hondogo, Tanzania",
-    "alt": "HONDOGO_ALT",
+    "alt": "A black-and-white photograph of a village on a grassy slope. Houses with thick straw roofs stand in rows. Between them the ground has been cleared. Tall grass and a palm leaf are in front.",
     "url": "../assets/images/commons/collectie-tropenmuseum-zicht-op-het-ujamaa-dorp-hondogo-tmnr-20014585-937dd5.jpg",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:COLLECTIE_TROPENMUSEUM_Zicht_op_het_Ujamaa_dorp_Hondogo_TMnr_20014585.jpg",
     "caption": "Ujamaa is a Swahili word for \"familyhood.\" It was the name of the plan to bring farm families together in shared villages. By 1976 millions of people had been moved, and many had not been given a choice. This picture belongs to the National Museum of World Cultures in the Netherlands, CC BY-SA 3.0. The photographer is not recorded.",

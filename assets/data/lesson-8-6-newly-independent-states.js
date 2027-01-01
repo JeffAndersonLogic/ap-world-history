@@ -259,7 +259,7 @@ window.BEHISTORICAL_LESSON = {
         image: {
           title: "What the lake covered",
           caption: "A Nubian village on Heisa, an island near Aswan, photographed in 2018. It is one of the few old Nubian villages in Egypt that were not flooded. Photograph by Sherief H. Hassan, CC BY-SA 4.0.",
-          url: "https://commons.wikimedia.org/wiki/Special:FilePath/Heisa_Island_Aswan_3.jpg",
+          url: "../assets/images/commons/heisa-island-aswan-3-8074d0.jpg",
           sourceUrl: "https://commons.wikimedia.org/wiki/File:Heisa_Island_Aswan_3.jpg"
         }
       }
@@ -283,8 +283,8 @@ window.BEHISTORICAL_LESSON = {
   },
 
   deepReading: {
-    title: "Three Keys and a Stamp",
-    desc: "A longer companion to the First & 10. Follow three real keys, from Lahore, Jerusalem and a village on the Nile, and the stamp on a paper in Baghdad that meant a family could leave and never come back. Who locked the door, who opened it next, and what do people do with a key that fits nothing? Optional, for students who want to know more.",
+    title: "Three Keys and a One-Way Ticket",
+    desc: "A longer companion to the First & 10. Follow four families out of four front doors: Lahore in 1947, Jerusalem in 1948, Baghdad in 1951 and a Nubian village in 1964. What did they take, who had the house afterward, and what do people do with a key that no longer opens anything? Optional, for students who want to know more.",
     url: "deep-reading-topic-8-6-newly-independent-states.html"
   },
 
