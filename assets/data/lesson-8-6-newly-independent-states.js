@@ -223,7 +223,7 @@ window.BEHISTORICAL_LESSON = {
           "The **metropole** is the country that ruled an empire. After independence, people from the old colonies kept moving to its big cities.",
           "**South Asians to Britain.** A law of 1948 let people from the empire and the former colonies live and work in Britain. A law of 1962 let fewer in. By 1971 about 450,000 people born in India or Pakistan lived in England and Wales.",
           "**Algerians to France.** Algeria fought France for more than seven years. Yet the number of Algerians in France grew from about 211,000 in 1954 to about 710,000 in 1975.",
-          "**Filipinos to the United States.** The United States had ruled the Philippines and opened nursing schools there that taught in English. More than 25,000 Filipino nurses came between 1966 and 1985.",
+          "**Filipinos to the United States.** The United States had ruled the Philippines and opened nursing schools there that taught in English. About 25,000 Filipino nurses came between 1966 and 1985.",
           "What kept going: **remittances** (money sent home) are an economic tie. Language, food, music and faith are cultural ties."
         ],
         image: {
@@ -274,7 +274,7 @@ window.BEHISTORICAL_LESSON = {
     intro: "Colors for two of the keys. Three arrows for the old door.",
     prompt: "Find Lahore and Jerusalem. Lahore sits where two colors meet. What does each color mean, and what happened there in 1947? Next, follow arrow 1 from end to end. Who ruled the place where it starts, before 1947? Now do the same for arrows 2 and 3, and say what the three arrows have in common. Then name one thing about a new border that this map cannot show you.",
     notes: [
-      "**Gold** marks places where a new border made a new state: India in 1947, Israel in 1948 and Cambodia in 1953. **Blue** marks Pakistan, which was cut out of British India in 1947. Israel and the Palestinian territories are very small on this map, under the dot for Jerusalem.",
+      "**Gold** marks places where a new border made a new state: India in 1947, Israel in 1948 and Cambodia in 1953. **Blue** marks Pakistan, which was cut out of British India in 1947. Israel and the Palestinian territories are very small on this map, under the dot for Jerusalem. India and Pakistan both claim Kashmir, in the north. The colors show who runs each part of it today.",
       "**Green** marks places where the government took charge of the economy in today's story: Egypt, Sri Lanka and Tanzania. India's government did too.",
       "**Purple arrows** show three migrations to the country that used to rule. An arrow joins two places. It is not a route.",
       "Pakistan had two parts. The eastern part became a separate country, Bangladesh, in 1971.",

@@ -140,7 +140,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
             "month": "August",
             "day": "16",
             "gap": true,
-            "text": "British leaders are still holding the map."
+            "text": "That evening leaders of both countries see the map. The people do not."
           },
           {
             "month": "August",
@@ -618,7 +618,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           },
           {
             "label": "To the United States",
-            "text": "From the Philippines, to hospitals. More than **25,000** nurses, 1966 to 1985."
+            "text": "From the Philippines, to hospitals. About **25,000** nurses, 1966 to 1985."
           }
         ],
         "visual": {

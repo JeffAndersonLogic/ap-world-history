@@ -1445,7 +1445,7 @@ module.exports = {
           },
           {
             "type": "p",
-            "html": "<strong>Egypt.</strong> Gamal Abdel Nasser wanted to build a giant dam on the Nile River at Aswan, to store water for farms and to make electricity. In July 1956 the United States and Britain took back their offer of money for it. A week later Nasser nationalized the company that ran the Suez Canal. The ships' fees, he said, would pay for the dam. The Soviet Union lent Egypt money and sent engineers. The <span class=\"kt\">Aswan High Dam</span> was finished in 1970, and it soon made about half of Egypt's electricity. But the lake behind it drowned the homeland of about 100,000 Nubian people, in Egypt and in Sudan. In Sudan, before the trains came, some families took the wooden keys out of their front doors, to remember."
+            "html": "<strong>Egypt.</strong> Gamal Abdel Nasser wanted to build a giant dam on the Nile River at Aswan, to store water for farms and to make electricity. In July 1956 the United States and Britain took back their offer of money for it. A week later Nasser nationalized the company that ran the Suez Canal. The ships' fees, he said, would pay for the dam. The Soviet Union lent Egypt money and sent engineers. The <span class=\"kt\">Aswan High Dam</span> was finished in 1970, and it soon made about half of Egypt's electricity. But the lake behind it drowned the homeland of about 100,000 Nubian people, in Egypt and in Sudan. In Sudan, with the train waiting, some families went back and took the wooden keys out of their front doors, to remember."
           },
           {
             "type": "p",
@@ -1484,7 +1484,7 @@ module.exports = {
           },
           {
             "type": "p",
-            "html": "<strong>Filipinos to the United States.</strong> The United States ruled the Philippines until 1946. It had opened nursing schools there that taught in English, in the American way. From 1934 its laws let very few Filipinos settle in America. In 1965 a new American law opened the door again, and American hospitals were short of nurses. Between 1966 and 1985 more than 25,000 Filipino nurses came."
+            "html": "<strong>Filipinos to the United States.</strong> The United States ruled the Philippines until 1946. It had opened nursing schools there that taught in English, in the American way. From 1934 its laws let very few Filipinos settle in America. In 1965 a new American law opened the door again, and American hospitals were short of nurses. Between 1966 and 1985 about 25,000 Filipino nurses came."
           },
           {
             "type": "p",

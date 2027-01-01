@@ -190,7 +190,7 @@
   {
     "title": "On the Road to Lebanon, 1948",
     "label": "Photograph · Galilee",
-    "alt": "A black-and-white photograph of a dry, stony hillside. Women, men and children walk along a dirt road with large bundles on their heads and backs. Behind them is an old car, piled with belongings.",
+    "alt": "A black-and-white photograph of a dry, stony hillside. Women, men and children walk along a dirt road with large bundles on their heads and backs. Beside the road is a wrecked car. Animals loaded with belongings walk behind.",
     "url": "../assets/images/commons/palestinian-refugees-1948-5baa2a.jpg",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Palestinian_refugees_1948.jpg",
     "caption": "Palestinian Arabs leave Galilee for Lebanon in October or November 1948, during the war. Fred Csasznik, who took the picture, was an Israeli photographer. Public domain.",

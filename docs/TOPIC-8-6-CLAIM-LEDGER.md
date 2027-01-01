@@ -48,7 +48,7 @@ NARROWED, REMOVED or NEEDS JEFF.
 | 40 | South Asian men worked night shifts in northern textile mills and sent money home | All | Kalra, *From Textile Mills to Taxi Ranks* (2000) | VERIFIED |
 | 41 | In 1971 about 450,000 people born in India or Pakistan lived in England and Wales | All | Office for National Statistics: 313,000 and 136,000. Some of those born in India were from British families | VERIFIED |
 | 42 | Algerians in France: 211,000 in 1954, 350,000 in 1962, about 710,000 in 1975 | All | Musée de l'histoire de l'immigration, Paris | VERIFIED |
-| 43 | The United States ruled the Philippines until 1946 and opened nursing schools there that taught in English; more than 25,000 Filipino nurses came from 1966 to 1985 | All | Catherine Choy, *Empire of Care* (2003) | VERIFIED |
+| 43 | The United States ruled the Philippines until 1946 and opened nursing schools there that taught in English; about 25,000 Filipino nurses came from 1966 to 1985 | All | Catherine Choy, *Empire of Care* (2003): "at least twenty-five thousand"; another study says nearly 25,000 | VERIFIED |
 | 44 | Nkrumah, 1965: "In reality its economic system and thus its political policy is directed from outside" | All | *Neo-Colonialism*, introduction, text read at marxists.org | VERIFIED |
 | 45 | Ghada Karmi later found the house, with other people living in it | Deck, deep reading | Her memoir describes finding it; her 2015 talk (Mondoweiss) says that an Israeli family lived there when a *New York Times* reporter, living in an apartment built on top, invited her about 2005. The year 1998 was removed: no source read gives it | NARROWED |
 | 46 | Fatima became a refugee too, when her village, al-Maliha, fell | Deck, deep reading | Jerusalem Story's review of the memoir: she "learned that she too became a refugee when al-Maliha fell" | VERIFIED |
@@ -73,6 +73,9 @@ NARROWED, REMOVED or NEEDS JEFF.
 
 | 64 | From 1934 United States law let very few Filipinos settle | First & 10 | Tydings-McDuffie Act, 1934: a quota of 50 a year; raised to 100 in 1946 (immigrationhistory.org) | VERIFIED |
 
+| 65 | Nubians in Wadi Halfa marched against the move on 23 and 24 October 1960; the military government put the town under martial law | Deep reading | *Middle East Record* (1960), as cited in reference accounts; the same dates in several sources. The original was not opened | VERIFIED |
+| 66 | On the evening of 16 August 1947 Indian and Pakistani leaders were shown the awards; they were published on 17 August | Slide 7 | Nehru Archive, minutes of 16 August 1947 (seen in a search summary); reference accounts | VERIFIED |
+
 ## Review findings
 
 ### Pass 1, 2027-01-01: page reviewer (11) and history reviewer (22, two of them the same as the page reviewer's)
@@ -95,3 +98,5 @@ All supported, all fixed.
 ### Pass 2, 2027-01-01: page reviewer (9)
 
 All supported, all fixed: the Arusha question now says who ruled Tanzania; the retelling slide put a change in the "kept going" row and a new line in the "before" row; "the door stayed open" was false for Filipinos from 1934 to 1965 (row 64); Nkrumah said that a state under neo-colonialism *is, in theory*, independent, so the claim now says "may look"; leaders abroad could take away the money, not "stop" the dam; a card in the room gave a range that contradicted itself; the stamp prompt pointed at the wrong caption; "Ceylon" and "Sri Lanka" looked like two countries on slide 15; and the first money order in the room arrived too soon for one branch.
+
+History reviewer, pass 2 (13, two of them already fixed from the page reviewer's list). All supported, all fixed: leaders saw the map on the evening of 16 August (row 66); the Nubians had protested, and Sudan's generals answered with martial law (row 65); the keys were taken while the train waited; "millions" in camps for years became "hundreds of thousands"; only one of Ritu Menon's two tellings has her grandmother packing; the new town was planned, not being built, in January 1963; "about 25,000" nurses; neighbors began to leave Qatamon in January; Baruch Meiri spoke to a news agency, and delivered newspapers; the car in the Galilee photograph is a wreck. Two uncertain points were also taken: the map's notes now say that Kashmir is claimed by both countries, and the model answer no longer lists the two-day secret as a settled cause.

@@ -300,7 +300,7 @@ window.BEHISTORICAL_TEACHING = {
           { month: 'July 1947', day: '8', text: '**Cyril Radcliffe**, a British lawyer, arrives. He has never been to India.' },
           { month: 'August', day: '12', text: 'After about **five weeks**, the line through Punjab is ready.' },
           { month: 'August', day: '15', gap: true, text: 'Independence Day. Flags, crowds, speeches.' },
-          { month: 'August', day: '16', gap: true, text: 'British leaders are still holding the map.' },
+          { month: 'August', day: '16', gap: true, text: 'That evening leaders of both countries see the map. The people do not.' },
           { month: 'August', day: '17', key: true, text: 'The line is **announced**. Many have already fled. Now millions do.' }
         ],
         notes: [
@@ -319,7 +319,7 @@ window.BEHISTORICAL_TEACHING = {
           'The eastern half of Pakistan became a new country, Bangladesh, in 1971.'
         ],
         ask: 'Who held the key to the country on 16 August?',
-        listenFor: 'The new governments had the power. But the British still held the map, and the people did not know whose laws they were under.',
+        listenFor: 'The new governments had the power, and that evening their leaders were shown the line. Ordinary people still did not know whose laws they were under.',
         ap: 'KC-6.2.III.A.i: "The redrawing of political boundaries after the withdrawal of former colonial authorities led to the creation of new states."'
       }
     },
@@ -644,7 +644,7 @@ window.BEHISTORICAL_TEACHING = {
         steps: [
           { label: 'To Britain', text: 'From India and Pakistan, to mills, buses and hospitals. About **450,000** by 1971.' },
           { label: 'To France', key: true, text: 'From Algeria, to car plants and building sites. **211,000** in 1954. **710,000** in 1975.' },
-          { label: 'To the United States', text: 'From the Philippines, to hospitals. More than **25,000** nurses, 1966 to 1985.' }
+          { label: 'To the United States', text: 'From the Philippines, to hospitals. About **25,000** nurses, 1966 to 1985.' }
         ]
       },
       notes: {
