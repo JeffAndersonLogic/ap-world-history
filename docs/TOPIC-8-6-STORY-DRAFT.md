@@ -90,13 +90,13 @@ Independence is usually told as a story about flags. This is a story about keys.
 
 *Egypt.* **Gamal Abdel Nasser** wanted a giant dam at Aswan, to store the Nile's water and make electricity. In July 1956 the United States and Britain took back their offer of money for it. A week later he nationalized the company that ran the Suez Canal, owned mostly by French investors and the British government. Its fees, he said, would build the dam. The Soviet Union lent money and sent engineers. By 1970 the dam was finished, and it soon made about half of Egypt's electricity. The lake behind it also drowned the home of about 100,000 Nubians, in Egypt and Sudan. In Sudan some families went back from the waiting train and took the wooden keys out of their front doors, to remember.
 
-*India.* In July 1969 Prime Minister **Indira Gandhi** took over the 14 largest private banks. Their owners were Indian, not British. But the banks lent mostly to big business in the cities, and hardly any had an office in a village. The government made them open branches in the countryside: from about 1,800 in 1969 to about 35,000 by 1991.
+*India.* In July 1969 Prime Minister **Indira Gandhi** took over the 14 largest Indian-owned private banks, and left foreign banks alone. The Indian banks had lent mostly to big business in the cities, and hardly any had an office in a village. The government made them open branches in the countryside: from about 1,800 in 1969 to about 35,000 by 1991.
 
 *Ceylon, now Sri Lanka.* In 1960 **Sirimavo Bandaranaike** became the first woman in the world to be elected prime minister. Her government set up a state oil company and took over property of American and British ones. The United States cut off aid. In 1975 her government took over the big tea estates, many of them British-owned.
 
 *Tanzania.* In February 1967 President **Julius Nyerere** published the Arusha Declaration. "Independence means self-reliance," it says. The government took over the banks. It also asked farm families to move into new villages with shared fields, schools and clinics. Few did. From 1973 the government made them, and millions were moved, some by force.
 
-Did it work? Villages in Tanzania got schools, and by the early 1980s the country had one of the highest rates of reading in Africa. Its economy grew more slowly than that of its neighbor Kenya. The results were mixed everywhere.
+Did it work? Villages in Tanzania got schools, and by 1981, by the government's own count, about four adults in five could read. Its economy grew more slowly than that of its neighbor Kenya. The results were mixed everywhere.
 
 **V. The door to the old ruler's city (KC-6.2.III.B).** One door stayed open, at least for a while. The **metropole** is the country that had ruled an empire, and its big cities.
 

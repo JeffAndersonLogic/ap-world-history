@@ -1431,7 +1431,7 @@ module.exports = {
         ],
         "callout": {
           "label": "AP Thinking, Continuity and Change",
-          "raw": "<p><strong>One cause, two directions.</strong> Count the groups of people who had to move in this section. If you can name only one, read it again. A strong answer shows who left, who came, and why the line had something to do with both.</p>"
+          "raw": "<p><strong>More than one direction.</strong> Count the groups of people who had to move in this section. If you can name only one, read it again. A strong answer shows who left, who came, and the reason for each. In Punjab one line pushed people both ways. In 1948 each group had its own reasons.</p>"
         }
       },
       {
@@ -1449,7 +1449,7 @@ module.exports = {
           },
           {
             "type": "p",
-            "html": "<strong>India.</strong> In July 1969 Prime Minister <span class=\"kt\">Indira Gandhi</span> nationalized the 14 largest private banks. Their owners were Indian, not British. But the banks lent mostly to big businesses, and few had an office in a village. The government made them open branches in the countryside. There were about 1,800 rural bank offices in 1969, and about 35,000 by 1991. But the new loans did not end poverty. By the government's own count, more than half of the people in India were still poor in 1974."
+            "html": "<strong>India.</strong> In July 1969 Prime Minister <span class=\"kt\">Indira Gandhi</span> nationalized the 14 largest Indian-owned private banks, and left foreign banks alone. The Indian banks had lent mostly to big businesses, and few had an office in a village. The government made them open branches in the countryside. There were about 1,800 rural bank offices in 1969, and about 35,000 by 1991. But the new loans did not end poverty. By the government's own count, more than half of the people in India were still poor in 1974."
           },
           {
             "type": "p",
@@ -1457,7 +1457,7 @@ module.exports = {
           },
           {
             "type": "p",
-            "html": "<strong>Tanzania.</strong> In February 1967 President <span class=\"kt\">Julius Nyerere</span> (\"nyuh-rair-ay\") and his party published the Arusha Declaration. \"Independence means self-reliance,\" it says. The government took over the banks. It asked farm families to move into new villages, where they would share work and have a school and a clinic. Only some did. From 1973 the government ordered people to move, and millions did, some of them by force. Many villages got schools, and by the early 1980s Tanzania had one of the highest rates of reading in Africa. But its economy grew more slowly than the economy of Kenya, next door."
+            "html": "<strong>Tanzania.</strong> In February 1967 President <span class=\"kt\">Julius Nyerere</span> (\"nyuh-rair-ay\") and his party published the Arusha Declaration. \"Independence means self-reliance,\" it says. The government took over the banks. It asked farm families to move into new villages, where they would share work and have a school and a clinic. Only some did. From 1973 the government ordered people to move, and millions did, some of them by force. Many villages got schools, and by 1981, by the government's own count, about four adults in five could read. But its economy grew more slowly than the economy of Kenya, next door."
           }
         ],
         "callout": {

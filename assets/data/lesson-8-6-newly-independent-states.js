@@ -206,7 +206,7 @@ window.BEHISTORICAL_LESSON = {
         bullets: [
           "Many colonies had been run to send out a few raw goods, and much of what was worth owning belonged to outsiders. So new governments stepped in. To **nationalize** is to make something the property of the government.",
           "**Egypt.** In July 1956 the United States and Britain took back their offer of money for a dam at Aswan. A week later **Gamal Abdel Nasser** nationalized the Suez Canal company. The Soviet Union lent money. The **Aswan High Dam** was finished in 1970. Its lake drowned the homeland of about 100,000 Nubians.",
-          "**India.** In 1969 **Indira Gandhi** nationalized the 14 largest private banks, whose owners were Indian. Banks had to open branches in the countryside. But in 1974 more than half of all Indians were still poor.",
+          "**India.** In 1969 **Indira Gandhi** nationalized the 14 largest Indian-owned private banks. Banks had to open branches in the countryside. But in 1974 more than half of all Indians were still poor.",
           "**Sri Lanka** (then Ceylon). **Sirimavo Bandaranaike** was the first woman in the world elected prime minister. Her government took over property of American and British oil companies, and in 1975 the big tea estates. A year later tea still brought in 44 percent of what the country earned abroad.",
           "**Tanzania.** In 1967 **Julius Nyerere** and his party promised \"self-reliance.\" The government took over the banks. It asked families to move into shared villages, and from 1973 it ordered them to. Schools spread, and the economy grew slowly."
         ],
@@ -258,7 +258,7 @@ window.BEHISTORICAL_LESSON = {
         ],
         image: {
           title: "A village that survived",
-          caption: "A Nubian village on Heisa, an island near Aswan, photographed in 2018. Heisa is just below the High Dam, so the new lake did not cover it. An older dam had already flooded its fields. Photograph by Sherief H. Hassan, CC BY-SA 4.0.",
+          caption: "A Nubian village on Heisa, an island near Aswan, photographed in 2018. Heisa is just below the High Dam, so the new lake did not cover it. An older dam had already flooded most of its fields. Photograph by Sherief H. Hassan, CC BY-SA 4.0.",
           url: "../assets/images/commons/heisa-island-aswan-3-8074d0.jpg",
           sourceUrl: "https://commons.wikimedia.org/wiki/File:Heisa_Island_Aswan_3.jpg"
         }

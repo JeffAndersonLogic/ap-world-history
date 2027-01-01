@@ -120,7 +120,7 @@
   "steps": [
     {
       "label": "Fact 1",
-      "text": "India, 1969. Indira Gandhi's government takes over the 14 largest private banks. The owners are Indian. The government then makes the banks open offices in the countryside, and the number of rural branches grows from about 1,800 to about 35,000 by 1991."
+      "text": "India, 1969. Indira Gandhi's government takes over the 14 largest Indian-owned private banks. Foreign banks are left alone. The government then makes the banks open offices in the countryside, and the number of rural branches grows from about 1,800 to about 35,000 by 1991."
     },
     {
       "label": "Fact 2",
@@ -208,7 +208,7 @@
   {
     "title": "A Stamp From Ceylon",
     "label": "Postage stamp · Ceylon",
-    "alt": "A blue and brown postage stamp with the word Ceylon. A woman with a large basket on her back picks leaves from a low bush. In an oval at the upper left is the portrait of a European man. The stamp says Plucking Tea and 20 cents.",
+    "alt": "A blue and black postage stamp with the word Ceylon. A woman with a large basket on her back picks leaves from a low bush. In an oval at the upper left is the portrait of a European man. The stamp says Plucking Tea and 20 cents.",
     "url": "../assets/images/commons/ceylon-tea-stamp-1947-093419.jpg",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ceylon_Tea_Stamp_1947.jpg",
     "caption": "Ceylon was a British colony until 1948 and is now called Sri Lanka. \"Plucking\" means picking. The man in the oval is George VI, the king of Britain. Most tea pickers on the big estates were Tamils, whose families had come from southern India to do this work. The stamp was first issued in 1938. Public domain.",

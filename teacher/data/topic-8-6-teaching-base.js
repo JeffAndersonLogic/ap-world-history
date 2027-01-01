@@ -274,7 +274,7 @@ window.BEHISTORICAL_TEACHING = {
         by: 'Her granddaughter, Ritu Menon, writing in 2017',
         steps: [
           'She was Hindu. She was sure that Lahore would be in **India**.',
-          'Rioting broke out. She took a few clothes, some gold and a hamper of food.',
+          'Rioting broke out. She took a few clothes, some gold and a hamper of spices and home remedies.',
           'On 17 August the border was announced. Lahore was in **Pakistan**.'
         ],
         opens: 'Nothing. "She figured she\'d soon be back," her granddaughter wrote. "She never returned."'
@@ -518,7 +518,7 @@ window.BEHISTORICAL_TEACHING = {
           { name: 'Canal', year: 'Egypt, 1956', took: 'Nasser takes the Suez Canal company', from: 'French investors, British government' },
           { name: 'Oil', year: 'Sri Lanka, 1961', took: 'Bandaranaike sets up a state oil company', from: 'US and British firms' },
           { name: 'Banks', year: 'Tanzania, 1967', took: 'Nyerere\'s government takes the banks', from: 'Mostly foreign owners' },
-          { name: 'Banks', year: 'India, 1969', took: 'Indira Gandhi takes the 14 largest private banks', from: 'Indian business owners', key: true },
+          { name: 'Banks', year: 'India, 1969', took: 'Indira Gandhi takes the 14 largest Indian-owned banks', from: 'Indian business owners', key: true },
           { name: 'Tea', year: 'Sri Lanka, 1975', took: 'The government takes the big estates', from: 'British and local companies' }
         ]
       },
@@ -527,7 +527,7 @@ window.BEHISTORICAL_TEACHING = {
         keys: ['Why? Colonies were run to send out raw goods', 'From whom? Look at India', 'Ceylon became Sri Lanka in 1972', 'India: 1,800 rural branches to 35,000', 'Strong role, not one system'],
         land: [
           'Many colonies had been run to send out a few raw goods, and much of what was worth owning belonged to outsiders. So leaders turned to the one tool they now had, the government.',
-          'India is the lit lever because its bank owners were Indian. The goal was not only to push out foreigners. The banks lent mostly to big business, and few had an office in a village. There were about 1,800 rural branches in 1969 and about 35,000 in 1991. Economists have found that the new branches helped to lower poverty in the countryside. It did not end: by the government\'s count, more than half of all Indians were still poor in 1974.',
+          'India is the lit lever because its bank owners were Indian. The goal was not only to push out foreigners. The banks lent mostly to big business, and few had an office in a village. There were about 1,800 rural branches in 1969 and about 35,000 in 1991. One well-known study found that the new branches helped to lower poverty in the countryside. Other economists doubt it, because other programs for the poor grew in the same years. Poverty did not end: by the government\'s count, more than half of all Indians were still poor in 1974.',
           'Bandaranaike was the first woman in the world to be elected prime minister, in 1960. When her government took over American and British oil property, the United States cut off aid.',
           'These governments were not all alike. India and Ceylon held free elections. Egypt and Tanzania each had one ruling party.'
         ],
@@ -594,7 +594,7 @@ window.BEHISTORICAL_TEACHING = {
         rows: [
           { item: 'Own it ourselves', result: 'kept', text: 'The government took over the **banks** and big companies within days.' },
           { item: 'Work together in villages', result: 'broken', resultText: 'By force', text: 'People were asked, and few came. From **1973** the government ordered millions to move.' },
-          { item: 'Schools', result: 'partly', resultText: 'Mostly', text: 'By the early 1980s, one of the **highest rates of reading** in Africa.' },
+          { item: 'Schools', result: 'partly', resultText: 'Mostly', text: 'By the government\'s count, about **four in five** adults could read by 1981.' },
           { item: 'Stand on our own feet', result: 'partly', text: 'Still sold coffee, cotton and sisal abroad, and still took **foreign aid**.' }
         ],
         verdict: { label: 'Verdict', text: 'Real gains in schooling. Slow growth. Families were first asked to move, then forced.' }

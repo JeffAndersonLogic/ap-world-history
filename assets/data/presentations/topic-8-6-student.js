@@ -106,7 +106,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
         "by": "Her granddaughter, Ritu Menon, writing in 2017",
         "steps": [
           "She was Hindu. She was sure that Lahore would be in **India**.",
-          "Rioting broke out. She took a few clothes, some gold and a hamper of food.",
+          "Rioting broke out. She took a few clothes, some gold and a hamper of spices and home remedies.",
           "On 17 August the border was announced. Lahore was in **Pakistan**."
         ],
         "opens": "Nothing. \"She figured she'd soon be back,\" her granddaughter wrote. \"She never returned.\""
@@ -440,7 +440,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           {
             "name": "Banks",
             "year": "India, 1969",
-            "took": "Indira Gandhi takes the 14 largest private banks",
+            "took": "Indira Gandhi takes the 14 largest Indian-owned banks",
             "from": "Indian business owners",
             "key": true
           },
@@ -553,7 +553,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
             "item": "Schools",
             "result": "partly",
             "resultText": "Mostly",
-            "text": "By the early 1980s, one of the **highest rates of reading** in Africa."
+            "text": "By the government's count, about **four in five** adults could read by 1981."
           },
           {
             "item": "Stand on our own feet",
