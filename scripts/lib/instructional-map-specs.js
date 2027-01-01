@@ -1017,6 +1017,8 @@ module.exports = [
     code: 'Topic 8.7',
     title: 'Three Answers, Nine Countries',
     subtitle: 'Nonviolence, military rule and attacks on civilians, 1906 to 2001',
+    // Beside Chile, not on top of it: the country is one of the topic's three answers.
+    legendX: 720,
     outlines: 'countries',
     highlights: [
       { zone: [24.5, -29, 9, 7], countries: ['South Africa'], label: '', tone: 'sage' },

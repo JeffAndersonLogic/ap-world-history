@@ -117,7 +117,7 @@
     <text class="subtitle" x="48" y="97">Nonviolence, military rule and attacks on civilians, 1906 to 2001</text>
   </g>
 
-  <g id="legend" transform="translate(46,754)">
+  <g id="legend" transform="translate(720,754)">
     <rect x="0" y="0" width="640" height="178" rx="14" fill="url(#paper)" stroke="#3E4447" stroke-width="2" opacity=".97"/>
     <text class="small" x="18" y="28" font-weight="700">Map Key</text>
       <rect x="18" y="38" width="40" height="23" rx="4" fill="#B6C2A2" fill-opacity=".6" stroke="#5E6B4C" stroke-width="3"/><text class="small" x="74" y="56">Nonviolent protest</text>
