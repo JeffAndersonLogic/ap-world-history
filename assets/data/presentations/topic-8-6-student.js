@@ -440,7 +440,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           {
             "name": "Banks",
             "year": "India, 1969",
-            "took": "Indira Gandhi takes the 14 largest Indian-owned banks",
+            "took": "Indira Gandhi takes the 14 largest Indian-owned private banks",
             "from": "Indian business owners",
             "key": true
           },
@@ -527,7 +527,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
     {
       "kind": "promise-check",
       "eyebrow": "IV · The Key to the Economy · Tanzania",
-      "title": "Tanzania tried to do it alone.",
+      "title": "Tanzania tried to depend on itself.",
       "kc": "KC-6.3.I.C",
       "template": {
         "promise": {
@@ -558,7 +558,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           {
             "item": "Stand on our own feet",
             "result": "partly",
-            "text": "Still sold coffee, cotton and sisal abroad, and still took **foreign aid**."
+            "text": "Still sold coffee, cotton and sisal abroad. Still took **foreign aid**, which the plan allowed but did not want to lean on."
           }
         ],
         "verdict": {

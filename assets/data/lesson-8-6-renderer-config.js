@@ -128,7 +128,7 @@
     },
     {
       "label": "Fact 3",
-      "text": "Tanzania, 1967. The Arusha Declaration says that a country cannot be really independent \"if a nation depends upon gifts and loans from another for its development.\" The government takes over the banks. It still goes on taking aid from several countries in the years that follow."
+      "text": "Tanzania, 1967. The Arusha Declaration says that a country cannot be really independent \"if a nation depends upon gifts and loans from another for its development.\" The government takes over the banks. The Declaration does not refuse all aid, and the government goes on taking it from several countries."
     },
     {
       "label": "Say it first",

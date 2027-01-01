@@ -1449,7 +1449,7 @@ module.exports = {
           },
           {
             "type": "p",
-            "html": "<strong>India.</strong> In July 1969 Prime Minister <span class=\"kt\">Indira Gandhi</span> nationalized the 14 largest Indian-owned private banks, and left foreign banks alone. The Indian banks had lent mostly to big businesses, and few had an office in a village. The government made them open branches in the countryside. There were about 1,800 rural bank offices in 1969, and about 35,000 by 1991. But the new loans did not end poverty. By the government's own count, more than half of the people in India were still poor in 1974."
+            "html": "<strong>India.</strong> In July 1969 Prime Minister <span class=\"kt\">Indira Gandhi</span> nationalized the 14 largest Indian-owned private banks, and left foreign banks alone. The Indian banks had lent mostly to big businesses, and few had an office in a village. The government made them open branches in the countryside. There were about 1,800 rural bank offices in 1969, and about 35,000 by 1991. But the new loans did not end poverty. By the government's own count, more than half of the people in India were poor in 1974, and more than a third still were in 1994."
           },
           {
             "type": "p",

@@ -470,10 +470,10 @@ window.BEHISTORICAL_TEACHING = {
       },
       notes: {
         minutes: 2,
-        keys: ['About 711,000 by the UN\'s count', 'Flight and expulsion: both', 'Two names for one war', 'Return is still disputed today'],
+        keys: ['About 711,000 by the UN\'s estimate', 'Flight and expulsion: both', 'Two names for one war', 'Return is still disputed today'],
         land: [
-          'The UN\'s own commission counted about 711,000 in 1949. Another UN group said 726,000.',
-          'A massacre by Jewish fighters in the village of Deir Yassin, near Jerusalem, on 9 April 1948 spread fear. Days later Arab fighters killed about 78 people, most of them Jewish doctors, nurses and patients, in a convoy to a Jerusalem hospital. Use these only if students ask why people were so afraid.',
+          'The UN\'s own commission estimated about 711,000 in 1949. Another UN group said 726,000.',
+          'On 9 April 1948 Jewish fighters killed about a hundred villagers, women and children among them, in Deir Yassin, near Jerusalem, and the news spread fear. Four days later Arab fighters killed about 78 people, most of them Jewish doctors, nurses and patients, in a convoy to a Jerusalem hospital. Use these only if students ask why people were so afraid.',
           'In December 1948 the UN said that refugees who wished to live in peace with their neighbors should be allowed to return. Israel answered that this could only be settled as part of a peace agreement.',
           'Use both names for the war and say who uses each.'
         ],
@@ -518,7 +518,7 @@ window.BEHISTORICAL_TEACHING = {
           { name: 'Canal', year: 'Egypt, 1956', took: 'Nasser takes the Suez Canal company', from: 'French investors, British government' },
           { name: 'Oil', year: 'Sri Lanka, 1961', took: 'Bandaranaike sets up a state oil company', from: 'US and British firms' },
           { name: 'Banks', year: 'Tanzania, 1967', took: 'Nyerere\'s government takes the banks', from: 'Mostly foreign owners' },
-          { name: 'Banks', year: 'India, 1969', took: 'Indira Gandhi takes the 14 largest Indian-owned banks', from: 'Indian business owners', key: true },
+          { name: 'Banks', year: 'India, 1969', took: 'Indira Gandhi takes the 14 largest Indian-owned private banks', from: 'Indian business owners', key: true },
           { name: 'Tea', year: 'Sri Lanka, 1975', took: 'The government takes the big estates', from: 'British and local companies' }
         ]
       },
@@ -527,7 +527,7 @@ window.BEHISTORICAL_TEACHING = {
         keys: ['Why? Colonies were run to send out raw goods', 'From whom? Look at India', 'Ceylon became Sri Lanka in 1972', 'India: 1,800 rural branches to 35,000', 'Strong role, not one system'],
         land: [
           'Many colonies had been run to send out a few raw goods, and much of what was worth owning belonged to outsiders. So leaders turned to the one tool they now had, the government.',
-          'India is the lit lever because its bank owners were Indian. The goal was not only to push out foreigners. The banks lent mostly to big business, and few had an office in a village. There were about 1,800 rural branches in 1969 and about 35,000 in 1991. One well-known study found that the new branches helped to lower poverty in the countryside. Other economists doubt it, because other programs for the poor grew in the same years. Poverty did not end: by the government\'s count, more than half of all Indians were still poor in 1974.',
+          'India is the lit lever because its bank owners were Indian. The goal was not only to push out foreigners. The banks lent mostly to big business, and few had an office in a village. There were about 1,800 rural branches in 1969 and about 35,000 in 1991. One well-known study found that the new branches helped to lower poverty in the countryside. Other economists doubt it, because other programs for the poor grew in the same years. Poverty did not end: by the government\'s count, more than half of all Indians were poor in 1974, and about 36 percent still were in 1994.',
           'Bandaranaike was the first woman in the world to be elected prime minister, in 1960. When her government took over American and British oil property, the United States cut off aid.',
           'These governments were not all alike. India and Ceylon held free elections. Egypt and Tanzania each had one ruling party.'
         ],
@@ -588,14 +588,14 @@ window.BEHISTORICAL_TEACHING = {
     },
     {
       phase: 'tanzania', kind: 'promise-check', eyebrow: 'IV · The Key to the Economy · Tanzania', kc: E,
-      title: 'Tanzania tried to do it alone.',
+      title: 'Tanzania tried to depend on itself.',
       template: {
         promise: { label: 'The promise', quoted: true, text: 'Independence means self-reliance. Independence cannot be real if a nation depends upon gifts and loans from another for its development.', who: 'The Arusha Declaration, Julius Nyerere\'s party', when: 'February 1967' },
         rows: [
           { item: 'Own it ourselves', result: 'kept', text: 'The government took over the **banks** and big companies within days.' },
           { item: 'Work together in villages', result: 'broken', resultText: 'By force', text: 'People were asked, and few came. From **1973** the government ordered millions to move.' },
           { item: 'Schools', result: 'partly', resultText: 'Mostly', text: 'By the government\'s count, about **four in five** adults could read by 1981.' },
-          { item: 'Stand on our own feet', result: 'partly', text: 'Still sold coffee, cotton and sisal abroad, and still took **foreign aid**.' }
+          { item: 'Stand on our own feet', result: 'partly', text: 'Still sold coffee, cotton and sisal abroad. Still took **foreign aid**, which the plan allowed but did not want to lean on.' }
         ],
         verdict: { label: 'Verdict', text: 'Real gains in schooling. Slow growth. Families were first asked to move, then forced.' }
       },

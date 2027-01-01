@@ -76,6 +76,9 @@ NARROWED, REMOVED or NEEDS JEFF.
 | 65 | Nubians in Wadi Halfa marched against the move on 23 and 24 October 1960; the military government put the town under martial law | Deep reading | *Middle East Record* (1960), as cited in reference accounts; the same dates in several sources. The original was not opened | VERIFIED |
 | 66 | On the evening of 16 August 1947 Indian and Pakistani leaders were shown the awards; they were published on 17 August | Slide 7 | Nehru Archive, minutes of 16 August 1947 (seen in a search summary); reference accounts | VERIFIED |
 
+| 67 | In 1994 more than a third of Indians were poor by the same official count | First & 10, lecture card, notes | Government of India, Economic Survey: "declined from 54.9 per cent in 1973-74 to 36 per cent in 1993-94" | VERIFIED |
+| 68 | The Arusha Declaration did not refuse all foreign money | Slide 18, Skill Builder, Primary Source | The Declaration: "we are not saying that we will not accept, or even that we shall not look for, money from other countries" | VERIFIED |
+
 ## Review findings
 
 ### Pass 1, 2027-01-01: page reviewer (11) and history reviewer (22, two of them the same as the page reviewer's)
@@ -107,4 +110,10 @@ All nine fixed: the map said that Cambodia got a new border, while the retelling
 
 History reviewer, pass 3 (6 supported, 4 uncertain or minor). Fixed: the First & 10 box said "One cause, two directions" about the displacements of 1947 to 1951, against the deck and the deep reading, and now asks for the reason for each; "the 14 largest private banks" are the 14 largest *Indian-owned* ones, because foreign banks were left alone; the Heisa caption (the same as the page reviewer's finding); the slide note that gave a disputed finding about bank branches and poverty as settled; a hamper "of food", where the source says "essential condiments and home remedies"; and the colors of the Ceylon stamp. Of the four others, three were taken: Tanzania's high rank in Africa rests on one article and on the government's own tests, so the text now gives the government's own count for 1981 (a Swedish aid agency review: about 20 percent illiterate); "no elected assembly" became "no assembly that its people elect directly"; and Mirpur was under a Maharaja before 1947. One was rejected: "about 25,000" Filipino nurses stays, because one source says at least 25,000 and another says nearly 25,000.
 
-Supported findings by pass: 33, 22, 15 (one of them found by both reviewers). The third pass still found one High item, the "one cause" box, so a targeted fourth pass follows.
+Supported findings by pass: 33, 22, 15 (one of them found by both reviewers). The third pass still found one large item, the "one cause" box, so a targeted fourth pass followed.
+
+### Pass 4, targeted, 2027-01-01: one fresh history reviewer (7: none High, one Medium, six Low)
+
+Read only the surfaces where pass 3 found defects. All seven fixed: the slide on Tanzania and a Skill Builder fact made later aid look like a broken promise, but the Declaration says that it would still accept money (the excerpt now carries that sentence, and the slide title is "Tanzania tried to depend on itself"); the word "private" was missing from India's banks on slide 15; India's poverty is now given for 1974 and for 1994 (row 67); the notes on slide 12 give both massacres of April 1948 a number and a description; the UN *estimated* 711,000, it did not count; men from Mirpur served in the army of British India; and the third decision in BeInTheRoom no longer assumes land, a town plot or a ticket.
+
+The loop stops here under the safety valve. The passes went 33, 22, 15 and 7, and the last one found nothing large.
