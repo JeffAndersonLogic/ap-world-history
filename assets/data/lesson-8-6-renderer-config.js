@@ -78,8 +78,8 @@
   lesson.map = {
     ...lesson.map,
     key: [
-      { label: 'A new border made a new state', detail: 'Gold. India, Israel and Cambodia.' },
-      { label: 'Pakistan, in two parts', detail: 'Blue. Cut out of British India in 1947. The eastern part is now Bangladesh.' },
+      { label: 'New states', detail: 'Gold. India and Israel, with new borders, and Cambodia, inside lines that France had drawn.' },
+      { label: 'A new state in two parts: Pakistan', detail: 'Blue. Cut out of British India in 1947. The eastern part is now Bangladesh.' },
       { label: 'The government took charge of the economy', detail: 'Green. Egypt, Sri Lanka and Tanzania. India did too.' },
       { label: 'The road to the old ruler\'s city', detail: 'Purple arrows. South Asians to Britain, Algerians to France, Filipinos to the United States.' }
     ]
@@ -199,7 +199,7 @@
   {
     "title": "A Camp for New Arrivals, 1950",
     "label": "Photograph · Israel",
-    "alt": "A black-and-white photograph of several large dark tents on stony ground, with a line of white rocks beside a path. A woman and a child stand with their backs to the camera, looking at the tents.",
+    "alt": "A black-and-white photograph of several large dark tents on stony ground, with a line of white rocks beside a path. At the left, several children stand with their backs or sides to the camera. Beside one tent, two adults and two small children face it, and the adults are smiling.",
     "url": "../assets/images/commons/ma-abara-997008136928205171-78289d.jpg",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ma'abara_(997008136928205171.jpg",
     "caption": "A ma'abara, a camp for Jewish immigrants to Israel, in the summer of 1950. Almost 700,000 came between 1948 and 1951, from Europe and from Arab countries. The record does not say where these people came from. Photograph by Benno Rothenberg, National Library of Israel, CC BY 4.0.",

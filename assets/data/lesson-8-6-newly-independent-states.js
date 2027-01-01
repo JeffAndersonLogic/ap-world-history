@@ -258,7 +258,7 @@ window.BEHISTORICAL_LESSON = {
         ],
         image: {
           title: "A village that survived",
-          caption: "A Nubian village on Heisa, an island near Aswan, photographed in 2018. It is one of the few old Nubian villages in Egypt that were not flooded. Photograph by Sherief H. Hassan, CC BY-SA 4.0.",
+          caption: "A Nubian village on Heisa, an island near Aswan, photographed in 2018. Heisa is just below the High Dam, so the new lake did not cover it. An older dam had already flooded its fields. Photograph by Sherief H. Hassan, CC BY-SA 4.0.",
           url: "../assets/images/commons/heisa-island-aswan-3-8074d0.jpg",
           sourceUrl: "https://commons.wikimedia.org/wiki/File:Heisa_Island_Aswan_3.jpg"
         }
@@ -272,9 +272,9 @@ window.BEHISTORICAL_LESSON = {
     sourceUrl: "../assets/images/instructional-maps/topic-8-6.svg",
     caption: "A BeHistorical instructional map: new states, governments that took charge of the economy, and three roads to the country that used to rule. It is drawn with modern outlines, so its borders are not exactly those of the time.",
     intro: "Colors for two of the keys. Three arrows for the old door.",
-    prompt: "Find Lahore and Jerusalem. Lahore sits where two colors meet. What does each color mean, and what happened there in 1947? Next, follow arrow 1 from end to end. Who ruled the place where it starts, before 1947? Now do the same for arrows 2 and 3, and say what the three arrows have in common. Then name one thing about a new border that this map cannot show you.",
+    prompt: "Find Lahore. It sits where two colors meet. What does each color mean, and what happened there in 1947? Now find Jerusalem. What happened there a year later? Next, follow arrow 1 from end to end. Who ruled the place where it starts, before 1947? Now do the same for arrows 2 and 3, and say what the three arrows have in common. Then name one thing about a new border that this map cannot show you.",
     notes: [
-      "**Gold** marks places where a new border made a new state: India in 1947, Israel in 1948 and Cambodia in 1953. **Blue** marks Pakistan, which was cut out of British India in 1947. Israel and the Palestinian territories are very small on this map, under the dot for Jerusalem. India and Pakistan both claim Kashmir, in the north. The colors show who runs each part of it today.",
+      "**Gold** marks new states: India in 1947, Israel in 1948 and Cambodia in 1953. **Blue** marks Pakistan, which was cut out of British India in 1947. India, Pakistan and Israel got new borders. Cambodia kept lines that France had drawn. Israel is the very small gold shape by the label Jerusalem. The Palestinian territories beside it are not colored. India and Pakistan both claim Kashmir, in the north. The colors show who runs each part of it today.",
       "**Green** marks places where the government took charge of the economy in today's story: Egypt, Sri Lanka and Tanzania. India's government did too.",
       "**Purple arrows** show three migrations to the country that used to rule. An arrow joins two places. It is not a route.",
       "Pakistan had two parts. The eastern part became a separate country, Bangladesh, in 1971.",
@@ -315,7 +315,7 @@ window.BEHISTORICAL_LESSON = {
     questions: [
       "What is the claim in the first paragraph? Put it in your own words, in one sentence.",
       "Britain ruled the mainland of Tanzania until 1961. Why might an African leader choose an English proverb to make his point? Think about who might read the English version.",
-      "Hold one fact from the lesson up against this argument. From 1973 the government ordered families to move into new villages. Does that support, modify or refute the idea that \"the people and their hard work are the foundation of development\"? Explain why."
+      "Hold one fact from the lesson up against this argument. In 1958 Egypt took a loan from the Soviet Union to build its dam. Does that support, modify or refute the idea that \"independence cannot be real if a nation depends upon gifts and loans\"? Explain why."
     ]
   }
 };

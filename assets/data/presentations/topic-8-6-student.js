@@ -224,7 +224,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
     {
       "kind": "key-tag",
       "eyebrow": "II · The Key to the Country · Britain Leaves Palestine",
-      "title": "The day Britain left, nobody was there to take the keys.",
+      "title": "The day Britain left, nobody had agreed who got the keys.",
       "kc": "KC-6.2.III.A.i",
       "template": {
         "key": "house",
@@ -403,7 +403,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
         ],
         "visual": {
           "url": "../assets/images/commons/ma-abara-997008136928205171-78289d.jpg",
-          "alt": "A black-and-white photograph of large dark tents on stony ground, with a woman and a child looking at them",
+          "alt": "A black-and-white photograph of large dark tents on stony ground, with children at the left, and two smiling adults and two small children beside one tent",
           "credit": "Camp for immigrants, Israel, 1950 · Benno Rothenberg, National Library of Israel · CC BY 4.0",
           "position": "50% 55%"
         },
@@ -550,7 +550,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
             "text": "People were asked, and few came. From **1973** the government ordered millions to move."
           },
           {
-            "item": "Schools and clinics",
+            "item": "Schools",
             "result": "partly",
             "resultText": "Mostly",
             "text": "By the early 1980s, one of the **highest rates of reading** in Africa."

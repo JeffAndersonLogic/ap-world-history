@@ -352,7 +352,7 @@ window.BEHISTORICAL_TEACHING = {
     },
     {
       phase: 'mat', kind: 'key-tag', eyebrow: 'II · The Key to the Country · Britain Leaves Palestine', kc: N,
-      title: 'The day Britain left, nobody was there to take the keys.',
+      title: 'The day Britain left, nobody had agreed who got the keys.',
       template: {
         key: 'house', whose: 'The keys to a British office', place: 'Jerusalem', when: '14 May 1948',
         quote: '"And to whom do you intend to give the keys to your office?" "I shall leave them **under the mat**."',
@@ -396,7 +396,7 @@ window.BEHISTORICAL_TEACHING = {
           'The land around the mouth of the Mekong was the French colony of Cochinchina. In 1949 France joined it to Vietnam. Many Khmer, the largest people of Cambodia, lived there, and some Cambodians still call it "lower Cambodia." Vietnamese people also had a long history there.',
           'Keep the date in the footer. In the 1970s war and then a murderous government drove hundreds of thousands of Cambodians across the border. That is a later story.'
         ],
-        ask: 'Cambodia got a new border too. Why was there no flight of millions?',
+        ask: 'Cambodia became a new state too. Why was there no flight of millions?',
         listenFor: 'The line mostly followed one that was already there, and it did not cut through the middle of a people at war with itself, as in Punjab.'
       }
     },
@@ -594,7 +594,7 @@ window.BEHISTORICAL_TEACHING = {
         rows: [
           { item: 'Own it ourselves', result: 'kept', text: 'The government took over the **banks** and big companies within days.' },
           { item: 'Work together in villages', result: 'broken', resultText: 'By force', text: 'People were asked, and few came. From **1973** the government ordered millions to move.' },
-          { item: 'Schools and clinics', result: 'partly', resultText: 'Mostly', text: 'By the early 1980s, one of the **highest rates of reading** in Africa.' },
+          { item: 'Schools', result: 'partly', resultText: 'Mostly', text: 'By the early 1980s, one of the **highest rates of reading** in Africa.' },
           { item: 'Stand on our own feet', result: 'partly', text: 'Still sold coffee, cotton and sisal abroad, and still took **foreign aid**.' }
         ],
         verdict: { label: 'Verdict', text: 'Real gains in schooling. Slow growth. Families were first asked to move, then forced.' }

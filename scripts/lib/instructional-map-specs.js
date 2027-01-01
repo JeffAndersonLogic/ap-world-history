@@ -2063,7 +2063,7 @@ module.exports = [
       { zone: [79, 22, 8, 10], countries: ['India'], label: '', tone: 'gold' },
       { zone: [69, 30, 6, 6], countries: ['Pakistan'], label: '', tone: 'sky' },
       { zone: [90, 24, 2, 2], countries: ['Bangladesh'], label: '', tone: 'sky' },
-      { zone: [35, 31.5, 1, 1], countries: ['Israel', 'Palestine'], label: '', tone: 'gold' },
+      { zone: [35, 31.5, 1, 1], countries: ['Israel'], label: '', tone: 'gold' },
       { zone: [105, 12.5, 3, 3], countries: ['Cambodia'], label: '', tone: 'gold' },
       { zone: [30, 27, 4, 4], countries: ['Egypt'], label: '', tone: 'sage' },
       { zone: [80.7, 7.5, 1, 1], countries: ['Sri Lanka'], label: '', tone: 'sage' },
@@ -2071,7 +2071,7 @@ module.exports = [
     ],
     points: [
       { at: [74.3, 31.5], label: 'Lahore', note: 'Partition, 1947', side: 'right', labelAt: [88, 44] },
-      { at: [35.2, 31.8], label: 'Jerusalem', note: 'war, 1948', side: 'right', labelAt: [44, 40] },
+      { at: [35.2, 31.8], label: 'Jerusalem', note: 'war, 1948', side: 'right', labelAt: [44, 40], dot: 0 },
       { at: [105, 12.5], label: 'Cambodia', note: 'independent, 1953', side: 'right', labelAt: [108, 27], dot: 0 },
       { at: [32.9, 24], label: 'Aswan', note: 'the High Dam, 1970', side: 'left', labelAt: [14, 12] },
       { at: [80.7, 7.5], label: 'Sri Lanka', note: 'tea estates, 1975', side: 'right', labelAt: [86, -6], dot: 0 },
@@ -2085,8 +2085,8 @@ module.exports = [
       { from: [-180, 28.5], to: [-121.5, 36.5], tone: 'plum', bow: -0.06 }
     ],
     legend: [
-      { kind: 'area', tone: 'gold', text: 'A new border made a new state' },
-      { kind: 'area', tone: 'sky', text: 'Pakistan, in two parts, cut out of British India in 1947' },
+      { kind: 'area', tone: 'gold', text: 'New states: India, Israel and Cambodia' },
+      { kind: 'area', tone: 'sky', text: 'A new state in two parts, cut out of British India: Pakistan' },
       { kind: 'area', tone: 'sage', text: 'The government took charge of the economy' },
       { kind: 'flow', step: 1, tone: 'plum', text: 'South Asians to Britain' },
       { kind: 'flow', step: 2, tone: 'plum', text: 'Algerians to France' },
