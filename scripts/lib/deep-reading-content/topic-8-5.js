@@ -113,8 +113,8 @@ module.exports = {
           blocks: [
             { p: `The richest part of Vietnam was the south, with its rice and its rubber. In June, while Ho Chi Minh was on his way to France for more talks, the French high official in Saigon announced a separate government for the south. Nobody there had voted for it. The referendum had been answered before it was asked.` },
             { p: `The talks in France went on all summer and failed. In September Ho Chi Minh signed one more small agreement, so that he would not go home with nothing. In November a quarrel broke out in the port of Haiphong over who had the right to collect taxes on goods coming in. French ships and guns shelled the city. Thousands of people may have died. Estimates run from a few hundred to more than ${n('6,000')}, and nobody made a careful count.` },
-            { p: `In December the Vietnamese army attacked the French in Hanoi. The war lasted until ${n(1954)}. The vote on one Vietnam was never held.` },
-            { note: { kind: 'misconception', label: 'Common mistake to avoid', html: `Do not write that Vietnam chose war instead of talks. In ${n(1946)} there were talks for nine months. Ask why they failed, and who gave up what.` } }
+            { p: `There had been fighting in the south since September ${n(1945)}. Now it spread. In December the Vietnamese army attacked the French in Hanoi, and the whole country was at war. It lasted until ${n(1954)}. The vote on one Vietnam was never held.` },
+            { note: { kind: 'misconception', label: 'Common mistake to avoid', html: `Do not write that Vietnam chose war instead of talks. In ${n(1946)} there were talks for nine months. There was also fighting in the south. Ask why the talks failed, and who gave up what.` } }
           ]
         },
         {
@@ -301,14 +301,14 @@ module.exports = {
         {
           heading: 'The people of the north',
           blocks: [
-            { p: `Now look at the map of Québec. Most of its voters live in the south, along one river. The north is huge, and much of it is the land of the Cree, who were there long before the French or the British. In the ${n('1970s')} the government of Québec had begun to build giant dams there without asking them. They went to court, and won a treaty.` },
+            { p: `Most of Québec's voters live in the south, along one river. The north is huge, and much of it is the land of the Cree, who were there long before the French or the British. In the ${n('1970s')} the government of Québec had begun to build giant dams there without asking them. The Cree and their Inuit neighbors went to court. In ${n(1973)} a judge ordered the work to stop. A week later a higher court let it start again. But Québec still had to settle with them, and in ${n(1975)} they signed an agreement that gave them land, money and some control of their own affairs. They gave up other claims to the land in return.` },
             { p: `So in ${n(1995)} the Cree asked a question of their own. If Québec could vote to leave Canada, could the Cree vote not to go with it? They held their own vote on ${n(24)} October, six days before the big one. Did they agree that Québec could separate them and their land from Canada? About three in four of the voters took part, and ${n(96)} in ${n(100)} of them said no. The Inuit, another people of the north, held a vote as well, with nearly the same result.` },
             { p: `Nobody had to decide whose vote would count more, because the No side won. The question did not go away. Whenever a people says "we," it is worth asking who else lives there.` }
           ]
         }
       ],
       useThis: {
-        tool: `Read the question before the result. For any vote, copy out the exact words that people were asked. Then say what a Yes would have changed the next morning.`,
+        tool: `Read the question before the result. Take one of Québec's two votes, and find the words from its question that are quoted here. Then say what a Yes would have changed the next morning.`,
         limit: `Canada was not a colony in ${n(1980)}, so this is not decolonization in the same way that Ghana is. It belongs here because the movement challenged a union that Britain had made.`,
         comparison: `Compare the Muslim League and Biafra. All of them asked who "we" are. Québec asked with a ballot, twice.`
       },

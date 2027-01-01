@@ -259,7 +259,7 @@ window.BEHISTORICAL_TEACHING = {
           'Question 01 is two demands from the ladder. Question 02 compares one colony from each road. Question 03 is one movement that wanted something else.'
         ],
         ask: 'Who in the reading was asked about independence? Who never was?',
-        listenFor: 'Guinea, Algeria after a war, and Québec twice. Biafra never did.'
+        listenFor: 'Guinea, Algeria after a war, and Québec twice. In Biafra an assembly of leaders called for independence in May 1967, but the people never got a vote of their own.'
       }
     },
     {
@@ -271,7 +271,7 @@ window.BEHISTORICAL_TEACHING = {
         question: 'Do you approve the constitution that the French government proposes?',
         note: 'France\'s leader, **Charles de Gaulle**, had said it plainly in Guinea a month earlier: vote No, and you are independent. France will not stop you. But there will be "consequences."',
         slips: [
-          { word: 'Oui', gloss: 'Yes', means: '**Autonomy.** Run many of your own affairs, and stay tied to France.', share: 5, result: 'about 5 in 100' },
+          { word: 'Oui', gloss: 'Yes', means: 'Accept it, and get **autonomy**: run many of your own affairs, tied to France.', share: 5, result: 'about 5 in 100' },
           { word: 'Non', gloss: 'No', means: '**Independence**, at once, and on your own.', share: 95, result: 'about 95 in 100' }
         ]
       },
@@ -282,6 +282,7 @@ window.BEHISTORICAL_TEACHING = {
           'Say the name: "ah-med say-koo too-ray."',
           'De Gaulle spoke in Conakry on 25 August 1958. Independence is there for Guinea, he said, and "it can take it on 28 September by saying \'No.\'"',
           'The white slip was the Yes. A French biographer, André Lewin, records the gift, from the report in the newspaper Le Monde. The color of the No slip here is ours.',
+          'The count is the one that Lewin prints. The figures read out on independence day were slightly different: 1,136,324 No and 56,941 Yes. Either way it is about 95 in 100.',
           'The question is shortened. In full it asks voters to approve the constitution "proposed to you by the Government of the Republic."',
           'Touré did not decide alone. Women\'s groups, students and unions in his party pushed for No, and the party chose it only two weeks before the vote (Elizabeth Schmidt).',
           'If students cheer for him, add this: he ruled until 1984, and his government jailed, tortured and killed people who opposed it.'
@@ -340,7 +341,7 @@ window.BEHISTORICAL_TEACHING = {
     },
     {
       phase: 'telegram', kind: 'fine-print', eyebrow: 'II · What Did They Ask For? · He Asks Washington', kc: A,
-      title: 'Before the war, a telegram.',
+      title: 'Between talks and war, a telegram.',
       footer: 'No help came. In time the United States paid a large part of France\'s costs in this war.',
       template: {
         docTitle: 'Telegram, Hanoi to Washington, 28 February 1946',
@@ -350,14 +351,14 @@ window.BEHISTORICAL_TEACHING = {
           { n: '2', text: 'I therefore most earnestly appeal to you personally and to the American people to interfere urgently in support of our independence ...', note: 'He asks the United States for **help**.', key: true },
           { n: '3', text: '... and help making the negotiations more in keeping with the principles of the Atlantic and San Francisco charters', note: 'He is still **negotiating**. He reminds Truman of what the Allies had promised.' }
         ],
-        missing: { text: 'There is no answer in the file.', label: 'And the answer?', note: 'The US National Archives says Truman did not reply.' },
+        missing: { text: '(Not part of the telegram.) The US National Archives says that Truman did not reply.', label: 'And the answer?', note: 'None came. The United States wanted France as an **ally**.' },
         source: 'Ho Chi Minh to President Harry Truman. US National Archives, Record Group 226. "Interfere" here means step in.'
       },
       notes: {
         minutes: 2,
-        keys: ['Ho Chi Minh to President Truman', 'He asks before he fights', 'Truman did not reply', 'Compare: the FLN leaflet, later'],
+        keys: ['Ho Chi Minh to President Truman', 'He asks for help, and goes on talking', 'Truman did not reply', 'Compare: the FLN leaflet, later'],
         land: [
-          'Six days after this telegram he signed the agreement with France. Ten months later the war began.',
+          'There had been fighting in the south since September 1945. Six days after this telegram he signed the agreement with France. Ten months later the war spread across the whole country.',
           'Truman was not a neutral reader. The United States wanted France as an ally in Europe, and it did not trust a communist.'
         ],
         ask: 'Why would he expect the United States, of all countries, to help?',
@@ -382,10 +383,10 @@ window.BEHISTORICAL_TEACHING = {
         land: [
           'Guard against "Gandhi freed India." He mattered a great deal, and so did a party of millions, strikes, a naval mutiny in 1946 and Britain\'s empty treasury.',
           'India and Pakistan became independent at midnight on 14 to 15 August 1947. The border between them, and what it did, is Topic 8.6.',
-          'The picture: Jawaharlal Nehru is sworn in as India\'s first prime minister by the last British viceroy.'
+          'The picture: Jawaharlal Nehru is sworn in as India\'s first prime minister by Lord Mountbatten. He had been the last viceroy. From that day he was governor-general of an independent India.'
         ],
         ask: 'Did India leave peacefully?',
-        listenFor: 'There was no war against Britain. But people were jailed and killed along the way, and the border brought terrible violence.'
+        listenFor: 'There was no long war of independence. But people were jailed and killed along the way, and the border brought terrible violence. In the Second World War some Indian soldiers also fought beside Japan against Britain, in the Indian National Army.'
       }
     },
     {
@@ -437,6 +438,7 @@ window.BEHISTORICAL_TEACHING = {
         keys: ['Seven Yes, one No', 'Yes was not the end', 'Guinea pays: aid stopped', 'Niger: French pressure for Yes', 'All eight free by end of 1960'],
         land: [
           'Oui is Yes and Non is No. The boxed card is Guinea.',
+          'A Yes accepted the constitution. Each colony\'s own assembly then chose what to be, and by the end of 1958 all seven had chosen to be self-governing members of the French Community.',
           'Some leaders who voted Yes meant "not yet." In Senegal, Mamadou Dia later wrote that he agreed to a Yes only after Léopold Senghor accepted independence within about five years. We have only Dia\'s side of that talk.',
           'Not every vote was fair. In Niger, French officials worked against the local leader who wanted a No.',
           'After Guinea\'s vote France sent word that Guinea could "no longer" count on its officials or its money for building.'
@@ -452,9 +454,9 @@ window.BEHISTORICAL_TEACHING = {
         steps: [
           { label: 'March 1946', text: 'France signs: Vietnam is a "**free state**" inside the French Union.' },
           { label: 'Then', text: 'What does "free" mean? Is the **south** included? They cannot agree.' },
-          { label: 'November 1946', text: 'French ships shell **Haiphong**. By the end of the year it is war.' },
+          { label: 'November 1946', text: 'French ships shell **Haiphong**. Fighting that began in the south in 1945 becomes a **full war**.' },
           { label: 'May 1954', key: true, text: 'Vietnamese forces capture the French base at **Dien Bien Phu**.' },
-          { label: 'July 1954', text: 'At **Geneva**, France agrees to go. Vietnam is split in two.' }
+          { label: 'July 1954', text: 'At **Geneva**, France agrees to go. A line meant to be **temporary** divides Vietnam.' }
         ]
       },
       notes: {
@@ -545,14 +547,14 @@ window.BEHISTORICAL_TEACHING = {
     },
     {
       phase: 'angola', kind: 'story-scene', eyebrow: 'IV · The Road of War · Angola', kc: C,
-      title: 'Angola: officers in Lisbon end a war in Africa.',
+      title: 'Angola: wars in Africa bring down a government in Europe.',
       template: {
         side: 'left', theme: 'paper',
         steps: [
           { label: '1960', text: 'Nationalists ask Portugal for talks. The answer: Angola is a **province**. Nothing to discuss.' },
           { label: '1961', text: 'The army attacks farmers on strike. Uprisings and **war** follow.' },
-          { label: 'April 1974', key: true, text: 'Officers in Lisbon, tired of these wars, **overthrow the dictatorship**.' },
-          { label: '1975', text: 'The new government agrees to go. Angola is independent in **November**.' }
+          { label: 'April 1974', key: true, text: 'Officers in Lisbon, tired of the wars in Africa, **overthrow the dictatorship**.' },
+          { label: '1975', text: 'After cease-fires, the new government agrees to go. Angola is independent in **November**.' }
         ]
       },
       notes: {
@@ -572,19 +574,20 @@ window.BEHISTORICAL_TEACHING = {
       title: 'Look at how they went about it.',
       footer: 'Which line in the middle surprises you?',
       template: {
-        left: { name: 'Talks', items: ['The empire bargained', 'Elections on the way', 'No war against the empire'] },
+        left: { name: 'Talks', items: ['The empire bargained **before** a war', 'Power passed in steps', 'No long war of independence'] },
         right: { name: 'War', items: ['The empire refused, or the talks broke down', 'Years of war', 'Many thousands dead'] },
-        both: ['People **asked first**', 'Ordinary people pushed', 'Leaders were jailed', 'It ended with an agreement']
+        both: ['People **asked first**', 'Ordinary people pushed', 'Leaders were jailed', 'Some bargaining']
       },
       notes: {
         minutes: 2,
         keys: ['The middle first', 'Asked first, on both roads', 'War did not replace talks', 'Now: why did the answers differ?'],
         land: [
           'Start in the middle. Have students name a case for each line.',
-          'Asked first: the Congress in 1885, Ho Chi Minh in 1946, Angola in 1960. Ended with an agreement: Geneva 1954, Évian 1962, and Portugal\'s agreement with three Angolan movements in January 1975.'
+          'Asked first: the Congress in 1885, Ho Chi Minh and his friends at the Paris peace talks in 1919, Angola in 1960. Some bargaining: on the road of war, the agreement of March 1946 in Vietnam, Évian in 1962, and Portugal\'s agreement with three Angolan movements in January 1975.',
+          'Do not let "it ended with an agreement" stand for every case. Guinea left by a ballot, with no agreement at all.'
         ],
         ask: 'If so much was alike, what decided the road?',
-        listenFor: 'Mostly, what the empire answered. Go straight to the next slide.',
+        listenFor: 'What the people did and how the empire answered, together. Look hard at the answer. Go straight to the next slide.',
         ap: 'A comparison needs a likeness as well as a difference.'
       }
     },
@@ -637,7 +640,7 @@ window.BEHISTORICAL_TEACHING = {
             { label: 'What came of it', text: '**War**, hunger, and one Nigeria.' } ] },
           { art: 'inside', type: 'Ethnic and regional', name: 'Québécois', when: 'Canada, from the 1960s', rows: [
             { label: 'The worry', text: 'French speakers in a mostly **English-speaking** country.' },
-            { label: 'They asked for', text: 'To govern themselves and still **share a currency** with Canada.' },
+            { label: 'They asked for', text: '**Sovereignty**: to rule themselves, and still share a currency with Canada.' },
             { label: 'What came of it', text: '**Two votes.** Québec is still in Canada.' } ] }
         ]
       },
@@ -645,7 +648,7 @@ window.BEHISTORICAL_TEACHING = {
         minutes: 3,
         keys: ['Religious, ethnic, regional', 'A different question: who is "we"?', 'Some wanted autonomy, some a country', 'The drawings are not maps', 'Say "ee-boh," "kay-beck-wah"'],
         land: [
-          'The drawings show an idea, not a real map: split in two; a piece that leaves and is pulled back; self-rule inside.',
+          'The drawings show an idea, not a real map: split in two; a piece that leaves and is pulled back; a piece that votes on leaving and stays.',
           'The League also considered autonomy. In June 1946 it accepted a plan for one India in which the regions would largely rule themselves, and it withdrew in July.',
           'Canada was not a colony in 1968. The movement still fits the Key Concept: it challenged a border and a union that Britain had made.',
           'Not everyone in these places agreed. Many Indian Muslims stayed with the Congress. Biafra held several million people who were not Igbo.'
@@ -662,7 +665,7 @@ window.BEHISTORICAL_TEACHING = {
       template: {
         steps: [
           { label: '1914', text: 'Britain joins many peoples into **one colony**, Nigeria.' },
-          { label: '1960', text: 'Independence, by **talks**. Same border.' },
+          { label: '1960', text: 'Independence, by **talks**. The southeast is one region of the new country.' },
           { label: '1966', text: 'Killings of Igbo people. More than **a million** flee to the southeast.' },
           { label: '1967', key: true, text: 'The southeast declares itself **Biafra**. War, and a **blockade** keeps food out.' },
           { label: '1970', text: 'Biafra gives up. Estimates: **500,000 to 3 million** dead, most from hunger.' }
@@ -690,7 +693,7 @@ window.BEHISTORICAL_TEACHING = {
       template: {
         place: 'Québec, Canada · 20 May 1980',
         question: 'May the government of Québec bargain with Canada for a new agreement?',
-        note: 'Britain took Québec from France in **1763** and made it part of Canada in **1867**. The question is our short version. The real one proposed that Québec make its own laws, "in other words, sovereignty," and still share a **currency** with Canada.',
+        note: 'Britain took Québec from France in **1763** and a British law made it a province of Canada in **1867**. The question is our short version. The real one proposed that Québec make its own laws, "in other words, sovereignty," and still share a **currency** with Canada.',
         slips: [
           { word: 'Oui', gloss: 'Yes', means: 'Start the talks', share: 40.4, result: 'about 40 in 100' },
           { word: 'Non', gloss: 'No', means: 'Leave things as they are', share: 59.6, result: 'about 60 in 100' }
@@ -698,13 +701,13 @@ window.BEHISTORICAL_TEACHING = {
       },
       notes: {
         minutes: 2,
-        keys: ['1980: 59.56 to 40.44', '1995: 50.58 to 49.42', 'Autonomy, or independence?', 'The Cree held their own vote, 1995'],
+        keys: ['1980: 59.56 to 40.44', '1995: 50.58 to 49.42', 'Sovereignty, with a shared currency', 'The Cree held their own vote, 1995'],
         land: [
-          'Ask which step of the ladder this is. It sits between autonomy and independence, and voters argued about exactly that.',
+          'Ask which step of the ladder this is. The party wanted sovereignty, which is close to the top, with a shared currency. But a Yes in 1980 gave it only permission to bargain, and it promised another vote before anything changed. Voters argued about exactly that.',
           'In October 1995 the Cree, an Indigenous people in northern Québec, held a vote of their own. About 96 in 100 voted to stay in Canada if Québec left. So the question "whose country is it?" can be asked inside Québec too.'
         ],
         ask: 'Which step of the ladder is this?',
-        listenFor: 'Either of the middle two, with a reason.'
+        listenFor: 'Independence, or close to it, with a reason: "sovereignty" means having the final say. A student who notices that this Yes only starts the talks has read the slip well.'
       }
     },
     {
@@ -720,12 +723,12 @@ window.BEHISTORICAL_TEACHING = {
           { label: 'War', rows: [
             { name: 'Vietnam', asked: 'Independence, then a "free state"', answer: 'An agreement, then shells', end: 'Dien Bien Phu and Geneva, 1954' },
             { name: 'Algeria', asked: 'Independence, and talks', answer: '"Part of France"', end: 'Évian and a ballot, 1962' },
-            { name: 'Angola', asked: 'To choose its future, and talks', answer: '"A province." Arrests', end: 'A coup in Lisbon, 1974; free 1975' } ] }
+            { name: 'Angola', asked: 'To choose its future, and talks', answer: '"A province." Arrests', end: 'Coup in Lisbon, 1974; agreement, and free, 1975' } ] }
         ],
         other: { label: 'And some asked: whose country is it?', items: [
           { name: 'Muslim League', text: 'Separate states. Pakistan, 1947' },
           { name: 'Biafra', text: 'A country. War, 1967 to 1970' },
-          { name: 'Québec', text: 'Self-rule, a shared currency. Two votes' } ] }
+          { name: 'Québec', text: 'Sovereignty, a shared currency. Two votes' } ] }
       },
       notes: {
         minutes: 3,
@@ -741,10 +744,10 @@ window.BEHISTORICAL_TEACHING = {
     {
       phase: 'frame', kind: 'sentence-frame', eyebrow: 'VII · Put It Together · Make a Connection', kc: LO,
       title: 'Two events are not a connection until you say how.',
-      footer: 'Good linking words: **showed**, **pushed**, **made it harder to**, **gave them a reason to**. Use this in the Skill Builder.',
+      footer: 'Good linking words: **showed**, **pushed**, **gave them a reason to**, and for a contrast, **while**. Use this in the Skill Builder.',
       template: {
         largeLabels: true,
-        frame: '{{one event}} is connected to {{another event}} because {{what the first did to the second}}. I can tell because {{a date or a detail}}.',
+        frame: '{{one event}} is connected to {{another event}} because {{how: a cause, a lesson or a contrast}}. I can tell because {{a date or a detail}}.',
         exampleLabel: 'Filled in, for two events from today',
         example: '**The shooting of three ex-soldiers in Accra** is connected to **Nkrumah\'s election from prison** because **it helped to build support for a party that wanted self-government now**. I can tell because **riots followed the shooting, and then Britain agreed to an election, which his party won**.'
       },
@@ -795,7 +798,7 @@ window.BEHISTORICAL_TEACHING = {
           'Ask for the topic in one sentence. Leave the 8.6 question open.'
         ],
         ask: 'How did colonies leave their empires, and why did some have to fight?',
-        listenFor: 'By talks or by war. People asked on both roads, and what the empire answered did most to decide which one it was. Some groups wanted another border.'
+        listenFor: 'By talks or by war. People asked and pushed on both roads, and how the empire answered helped to decide which one it was. Some groups wanted another border.'
       }
     }
   ]

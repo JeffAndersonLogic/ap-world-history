@@ -78,10 +78,10 @@
     
     <text class="place halo" x="666.7" y="377.8" text-anchor="end">French West Africa</text>
     <text class="placenote halo" x="666.7" y="399.8" text-anchor="end">Guinea 1958, the rest 1960</text>
-    <line class="leader" x1="1275.6" y1="411.1" x2="1275.6" y2="353.8"/>
+    <line class="leader" x1="1275.6" y1="411.1" x2="1302.2" y2="353.8"/>
     
-    <text class="place halo" x="1254.2" y="327.8" text-anchor="start">Vietnam</text>
-    <text class="placenote halo" x="1254.2" y="349.8" text-anchor="start">war with France, 1946 to 1954</text>
+    <text class="place halo" x="1302.2" y="327.8" text-anchor="start">Vietnam</text>
+    <text class="placenote halo" x="1302.2" y="349.8" text-anchor="start">1954</text>
     <line class="leader" x1="811.6" y1="338.9" x2="933.3" y2="259.3"/>
     
     <text class="place halo" x="933.3" y="233.3" text-anchor="start">Algeria</text>
@@ -110,11 +110,12 @@
     <text class="subtitle" x="48" y="97">Six places that became independent, 1947 to 1975, and three movements that wanted something else</text>
   </g>
 
-  <g id="legend" transform="translate(46,820)">
-    <rect x="0" y="0" width="640" height="112" rx="14" fill="url(#paper)" stroke="#3E4447" stroke-width="2" opacity=".97"/>
+  <g id="legend" transform="translate(46,787)">
+    <rect x="0" y="0" width="640" height="145" rx="14" fill="url(#paper)" stroke="#3E4447" stroke-width="2" opacity=".97"/>
     <text class="small" x="18" y="28" font-weight="700">Map Key</text>
       <rect x="18" y="38" width="40" height="23" rx="4" fill="#C9A46A" fill-opacity=".6" stroke="#6B3E1F" stroke-width="3"/><text class="small" x="74" y="56">Left the empire by talks</text>
       <rect x="18" y="71" width="40" height="23" rx="4" fill="#B49AA8" fill-opacity=".6" stroke="#6B4A5A" stroke-width="3"/><text class="small" x="74" y="89">Left the empire after a war</text>
+      <circle class="city" cx="38" cy="116" r="10"/><text class="small" x="74" y="122">A movement that wanted something else</text>
   </g>
 
   <rect x="0" y="948" width="1600" height="52" fill="url(#paper)" opacity=".93"/>

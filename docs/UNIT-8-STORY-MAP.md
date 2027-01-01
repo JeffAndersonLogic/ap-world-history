@@ -123,8 +123,8 @@ origins to have profound effects on economic, political, social, and cultural as
 ### 8.5 Decolonization After 1900
 
 - **Story spine (built 2026-12-31, `docs/TOPIC-8-5-STORY-DRAFT.md`):** colonies left their empires by two roads,
-  talks and war. On both roads people asked before they fought, and what the empire answered did most to decide
-  the road. Some groups, before and after independence, wanted something else: more say inside the country, or a
+  talks and war. On both roads people asked and pushed, and how the empire answered helped to decide the
+  road. Some groups, before and after independence, wanted something else: more say inside the country, or a
   border of their own.
 - **Reasoning move:** Comparison (pp. 141 and 142), answering LO F. Suggested skill 5.B, Making Connections (p. 148).
 - **This topic owns:** KC-6.2.II.A, KC-6.2.I.C and KC-6.2.II.B, with the leaders and parties. All thirteen of the CED's

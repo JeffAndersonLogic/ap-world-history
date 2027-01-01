@@ -58,9 +58,9 @@ Key Concepts, on the page:
 
 ## 3. The ninth-grade story
 
-**I. The gift of a Yes.** Sunday, 28 September 1958. In Conakry, the capital of the French colony of Guinea, in West Africa, people are lining up to vote. Each voter gets two slips of paper. The white one says *Oui*, Yes. The other says *Non*, No.
+**I. The gift of a Yes.** Sunday, 28 September 1958. In Conakry, the capital of the French colony of Guinea, in West Africa, people are lining up to vote. Each voter is supposed to get two slips of paper. The white one says *Oui*, Yes. The other says *Non*, No.
 
-Yes means that Guinea will run many of its own affairs but stay tied to France. No means full independence, at once. A month earlier the leader of France, Charles de Gaulle, had come to Conakry and said so to people's faces. Independence was there for Guinea to take. "It can take it on 28 September by saying 'No,'" he told them. France would not stand in the way, though there would be "consequences."
+The question is about a new French constitution. To say Yes is to accept it: Guinea will run many of its own affairs but stay tied to France. No means full independence, at once. A month earlier the leader of France, Charles de Gaulle, had come to Conakry and said so to people's faces. Independence was there for Guinea to take. "It can take it on 28 September by saying 'No,'" he told them. France would not stand in the way, though there would be "consequences."
 
 Guinea's leader, **Ahmed Sékou Touré**, steps out of the voting booth. He holds out the white slip he did not use to a French newspaper reporter. "I make you a gift of my Yes," he says.
 
@@ -77,7 +77,7 @@ No other colony voted No that day. And on that same day France had hundreds of t
 
 The same people could move up the ladder. Often they moved up because the empire had said no to a lower step.
 
-**III. The road of talks (KC-6.2.I.C).** Look first at colonies that left without a war against the empire. *Talks* does not mean that it was easy, or that anyone was simply given freedom.
+**III. The road of talks (KC-6.2.I.C).** Look first at colonies that left without a long war of independence. *Talks* does not mean that it was easy, or that anyone was simply given freedom.
 
 *India.* For almost thirty years the Congress, led for much of that time by Mohandas Gandhi and **Jawaharlal Nehru**, organized boycotts, marches and strikes. British officials put tens of thousands of people in jail. In 1942, in the middle of the war, the Congress told Britain to "Quit India," and its leaders were locked up again. But Britain came out of the war short of money, as you saw in 8.1. In 1946 and 1947 British ministers, the Congress and a second party, the Muslim League, sat down to settle how Britain would leave. At midnight on 14 to 15 August 1947 British rule in India ended.
 
@@ -87,17 +87,17 @@ The same people could move up the ladder. Often they moved up because the empire
 
 **IV. The road of war (KC-6.2.I.C).** Now three colonies where the empire would not let go.
 
-*Vietnam.* That paper of March 1946 did not last. France and Ho Chi Minh's government could not agree on what "free" meant, or on whether the south belonged to Vietnam. In November French ships shelled the port of Haiphong. By the end of the year it was war. It ended after eight years, in 1954, when Vietnamese forces surrounded and captured a French base at **Dien Bien Phu**. At Geneva that summer France agreed to leave. Vietnam was free of France, and split in two.
+*Vietnam.* Ho Chi Minh had first asked in 1919, in a list of requests to the peace talks in Paris (8.1). The paper of March 1946 did not last. France and Ho Chi Minh's government could not agree on what "free" meant, or on whether the south belonged to Vietnam. There had been fighting in the south since September 1945. In November 1946 French ships shelled the port of Haiphong. By the end of the year the war had spread across the country. It ended in 1954, when Vietnamese forces surrounded and captured a French base at **Dien Bien Phu**. At Geneva that summer France agreed to leave. Vietnam was free of France, but divided at a line that was supposed to be temporary.
 
 *Algeria.* On 1 November 1954 a new group, the **National Liberation Front**, or **FLN**, attacked police posts and army posts across Algeria. Colonial rule, its leaflet said, "has always refused to grant the least freedom by peaceful means." The same leaflet offered France talks. The French prime minister answered that Algeria was part of France. The war lasted more than seven years. The FLN bombed cafés and killed civilians, Algerians among them. The French army tortured prisoners and moved about two million villagers into camps. Estimates of the Algerian dead run from about 250,000 to 1.5 million. The lowest come from historians who compared two censuses, and the highest is the Algerian government's own. In March 1962 France and the FLN signed an agreement. On 1 July Algerians were at last asked about independence itself. Almost everyone voted Yes to independence.
 
-*Angola.* Portugal had ruled parts of Angola for centuries. In June 1960 a nationalist movement asked Portugal's government for talks, and for Angola's right to choose its own future. The ruling party's newspaper answered with a joke: a province has nothing to discuss. In early 1961 cotton workers went on strike, and the army attacked them. That year the war began. It went on until April 1974, when officers in Portugal's own army, tired of fighting in Africa, overthrew their dictator. The new government agreed to let Angola go in 1975.
+*Angola.* Portugal had ruled parts of Angola for centuries. In June 1960 a nationalist movement asked Portugal's government for talks, and for Angola's right to choose its own future. The ruling party's newspaper answered with a joke: a province has nothing to discuss. In early 1961 cotton workers went on strike, and the army attacked them. That year the war began. In April 1974 officers in Portugal's own army, tired of fighting in Africa, overthrew their dictator. Cease-fires followed, and in January 1975 the new government agreed to let Angola go.
 
 **V. Why two roads?** Put the cases next to each other.
 
-*What was alike?* In each of these colonies somebody asked, or protested without weapons, before a war for independence began. On both roads ordinary people did the pushing: strikers, ex-soldiers, market women, students, farmers. Empires put nationalist leaders in jail on both roads. And the wars, too, ended at a table, with an agreement about leaving. War did not replace talks. It came first.
+*What was alike?* In each of these colonies somebody asked, or protested without weapons, before a war for independence began. On both roads ordinary people did the pushing: strikers, ex-soldiers, market women, students, farmers. Empires put nationalist leaders in jail on both roads. And the wars, too, ended at a table, with an agreement about leaving. War did not replace talks.
 
-*What was different?* Mostly, what the empire answered. Three things help to explain the answer.
+*What was different?* One large difference was how the empire answered. Three things help to explain the answer.
 1. **Settlers.** About a million Europeans lived in Algeria, one person in ten. They held much of the best land, their votes counted for far more, and many said they would never leave. Angola had a growing number of Portuguese settlers. The Gold Coast and India had few.
 2. **What the empire called the place.** French law said that Algeria was not a colony at all but a piece of France. Portugal said that Angola was a "province." It is hard to bargain over leaving when you say there is nothing to leave.
 3. **What was happening at home, and when.** Portugal was a dictatorship, so nobody could vote the war away. Britain and France held elections. And by 1958 France had already lost in Vietnam and was stuck in Algeria. That is one reason it offered West Africa a ballot.
@@ -108,22 +108,22 @@ The same people could move up the ladder. Often they moved up because the empire
 
 *A religious movement.* The **Muslim League**, founded in 1906, said that it spoke for the Muslims of British India, about a quarter of the people. Many feared that Hindus, who were the majority, would outvote them forever. In 1940 the League called for "independent states" in the areas where most people were Muslim. In 1946 it agreed for a few weeks to a plan for one India with strong self-rule for its regions. That plan fell apart. In 1947 two countries were born, not one: India and Pakistan. (8.6 tells what that border did.)
 
-*An ethnic and regional movement.* Britain had joined very different peoples into one colony, Nigeria, in 1914. It became independent by talks in 1960. In 1966, after two army takeovers, mobs in the north killed thousands of **Igbo** people, and more than a million fled to their home region in the southeast. In January 1967 leaders agreed to give the regions more power, and then could not agree on what they had agreed. In May the southeast announced that it was a new country, **Biafra**. Nigeria fought to keep it, and blocked food from going in. Estimates of the dead run from about 500,000 to 3 million, most of them from hunger. In January 1970 Biafra gave up. Most African governments had already promised one another to keep the borders they had when they became independent.
+*An ethnic and regional movement.* Britain had joined very different peoples into one colony, Nigeria, in 1914. It became independent by talks in 1960. In 1966, a year of two army takeovers, mobs and soldiers in the north killed thousands of **Igbo** people in several waves, and more than a million fled to their home region in the southeast. In January 1967 leaders agreed to give the regions more power, and then could not agree on what they had agreed. In May the southeast announced that it was a new country, **Biafra**. Nigeria fought to keep it, and blocked food from going in. Estimates of the dead run from about 500,000 to 3 million, most of them from hunger. In January 1970 Biafra gave up. Most African governments had already promised one another to keep the borders they had when they became independent.
 
-*A movement with a ballot.* In Canada, most people in the province of **Québec** speak French, in a country where most people speak English. From the 1960s many **Québécois** felt that their language and their jobs were not safe. In 1968 a new party asked for a Québec that would rule itself and still share a currency with Canada. It put the question to a vote in 1980, and about 60 in 100 said No. In 1995 it asked again. The No side won by about one vote in a hundred.
+*A movement with a ballot.* In Canada, most people in the province of **Québec** speak French, in a country where most people speak English. From the 1960s many **Québécois** felt that their language and their jobs were not safe. In 1968 a new party asked for a sovereign Québec that would still share a currency with Canada. In 1980 it asked voters for permission to bargain for this, and about 60 in 100 said No. In 1995 it asked again. The No side won by about one vote in a hundred.
 
-**Landing.** So: a ballot in Guinea in 1958, a ballot in Algeria after a war, a ballot in Québec, and no ballot at all in Biafra. The flags changed. Most of the borders did not. What did the new countries do with what the empires had left them? That is Topic 8.6.
+**Landing.** So: a ballot in Guinea in 1958, a ballot in Algeria after a war, a ballot in Québec, and in Biafra a call by an assembly of leaders, with no vote by the people. The flags changed. Most of the borders did not. What did the new countries do with what the empires had left them? That is Topic 8.6.
 
 ## 4. The spine
 
-**Colonies left their empires by two roads, talks and war. On both roads people asked before they fought, and what the empire answered did most to decide the road. And some groups, before and after independence, wanted something else: more say inside the country, or a border of their own.**
+**Colonies left their empires by two roads, talks and war. On both roads people asked and pushed, and how the empire answered helped to decide the road. And some groups, before and after independence, wanted something else: more say inside the country, or a border of their own.**
 
 Wall version: **They asked. The empire answered. Talks, or war. And some asked again: whose country is it?**
 
 Why this spine: it answers the objective's verb, compare, and its noun, processes. It uses all three Key Concepts as one question asked three times. It guards against the topic's myths: that
 independence was a gift; that Gandhi alone freed India; that every colony had to fight; that talks were peaceful and easy; that every nationalist wanted full independence from the start; that the new borders pleased everybody.
 
-**The thread:** a slip of paper with a question on it. Guinea gets it in 1958. Algeria gets it after a war. Québec gets it twice. Biafra never does. Each time: who got asked, and when?
+**The thread:** a slip of paper with a question on it. Guinea gets it in 1958. Algeria gets it after a war. Québec gets it twice. The people of Biafra never do. Each time: who got asked, and when?
 
 ## 5. Must-have evidence, each with a "so what"
 

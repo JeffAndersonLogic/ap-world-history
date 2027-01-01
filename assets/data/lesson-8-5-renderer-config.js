@@ -91,7 +91,7 @@
 
   lesson.beInTheRoom = {
     url: '../beintheroom/unit-8/yes-or-no-senegal.html',
-    desc: 'A party meeting in Senegal, September 1958. In eight days every voter gets two slips of paper. Do you tell them to take independence now, or to say "not yet"?'
+    desc: 'A party meeting in Senegal, September 1958. The vote is in eight days. Your leaders have come out for Yes, which means "not yet." Do you hold to that, or tell people to take independence now?'
   };
 
   lesson.beSurreal = {
@@ -103,8 +103,8 @@
     "desc": "In April 1974 a pop song finished in last place in a TV contest. Eighteen days later it helped to end an empire.",
     "intro": "Europe, 6 April 1974. Seventeen countries send a singer to the Eurovision Song Contest.",
     "detail": "Portugal's song gets three points and ties for last place. Then somebody finds another use for it.",
-    "text": "On 6 April 1974 the Portuguese singer Paulo de Carvalho sang a sad love song, \"E depois do adeus\" (\"And After the Goodbye\"), at the Eurovision Song Contest. It got three points and tied for last place. The winner was a Swedish group called ABBA. Portugal was a dictatorship then, and it had been fighting in Angola for thirteen years, and in two other African colonies as well. A group of young army officers had decided to end both the dictatorship and the wars. They needed a signal that every unit could hear and no policeman would notice. So at 10:55 on the night of 24 April a radio station in Lisbon played the losing song. It meant: get ready. After midnight another station played a second song, \"Grândola, Vila Morena.\" It meant: go. By the next evening the dictatorship was over. People climbed onto the tanks and put red carnations into the soldiers' guns. About a year and a half later Angola was independent.",
-    "prompt": "Why was a losing pop song a better signal than a message in code? Then make the larger connection. In two or three sentences, explain how a change of government in Lisbon could end a war in Angola, about 3,600 miles away."
+    "text": "On 6 April 1974 the Portuguese singer Paulo de Carvalho sang a sad love song, \"E depois do adeus\" (\"And After the Goodbye\"), at the Eurovision Song Contest. It got three points and tied for last place. The winner was a Swedish group called ABBA. Portugal was a dictatorship then, and it had been fighting in Angola for thirteen years, and in two other African colonies as well. A group of young army officers had decided to end both the dictatorship and the wars. They needed a secret signal that no policeman would notice. So at 10:55 on the night of 24 April a radio station in Lisbon played the losing song. For the officers it was the first signal. After midnight another station played a second song, \"Grândola, Vila Morena.\" It told them that the plan was going ahead. By the next evening the dictatorship was over. People climbed onto the tanks and put red carnations into the soldiers' guns. About a year and a half later Angola was independent.",
+    "prompt": "Why could a pop song that everybody knew carry a secret message? Then make the larger connection. In two or three sentences, explain how a change of government in Lisbon could help to end a war in Angola, about 3,600 miles away."
   };
 
   lesson.skillBuilder = {
@@ -126,14 +126,14 @@
       },
       {
         "label": "Test the link",
-        "text": "A link can be a cause, a lesson that somebody learned, or a contrast. Say who saw the first event, and what they did or decided because of it. \"They were both in the French empire\" is a start, but it is not a \"how.\""
+        "text": "A link can be a cause, a lesson that somebody learned, or a contrast. For a cause or a lesson, say who saw the first event, and what they did or decided because of it. For a contrast, say what was alike, what was different, and why the difference matters. \"They were both in the French empire\" is a start, but it is not a \"how.\""
       },
       {
         "label": "Be fair to the evidence",
         "text": "\"After\" does not mean \"because of.\" The Algerians who began the war had been angry for years, about land, votes and killings in 1945. A battle in Asia can be one reason among several. Which words show that you know this? Try \"helped to,\" \"one reason\" or \"showed that.\""
       }
     ],
-    "prompt": "Choose two of the three events. In three or four sentences, explain how one is connected to the other. Name who was affected, say how, and use at least one date. Then add one sentence about something else that also mattered."
+    "prompt": "Choose two of the three events. In three or four sentences, explain how one is connected to the other. Say what kind of link it is (a cause, a lesson or a contrast), show how it works, and use at least one date. Then add one sentence about something else that also mattered."
   };
 
   lesson.checkpoints = [
@@ -155,7 +155,7 @@
       cardDesc: 'Compare one colony that left by talks with one that left by war, and explain the difference.',
       learningTargets: [lesson.learningTargets[1].target],
       successCriteria: [lesson.successCriteria[2].criteria, lesson.successCriteria[3].criteria],
-      prompt: 'Choose ONE colony that left by talks (India, the Gold Coast or French West Africa) and ONE that left by war (Vietnam, Algeria or Angola). Write two paragraphs. (1) Compare how the two peoples went about it. Explain one thing that was alike and one that was different, with a specific detail from each place. (2) Give a reason that helps to explain why they took different roads. Say how that reason worked in both places.',
+      prompt: 'Choose ONE colony that left by talks (India, the Gold Coast, or one colony of French West Africa, such as Guinea or Senegal) and ONE that left by war (Vietnam, Algeria or Angola). Write two paragraphs. (1) Compare how the two peoples went about it. Explain one thing that was alike and one that was different, with a specific detail from each place. (2) Give a reason that helps to explain why they took different roads. Say how that reason worked in both places.',
       responseType: 'Checkpoint 2',
       skill: 'Comparison',
       terms: ['decolonization', 'negotiate', 'armed struggle', 'Indian National Congress', 'Gold Coast', 'Kwame Nkrumah', 'French West Africa', 'referendum', 'Ho Chi Minh', 'Dien Bien Phu', 'Algeria', 'National Liberation Front (FLN)', 'settlers', 'Angola', 'dictatorship', 'both', 'but', 'because'],
@@ -198,7 +198,7 @@
       "url": "../assets/images/commons/kwamenkrumahonghanianindependenceday6march1957postagestamp-4271b8.jpg",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:KwameNkrumahOnGhanianIndependenceDay6March1957PostageStamp.JPG",
       "caption": "One of the stamps that Ghana put out for its independence. The portrait is Kwame Nkrumah. Stamp catalogs call the bird a palm-nut vulture. One historian says that the artist, Kofi Antubam, drew an eagle. The price, 1/3, is one shilling and three pence. Not everyone in the Gold Coast wanted one strong government. In 1954 a movement in the Asante region, in the center of the country, asked for strong powers for each region. Photograph by Paasikivi, CC BY-SA 4.0.",
-      "prompt": "NOTICE what is on the map and what has been left off it. Whose face is on the stamp? INFER what the new government wanted people to feel about their country, and about the rest of Africa. A stamp is made by a government. Who inside the Gold Coast might have chosen a different picture?"
+      "prompt": "NOTICE what is on the map and what has been left off it. Why might a new country put one leader's face beside it? INFER what the new government wanted people to feel about their country, and about the rest of Africa. A stamp is made by a government. Who inside the Gold Coast might have chosen a different picture?"
     },
     {
       "title": "Dropped From an Airplane",

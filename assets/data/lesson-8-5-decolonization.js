@@ -135,7 +135,7 @@ window.BEHISTORICAL_LESSON = {
       {
         title: "I. The Gift of a Yes",
         bullets: [
-          "**28 September 1958.** Voters in Guinea, a French colony in West Africa, get two slips of paper. Yes means **autonomy**: run many of your own affairs and stay tied to France. No means independence at once.",
+          "**28 September 1958.** Voters in Guinea, a French colony in West Africa, choose between two slips of paper. Yes accepts a new French constitution and **autonomy**: run many of your own affairs and stay tied to France. No means independence at once.",
           "Charles de Gaulle, the leader of France, had said so in Guinea a month earlier. France would not stop a colony that voted No, but there would be \"consequences.\"",
           "Guinea's leader, Ahmed Sékou Touré, gives the slip he did not use to a reporter: \"I make you a gift of my Yes.\" About 95 in 100 voters choose No.",
           "On the same Sunday France has hundreds of thousands of soldiers in **Algeria**, in a war to stop it from leaving."
@@ -158,7 +158,7 @@ window.BEHISTORICAL_LESSON = {
         ],
         image: {
           title: "Ho Chi Minh in France, 1946",
-          caption: "Ho Chi Minh shakes hands with Marius Moutet, the French minister in charge of the colonies, after signing a limited agreement in September 1946. War began three months later. Public domain.",
+          caption: "Ho Chi Minh shakes hands with Marius Moutet, the French minister in charge of the colonies, after signing a limited agreement in September 1946. Three months later the fighting in the south became a war across the whole country. Public domain.",
           url: "../assets/images/commons/vietnam-france-modus-vivendi-1a36f7.jpg",
           sourceUrl: "https://commons.wikimedia.org/wiki/File:Vietnam_France_modus_vivendi.JPG"
         }
@@ -181,14 +181,14 @@ window.BEHISTORICAL_LESSON = {
       {
         title: "IV. The Road of War",
         bullets: [
-          "**Vietnam.** The agreement of 1946 broke down over what \"free\" meant and over the south. French ships shelled the port of Haiphong. In May **1954** Vietnamese forces captured the French base at **Dien Bien Phu**, and France agreed to leave.",
+          "**Vietnam.** Fighting began in the south in September 1945. The agreement of 1946 broke down over what \"free\" meant and over the south. In November French ships shelled the port of Haiphong, and the war spread across the country. In May **1954** Vietnamese forces captured the French base at **Dien Bien Phu**, and France agreed to leave.",
           "**Algeria.** On 1 November 1954 the **National Liberation Front (FLN)** attacked police and army posts. Its leaflet offered France talks as well. The French prime minister answered that Algeria was part of France.",
           "The war in Algeria lasted more than seven years. The FLN bombed cafés and killed civilians. The French army used torture and moved about two million villagers into camps. Estimates of the Algerian dead run from about 250,000 to 1.5 million. Algerians voted for independence in July **1962**.",
-          "**Angola.** In 1960 Angolan nationalists asked Portugal for talks. The ruling party's newspaper made fun of them: Angola was a province, so there was nothing to talk about. War began in 1961. In April **1974** officers in Lisbon, tired of the wars in Africa, overthrew their own dictatorship. Angola became independent in November 1975."
+          "**Angola.** In 1960 Angolan nationalists asked Portugal for talks. The ruling party's newspaper made fun of them: Angola was a province, so there was nothing to talk about. War began in 1961. In April **1974** officers in Lisbon, tired of the wars in Africa, overthrew their own dictatorship. Cease-fires followed, then an agreement in January 1975. Angola became independent that November."
         ],
         image: {
           title: "The Geneva Conference, 1954",
-          caption: "Delegates meet in Geneva, Switzerland, to talk about Vietnam, Laos and Cambodia. France agreed to leave. The war had started when talks broke down, and it ended with talks. US Army photograph. Public domain.",
+          caption: "Delegates meet in Geneva, Switzerland, to talk about Vietnam, Laos and Cambodia. France agreed to leave. The war had spread when talks broke down, and it ended with talks. US Army photograph. Public domain.",
           url: "../assets/images/commons/1954-geneva-conference-b58d28.jpg",
           sourceUrl: "https://commons.wikimedia.org/wiki/File:1954_Geneva_Conference.jpg"
         }
@@ -204,7 +204,7 @@ window.BEHISTORICAL_LESSON = {
         ],
         image: {
           title: "Algiers, January 1960",
-          caption: "A barricade built by European settlers in Algiers. They were protesting against their own government, because de Gaulle had said that Algerians should decide their future. Photograph by Christophe Marcheux, CC BY-SA 3.0.",
+          caption: "A barricade built by European settlers in Algiers. They were protesting against their own government, because de Gaulle had said that Algerians should decide their future. Photograph credited to Michel Marcheux, digitized by Christophe Marcheux, CC BY-SA 3.0.",
           url: "../assets/images/commons/semaine-des-barricades-alger-1960-haute-qualite-1f5664.jpg",
           sourceUrl: "https://commons.wikimedia.org/wiki/File:Semaine_des_barricades_Alger_1960_Haute_Qualit%C3%A9.jpg"
         }
@@ -215,7 +215,7 @@ window.BEHISTORICAL_LESSON = {
           "Empires had drawn borders around many different peoples. Some of those peoples wanted another border, or more say inside it.",
           "**A religious movement.** The **Muslim League** said that it spoke for the Muslims of British India, about a quarter of the people. In 1940 it called for \"independent states\" where most people were Muslim. In 1946 it accepted, for a few weeks, a plan for self-rule inside one India.",
           "**An ethnic and regional movement.** Britain had joined many peoples into one colony, Nigeria. After thousands of **Igbo** people were killed in 1966, the southeast declared itself a country, **Biafra**, in 1967. Nigeria fought to stop it. Between 500,000 and 3 million people died, most of them from hunger, by most estimates.",
-          "**A movement with a ballot.** Britain took Québec from France in 1763 and later joined it with other colonies to make Canada. Many **Québécois** wanted a Québec that made its own laws and still shared a currency. They voted in **1980** (about 60 in 100 said No) and again in **1995**, when the question asked if Québec should \"become sovereign\" (No won by about one vote in a hundred)."
+          "**A movement with a ballot.** Britain took Québec from France in 1763. In 1867 it became a province of a new country, Canada, under a British law. Many **Québécois** wanted a **sovereign** Québec, one that ruled itself, and still shared a currency with Canada. In **1980** voters were asked to let their government bargain for that (about 60 in 100 said No). They voted again in **1995**, when the question asked if Québec should \"become sovereign\" (No won by about one vote in a hundred)."
         ],
         image: {
           title: "Lahore, March 1940",
@@ -283,7 +283,7 @@ window.BEHISTORICAL_LESSON = {
       }
     ],
     questions: [
-      "The leaflet speaks to more than one group of people. Find one sentence meant for Algerians and one meant for France or for the settlers. What does each one promise?",
+      "The leaflet speaks to more than one group of people. Find a part that is meant for the Europeans who lived in Algeria. What does it promise them? Why would the FLN want them to read it?",
       "The writers say that colonialism \"has always refused to grant the least freedom by peaceful means.\" Why would they want readers to know that on the first day of a war?",
       "The French prime minister answered that Algeria was part of France. Read the offer of talks again. Which part of it could a government that believed this not accept? Explain why."
     ]

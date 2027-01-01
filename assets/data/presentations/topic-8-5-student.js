@@ -38,7 +38,8 @@ window.BEHISTORICAL_STUDENT_DECK = {
           "url": "../assets/images/commons/1958-09-28-bulletin-referendum-fc13d9.jpg",
           "alt": "A cream-colored voting slip dated 28 September 1958. One question is printed in French, in Arabic and in a Berber language, and the slip ends with the word Oui",
           "credit": "A Yes slip from the vote of 28 September 1958, probably printed for Algeria · Cld.mtrr · CC BY-SA 4.0",
-          "position": "50% 30%"
+          "position": "50% 30%",
+          "tagPos": "bl"
         }
       }
     },
@@ -106,7 +107,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           {
             "word": "Oui",
             "gloss": "Yes",
-            "means": "**Autonomy.** Run many of your own affairs, and stay tied to France.",
+            "means": "Accept it, and get **autonomy**: run many of your own affairs, tied to France.",
             "share": 5,
             "result": "about 5 in 100"
           },
@@ -217,7 +218,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
     {
       "kind": "fine-print",
       "eyebrow": "II · What Did They Ask For? · He Asks Washington",
-      "title": "Before the war, a telegram.",
+      "title": "Between talks and war, a telegram.",
       "footer": "No help came. In time the United States paid a large part of France's costs in this war.",
       "kc": "KC-6.2.II.A",
       "template": {
@@ -243,9 +244,9 @@ window.BEHISTORICAL_STUDENT_DECK = {
           }
         ],
         "missing": {
-          "text": "There is no answer in the file.",
+          "text": "(Not part of the telegram.) The US National Archives says that Truman did not reply.",
           "label": "And the answer?",
-          "note": "The US National Archives says Truman did not reply."
+          "note": "None came. The United States wanted France as an **ally**."
         },
         "source": "Ho Chi Minh to President Harry Truman. US National Archives, Record Group 226. \"Interfere\" here means step in."
       }
@@ -285,7 +286,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           "credit": "Jawaharlal Nehru is sworn in, 15 August 1947 · Public domain",
           "position": "50% 30%"
         },
-        "caption": "New Delhi, 15 August 1947. The last British viceroy swears in India's first prime minister."
+        "caption": "New Delhi, 15 August 1947. Lord Mountbatten, who had been the last British viceroy, swears in India's first prime minister."
       }
     },
     {
@@ -393,7 +394,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           },
           {
             "label": "November 1946",
-            "text": "French ships shell **Haiphong**. By the end of the year it is war."
+            "text": "French ships shell **Haiphong**. Fighting that began in the south in 1945 becomes a **full war**."
           },
           {
             "label": "May 1954",
@@ -402,7 +403,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           },
           {
             "label": "July 1954",
-            "text": "At **Geneva**, France agrees to go. Vietnam is split in two."
+            "text": "At **Geneva**, France agrees to go. A line meant to be **temporary** divides Vietnam."
           }
         ],
         "pictures": [
@@ -490,7 +491,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
         "visual": {
           "url": "../assets/images/commons/semaine-des-barricades-alger-1960-haute-qualite-1f5664.jpg",
           "alt": "A black-and-white photograph of a city street blocked by a high wall of paving stones, with a crowd behind it and a banner that reads Vive Massu",
-          "credit": "Settlers' barricade, Algiers, January 1960 · Christophe Marcheux · CC BY-SA 3.0",
+          "credit": "Settlers' barricade, Algiers, January 1960 · Michel Marcheux, digitized by Christophe Marcheux · CC BY-SA 3.0",
           "position": "50% 60%"
         }
       }
@@ -526,7 +527,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
     {
       "kind": "story-scene",
       "eyebrow": "IV · The Road of War · Angola",
-      "title": "Angola: officers in Lisbon end a war in Africa.",
+      "title": "Angola: wars in Africa bring down a government in Europe.",
       "kc": "KC-6.2.I.C",
       "template": {
         "side": "left",
@@ -543,11 +544,11 @@ window.BEHISTORICAL_STUDENT_DECK = {
           {
             "label": "April 1974",
             "key": true,
-            "text": "Officers in Lisbon, tired of these wars, **overthrow the dictatorship**."
+            "text": "Officers in Lisbon, tired of the wars in Africa, **overthrow the dictatorship**."
           },
           {
             "label": "1975",
-            "text": "The new government agrees to go. Angola is independent in **November**."
+            "text": "After cease-fires, the new government agrees to go. Angola is independent in **November**."
           }
         ],
         "visual": {
@@ -569,9 +570,9 @@ window.BEHISTORICAL_STUDENT_DECK = {
         "left": {
           "name": "Talks",
           "items": [
-            "The empire bargained",
-            "Elections on the way",
-            "No war against the empire"
+            "The empire bargained **before** a war",
+            "Power passed in steps",
+            "No long war of independence"
           ]
         },
         "right": {
@@ -586,7 +587,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           "People **asked first**",
           "Ordinary people pushed",
           "Leaders were jailed",
-          "It ended with an agreement"
+          "Some bargaining"
         ]
       }
     },
@@ -726,7 +727,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
               },
               {
                 "label": "They asked for",
-                "text": "To govern themselves and still **share a currency** with Canada."
+                "text": "**Sovereignty**: to rule themselves, and still share a currency with Canada."
               },
               {
                 "label": "What came of it",
@@ -751,7 +752,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           },
           {
             "label": "1960",
-            "text": "Independence, by **talks**. Same border."
+            "text": "Independence, by **talks**. The southeast is one region of the new country."
           },
           {
             "label": "1966",
@@ -785,7 +786,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
       "template": {
         "place": "Québec, Canada · 20 May 1980",
         "question": "May the government of Québec bargain with Canada for a new agreement?",
-        "note": "Britain took Québec from France in **1763** and made it part of Canada in **1867**. The question is our short version. The real one proposed that Québec make its own laws, \"in other words, sovereignty,\" and still share a **currency** with Canada.",
+        "note": "Britain took Québec from France in **1763** and a British law made it a province of Canada in **1867**. The question is our short version. The real one proposed that Québec make its own laws, \"in other words, sovereignty,\" and still share a **currency** with Canada.",
         "slips": [
           {
             "word": "Oui",
@@ -858,7 +859,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
                 "name": "Angola",
                 "asked": "To choose its future, and talks",
                 "answer": "\"A province.\" Arrests",
-                "end": "A coup in Lisbon, 1974; free 1975"
+                "end": "Coup in Lisbon, 1974; agreement, and free, 1975"
               }
             ]
           }
@@ -876,7 +877,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
             },
             {
               "name": "Québec",
-              "text": "Self-rule, a shared currency. Two votes"
+              "text": "Sovereignty, a shared currency. Two votes"
             }
           ]
         }
@@ -886,11 +887,11 @@ window.BEHISTORICAL_STUDENT_DECK = {
       "kind": "sentence-frame",
       "eyebrow": "VII · Put It Together · Make a Connection",
       "title": "Two events are not a connection until you say how.",
-      "footer": "Good linking words: **showed**, **pushed**, **made it harder to**, **gave them a reason to**. Use this in the Skill Builder.",
+      "footer": "Good linking words: **showed**, **pushed**, **gave them a reason to**, and for a contrast, **while**. Use this in the Skill Builder.",
       "kc": "Unit 8: Learning Objective F",
       "template": {
         "largeLabels": true,
-        "frame": "{{one event}} is connected to {{another event}} because {{what the first did to the second}}. I can tell because {{a date or a detail}}.",
+        "frame": "{{one event}} is connected to {{another event}} because {{how: a cause, a lesson or a contrast}}. I can tell because {{a date or a detail}}.",
         "exampleLabel": "Filled in, for two events from today",
         "example": "**The shooting of three ex-soldiers in Accra** is connected to **Nkrumah's election from prison** because **it helped to build support for a party that wanted self-government now**. I can tell because **riots followed the shooting, and then Britain agreed to an election, which his party won**."
       }

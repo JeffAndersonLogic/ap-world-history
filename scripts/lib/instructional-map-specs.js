@@ -2038,7 +2038,7 @@ module.exports = [
       { at: [79, 23], label: 'India', note: 'and Pakistan, 1947', side: 'right', labelAt: [72, 2], dot: 0 },
       { at: [-1.2, 7.5], label: 'Gold Coast', note: 'Ghana, 1957', side: 'left', labelAt: [-22, -6], dot: 0 },
       { at: [-7, 17], label: 'French West Africa', note: 'Guinea 1958, the rest 1960', side: 'left', labelAt: [-30, 22], dot: 0 },
-      { at: [107, 16], label: 'Vietnam', note: 'war with France, 1946 to 1954', side: 'right', labelAt: [113, 31], dot: 0 },
+      { at: [107, 16], label: 'Vietnam', note: '1954', side: 'right', labelAt: [113, 31], dot: 0 },
       { at: [2.6, 29], label: 'Algeria', note: '1962', side: 'right', labelAt: [30, 48], dot: 0 },
       { at: [17.5, -12.3], label: 'Angola', note: '1975', side: 'right', labelAt: [48, -20], dot: 0 },
       { at: [74.3, 31.5], label: 'Lahore', note: 'Muslim League, 1940', side: 'right', labelAt: [86, 42] },
@@ -2047,7 +2047,8 @@ module.exports = [
     ],
     legend: [
       { kind: 'area', tone: 'gold', text: 'Left the empire by talks' },
-      { kind: 'area', tone: 'plum', text: 'Left the empire after a war' }
+      { kind: 'area', tone: 'plum', text: 'Left the empire after a war' },
+      { kind: 'dot', text: 'A movement that wanted something else' }
     ],
     note: 'BeHistorical instructional map, drawn from modern outlines, not the borders of the time. Many other colonies became independent in these years and are not shaded.'
   },

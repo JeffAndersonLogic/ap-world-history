@@ -436,7 +436,10 @@ function renderMap(spec) {
     const x = 18 + column * columnWidth;
     const y = 56 + (index % perColumn) * 33;
     const ink = routeColor(row.tone);
-    const swatch = row.kind === 'flow'
+    /* A dot row names what the city dots stand for (8.5, 2027-01-01). */
+    const swatch = row.kind === 'dot'
+      ? `<circle class="city" cx="${x + 20}" cy="${y - 6}" r="10"/>`
+      : row.kind === 'flow'
       ? `<circle class="badge" cx="${x + 15}" cy="${y - 7}" r="14"${row.tone ? ` style="fill:${ink}"` : ''}/><text class="badgenum" x="${x + 15}" y="${y - 1}" text-anchor="middle" font-size="16">${row.step || ''}</text><line x1="${x + 33}" x2="${x + 54}" y1="${y - 7}" y2="${y - 7}" stroke="${ink}" stroke-width="5" stroke-dasharray="9 7"/><path d="M${x + 54},${y - 13} L${x + 66},${y - 7} L${x + 54},${y - 1} Z" fill="${ink}"/>`
       : `<rect x="${x}" y="${y - 18}" width="40" height="23" rx="4" fill="${tone(row.tone).fill}" fill-opacity=".6" stroke="${tone(row.tone).stroke}" stroke-width="3"/>`;
     return `${swatch}<text class="small" x="${x + (row.kind === 'flow' ? 76 : 56)}" y="${y}">${esc(row.text)}</text>`;

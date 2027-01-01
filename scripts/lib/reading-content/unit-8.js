@@ -1063,7 +1063,7 @@ module.exports = {
       "Making Connections"
     ],
     "supportCards": {
-      "beforeYouRead": "<strong>Colonies left their empires by two roads, talks and war &rarr; on both roads people asked before they fought, and what the empire answered did most to decide the road &rarr; some groups wanted something else: more say inside the country, or a border of their own.</strong>",
+      "beforeYouRead": "<strong>Colonies left their empires by two roads, talks and war &rarr; on both roads people asked and pushed, and how the empire answered helped to decide the road &rarr; some groups wanted something else: more say inside the country, or a border of their own.</strong>",
       "readingTarget": "How did colonies leave their empires, why did some have to fight, and who wanted something different?"
     },
     "vocabulary": [
@@ -1090,11 +1090,11 @@ module.exports = {
         "blocks": [
           {
             "type": "p",
-            "html": "Sunday, 28 September 1958. In Conakry, the capital of the French colony of Guinea, in West Africa, people are going to vote. Each voter gets two slips of paper. The white one says <em>Oui</em>, Yes. The other says <em>Non</em>, No."
+            "html": "Sunday, 28 September 1958. In Conakry, the capital of the French colony of Guinea, in West Africa, people are going to vote. Each voter is supposed to get two slips of paper. The white one says <em>Oui</em>, Yes. The other says <em>Non</em>, No."
           },
           {
             "type": "p",
-            "html": "Yes means that Guinea will run many of its own affairs but stay tied to France. No means full independence, at once. A month earlier the leader of France, Charles de Gaulle, had come to Conakry and said so in public. Guinea could take its independence, he said, \"on 28 September by saying 'No.'\" France would not stand in the way, but there would be \"consequences.\""
+            "html": "The question is about a new constitution that France has written. To say Yes is to accept it: Guinea will run many of its own affairs but stay tied to France. No means full independence, at once. A month earlier the leader of France, Charles de Gaulle, had come to Conakry and said so in public. Guinea could take its independence, he said, \"on 28 September by saying 'No.'\" France would not stand in the way, but there would be \"consequences.\""
           },
           {
             "type": "p",
@@ -1156,7 +1156,7 @@ module.exports = {
         "blocks": [
           {
             "type": "p",
-            "html": "Some colonies left without fighting a war against their empire. That does not mean it was easy, or that anyone was simply given freedom."
+            "html": "Some colonies left without a long war of independence. That does not mean it was easy, or that anyone was simply given freedom."
           },
           {
             "type": "p",
@@ -1187,7 +1187,7 @@ module.exports = {
           },
           {
             "type": "p",
-            "html": "<strong>Vietnam.</strong> The paper that Ho Chi Minh signed in March 1946 did not last. He and France could not agree on what \"free\" meant, or on whether the south was part of the deal. In November French ships shelled the port of Haiphong (\"hi-fong\"). By the end of the year it was war. It lasted almost eight years. In May 1954 Vietnamese forces captured a large French base at <span class=\"kt\">Dien Bien Phu</span> (\"dyen byen foo\"), after a siege of 56 days. That summer, at a meeting in Geneva, Switzerland, France agreed to leave. Vietnam was free of France, and it was split in two."
+            "html": "<strong>Vietnam.</strong> Ho Chi Minh had first asked in 1919, when he sent a list of requests to the peace talks in Paris (Topic 8.1). The leaders there did nothing about it. The paper that he signed with France in March 1946 did not last. He and France could not agree on what \"free\" meant, or on whether the south was part of the deal. There had been fighting in the south since September 1945, when French forces took back the city of Saigon. In November 1946 French ships shelled the northern port of Haiphong (\"hi-fong\"). By the end of the year the war had spread across the country. It lasted until 1954. In May 1954 Vietnamese forces captured a large French base at <span class=\"kt\">Dien Bien Phu</span> (\"dyen byen foo\"), after a siege of 56 days. That summer, at a meeting in Geneva, Switzerland, France agreed to leave. Vietnam was free of France, but it was divided at a line that was supposed to be temporary."
           },
           {
             "type": "p",
@@ -1195,7 +1195,7 @@ module.exports = {
           },
           {
             "type": "p",
-            "html": "<strong>Angola.</strong> This was a colony of Portugal, in southern Africa. In June 1960 the leaders of an Angolan nationalist movement, who were living outside the country, wrote to Portugal's government. They asked that Angola be allowed to choose its own future, and they asked for talks. The newspaper of Portugal's ruling party made fun of them. A province, it said, does not have a future of its own to choose. More arrests followed. Early in 1961 farmers who were forced to grow cotton refused to work, and the army attacked them. Uprisings followed, and a war began. It went on until April 1974, when officers in Portugal's own army, tired of fighting in Africa, overthrew their government. The new one agreed to let Angola go, in 1975."
+            "html": "<strong>Angola.</strong> This was a colony of Portugal, in southern Africa. In June 1960 the leaders of an Angolan nationalist movement, who were living outside the country, wrote to Portugal's government. They asked that Angola be allowed to choose its own future, and they asked for talks. The newspaper of Portugal's ruling party made fun of them. A province, it said, does not have a future of its own to choose. More arrests followed. Early in 1961 farmers who were forced to grow cotton refused to work, and the army attacked them. Uprisings followed, and a war began. Thirteen years later, in April 1974, officers in Portugal's own army, tired of fighting in Africa, overthrew their government. The new one made cease-fires with the Angolan movements. In January 1975 it signed an agreement with them, and that November Angola was independent."
           }
         ],
         "callout": {
@@ -1214,7 +1214,7 @@ module.exports = {
           },
           {
             "type": "p",
-            "html": "The biggest difference was what the empire answered. Three things help to explain the answer."
+            "html": "One large difference was how the empire answered. Three things help to explain the answer."
           },
           {
             "type": "p",
@@ -1253,15 +1253,15 @@ module.exports = {
           },
           {
             "type": "p",
-            "html": "<strong>An ethnic and regional movement.</strong> In 1914 Britain had joined many different peoples into one colony, Nigeria. It became independent in 1960, by talks. In 1966, after soldiers had twice taken over the government, mobs and soldiers in the north killed thousands of Igbo (\"ee-boh\") people. More than a million fled to their home region in the southeast. In January 1967 Nigeria's leaders met and agreed to give the regions more power, but they soon disagreed about what they had promised. In May the southeast declared itself a new country, <span class=\"kt\">Biafra</span> (\"bee-ah-fruh\"). Nigeria's government fought to stop it, and its blockade kept food out. Estimates of the dead run from about 500,000 to 3 million. Most died of hunger, and nobody could keep count. In January 1970 Biafra gave up. Most African governments took Nigeria's side. In 1964 they had promised one another to respect the borders they had when they became independent."
+            "html": "<strong>An ethnic and regional movement.</strong> In 1914 Britain had joined many different peoples into one colony, Nigeria. It became independent in 1960, by talks. In 1966 soldiers took over the government twice. In the same year, in several waves, mobs and soldiers in the north killed thousands of Igbo (\"ee-boh\") people. More than a million fled to their home region in the southeast. In January 1967 Nigeria's leaders met and agreed to give the regions more power, but they soon disagreed about what they had promised. In May the southeast declared itself a new country, <span class=\"kt\">Biafra</span> (\"bee-ah-fruh\"). Nigeria's government fought to stop it, and its blockade kept food out. Estimates of the dead run from about 500,000 to 3 million. Most died of hunger, and nobody could keep count. In January 1970 Biafra gave up. Most African governments took Nigeria's side. In 1964 they had promised one another to respect the borders they had when they became independent."
           },
           {
             "type": "p",
-            "html": "<strong>A movement with a ballot.</strong> In Canada most people speak English, but in the province of Québec most speak French. Québec was a French colony until Britain took it in 1763. In 1867 Britain joined it with other colonies to make Canada. From the 1960s many <span class=\"kt\">Québécois</span> (\"kay-beck-wah\") felt that their language was in danger and that English speakers held the best jobs. In 1968 a new party began to ask for a Québec that would govern itself but still share a currency with Canada. It put the question to the voters in 1980, and about 60 in every 100 said No. In 1995 a second question was more direct: should Québec \"become sovereign,\" which means rule itself completely, after offering Canada a partnership? This time No won by about one vote in every hundred."
+            "html": "<strong>A movement with a ballot.</strong> In Canada most people speak English, but in the province of Québec most speak French. Québec was a French colony until Britain took it in 1763. In 1867 several British colonies agreed to join together as Canada, and a British law made it happen. Québec became one of the provinces. From the 1960s many <span class=\"kt\">Québécois</span> (\"kay-beck-wah\") felt that their language was in danger and that English speakers held the best jobs. In 1968 a new party began to ask for a <em>sovereign</em> Québec, one that ruled itself completely, but still shared a currency with Canada. In 1980 it asked the voters for permission to bargain for this, and about 60 in every 100 said No. In 1995 a second question was more direct: should Québec \"become sovereign,\" after offering Canada a partnership? This time No won by about one vote in every hundred."
           },
           {
             "type": "p",
-            "html": "So who gets asked, and when? Guinea was asked about independence in 1958. Algeria was asked too, but only after a war. Québec was asked twice about ruling itself. Biafra was never asked. By the end, most of the flags had changed, and most of the borders had not."
+            "html": "So who gets asked, and when? Guinea was asked about independence in 1958. Algeria was asked too, but only after a war. Québec was asked twice about ruling itself. In Biafra an assembly of leaders called for independence, but the people never got a vote of their own. By the end, most of the flags had changed, and most of the borders had not."
           }
         ],
         "callout": {
