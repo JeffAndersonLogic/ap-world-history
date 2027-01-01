@@ -563,7 +563,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
         ],
         "verdict": {
           "label": "Verdict",
-          "text": "Real gains in schooling. Slow growth, and a promise of choice that was not kept."
+          "text": "Real gains in schooling. Slow growth. Families were first asked to move, then forced."
         }
       }
     },
@@ -655,6 +655,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           "label": "Home",
           "text": "**Remittances**: money sent home for food, school and a new house. Letters, visits and new ideas go with it."
         },
+        "chipsLabel": "Three examples",
         "chips": [
           "South Asians in Britain",
           "Algerians in France",
@@ -707,9 +708,9 @@ window.BEHISTORICAL_STUDENT_DECK = {
           {
             "name": "The country",
             "note": "Pakistan, Israel, Cambodia",
-            "before": "London and Paris ruled, and drew the lines",
+            "before": "Britain and France ruled",
             "after": "New governments",
-            "kept": "Borders that empires had drawn"
+            "kept": "Some old lines (Cambodia). War made others (Israel)"
           },
           {
             "name": "The house",

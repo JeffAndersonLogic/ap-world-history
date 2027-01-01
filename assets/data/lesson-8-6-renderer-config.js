@@ -78,7 +78,8 @@
   lesson.map = {
     ...lesson.map,
     key: [
-      { label: 'A new border made a new state', detail: 'Gold. India and Pakistan, Israel, and Cambodia.' },
+      { label: 'A new border made a new state', detail: 'Gold. India, Israel and Cambodia.' },
+      { label: 'Pakistan, in two parts', detail: 'Blue. Cut out of British India in 1947. The eastern part is now Bangladesh.' },
       { label: 'The government took charge of the economy', detail: 'Green. Egypt, Sri Lanka and Tanzania. India did too.' },
       { label: 'The road to the old ruler\'s city', detail: 'Purple arrows. South Asians to Britain, Algerians to France, Filipinos to the United States.' }
     ]
@@ -100,7 +101,7 @@
 
   lesson.beInTheRoom = {
     url: '../beintheroom/unit-8/before-the-water.html',
-    desc: 'A farm family in the hills of Mirpur, Pakistan, in January 1963. A new dam will put your village under a lake. There will be some money, some land a long way off, and a cousin in England. Who goes, who stays, and what do you do with the house?'
+    desc: 'A farm family near the town of Mirpur, in the part of Kashmir that Pakistan runs, in January 1963. A new dam will put your village under a lake. There will be some money, some land a long way off, and a cousin in England. Who goes, who stays, and what do you do with the house?'
   };
 
   lesson.beSurreal = {
@@ -109,7 +110,7 @@
   "intro": "Abu Simbel, in the far south of Egypt, January 1966. A crane lifts the knees off a king.",
   "detail": "Workers are cutting a mountain temple into blocks, and every block gets a number. The people who live nearby have already been moved.",
   "text": "The lake behind Egypt's new High Dam was going to cover the temple of Abu Simbel, which King Ramses II had cut into a cliff more than 3,000 years before. So engineers from many countries sawed it into more than 1,000 blocks, some as heavy as 30 tons. They gave each block a number and lifted them all away. Then they put the temple back together 64 meters higher up, inside a hill that they had built for it. The work took more than four years and cost about 40 million dollars, and about fifty countries helped to pay. The same lake covered the homes of about 100,000 Nubian people in Egypt and Sudan. Their villages were not numbered or lifted. Trains, boats and buses took the families to new towns, some of them hundreds of miles away. In Sudan some families took the wooden keys out of their front doors before they left, to remember. Today visitors can walk into the temple. Nobody can walk into the villages.",
-  "prompt": "What could a temple be that a village could not? Who wanted each one saved? Then make the larger connection. In two or three sentences, explain what the two stories together show about who gains and who pays when a new government takes charge of a country's development."
+  "prompt": "Why do you think that people in about fifty countries paid to save the temple, while the villages went under the water? Then make the larger connection. In two or three sentences, explain what the two stories together show about who gains and who pays when a new government takes charge of a country's development."
 };
 
   lesson.skillBuilder = {
@@ -228,7 +229,7 @@
     "alt": "Part of a yellowed magazine page with two photographs. In one, men work at a machine on a building site. In the other, a man in a work cap bends over heavy sacks. A caption in French is printed underneath.",
     "url": "../assets/images/commons/19520215-regards-comment-vivent-les-130-000-nord-africains-a-paris-pag-d35821.jpg",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:19520215_-_Regards_-_Comment_vivent_les_130_000_Nord-Africains_%C3%A0_Paris_-_page_6.jpg",
-    "caption": "From an article called \"How do the 130,000 North Africans in Paris live?\" Most of them were Algerians. The caption says that many are out of work, that they are given the dirtiest jobs, and that \"they are paid less for the same work than French workers.\" It adds that a union had won equal pay on this building site. Regards was a magazine close to the French Communist Party. Public domain.",
+    "caption": "15 February 1952. From an article called \"How do the 130,000 North Africans in Paris live?\" Most of them were Algerians. The caption says that many are out of work, that they are given the dirtiest jobs, and that \"they are paid less for the same work than French workers.\" It adds that a union had won equal pay on this building site. Regards was a magazine close to the French Communist Party. Public domain.",
     "prompt": "NOTICE the date. Was Algeria still ruled by France? NOTICE also what the men are building or carrying. INFER why France wanted these workers and why they came. Who made this magazine, and what might it want its French readers to do?"
   }
 ];

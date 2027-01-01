@@ -206,7 +206,7 @@ window.BEHISTORICAL_LESSON = {
         bullets: [
           "Many colonies had been run to send out a few raw goods, and much of what was worth owning belonged to outsiders. So new governments stepped in. To **nationalize** is to make something the property of the government.",
           "**Egypt.** In July 1956 the United States and Britain took back their offer of money for a dam at Aswan. A week later **Gamal Abdel Nasser** nationalized the Suez Canal company. The Soviet Union lent money. The **Aswan High Dam** was finished in 1970. Its lake drowned the homeland of about 100,000 Nubians.",
-          "**India.** In 1969 **Indira Gandhi** nationalized the 14 largest private banks, whose owners were Indian. Banks had to open branches in the countryside.",
+          "**India.** In 1969 **Indira Gandhi** nationalized the 14 largest private banks, whose owners were Indian. Banks had to open branches in the countryside. But in 1974 more than half of all Indians were still poor.",
           "**Sri Lanka** (then Ceylon). **Sirimavo Bandaranaike** was the first woman in the world elected prime minister. Her government took over property of American and British oil companies, and in 1975 the big tea estates. A year later tea still brought in 44 percent of what the country earned abroad.",
           "**Tanzania.** In 1967 **Julius Nyerere** and his party promised \"self-reliance.\" The government took over the banks. It asked families to move into shared villages, and from 1973 it ordered them to. Schools spread, and the economy grew slowly."
         ],
@@ -251,7 +251,7 @@ window.BEHISTORICAL_LESSON = {
       {
         title: "VII. Put It Together",
         bullets: [
-          "Retell your page as a ring with four keys: the country, the house, the economy and the old door. For each one, say who held it before, who held it after, and what kept going.",
+          "Use your chart to retell the four keys to yourself: the country, the house, the economy and the old door. For each one, say who held it before, who held it after, and what kept going.",
           "Which key changed hands the most completely? Which one changed the least? Give a place and a fact.",
           "Then look across the four. What is the largest change? What is the strongest thing that kept going?",
           "Governments changed. But inside new countries and old ones, many people still had no say. **What do you do about a power that will not listen?** That is Topic 8.7."
@@ -271,13 +271,13 @@ window.BEHISTORICAL_LESSON = {
     url: "../assets/images/instructional-maps/topic-8-6.svg",
     sourceUrl: "../assets/images/instructional-maps/topic-8-6.svg",
     caption: "A BeHistorical instructional map: new states, governments that took charge of the economy, and three roads to the country that used to rule. It is drawn with modern outlines, so its borders are not exactly those of the time.",
-    intro: "Two colors for two keys. Three arrows for the old door.",
-    prompt: "Find Lahore and Jerusalem. What color is the land around Lahore, and what does that color mean? Next, follow arrow 1 from end to end. Who ruled the place where it starts, before 1947? Now do the same for arrows 2 and 3, and say what the three arrows have in common. Then name one thing about a new border that this map cannot show you.",
+    intro: "Colors for two of the keys. Three arrows for the old door.",
+    prompt: "Find Lahore and Jerusalem. Lahore sits where two colors meet. What does each color mean, and what happened there in 1947? Next, follow arrow 1 from end to end. Who ruled the place where it starts, before 1947? Now do the same for arrows 2 and 3, and say what the three arrows have in common. Then name one thing about a new border that this map cannot show you.",
     notes: [
-      "**Gold** marks places where a new border made a new state: India and Pakistan in 1947, Israel in 1948 and Cambodia in 1953. Israel and the Palestinian territories are very small on this map, under the dot for Jerusalem.",
+      "**Gold** marks places where a new border made a new state: India in 1947, Israel in 1948 and Cambodia in 1953. **Blue** marks Pakistan, which was cut out of British India in 1947. Israel and the Palestinian territories are very small on this map, under the dot for Jerusalem.",
       "**Green** marks places where the government took charge of the economy in today's story: Egypt, Sri Lanka and Tanzania. India's government did too.",
       "**Purple arrows** show three migrations to the country that used to rule. An arrow joins two places. It is not a route.",
-      "Bangladesh, shaded with India and Pakistan, was the eastern part of Pakistan until 1971.",
+      "Pakistan had two parts. The eastern part became a separate country, Bangladesh, in 1971.",
       "Many more states became independent in these years. These are the ones in today's story."
     ]
   },

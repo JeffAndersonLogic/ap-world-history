@@ -69,4 +69,6 @@ NARROWED, REMOVED or NEEDS JEFF.
 | 61 | A hotel close by was blown up in early January 1948 | Deep reading | Semiramis Hotel, Qatamon, 5 January 1948; the Haganah accepted responsibility | VERIFIED |
 | 62 | Egypt and Sudan agreed on the flooding in 1959 | Deep reading | Nile Waters Agreement, 8 November 1959 | VERIFIED |
 
+| 63 | India, 1974: more than half of the people were still poor by the government's count | First & 10, lecture card IV, slide notes | Planning Commission, in the Government of India's Economic Survey tables: 54.9 percent in 1973-74 | VERIFIED |
+
 ## Review findings

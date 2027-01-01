@@ -527,7 +527,7 @@ window.BEHISTORICAL_TEACHING = {
         keys: ['Why? Colonies were run to send out raw goods', 'From whom? Look at India', 'Ceylon became Sri Lanka in 1972', 'India: 1,800 rural branches to 35,000', 'Strong role, not one system'],
         land: [
           'Many colonies had been run to send out a few raw goods, and much of what was worth owning belonged to outsiders. So leaders turned to the one tool they now had, the government.',
-          'India is the lit lever because its bank owners were Indian. The goal was not only to push out foreigners. The banks lent mostly to big business, and few had an office in a village. There were about 1,800 rural branches in 1969 and about 35,000 in 1991. Economists have found that the new branches helped to lower poverty in the countryside.',
+          'India is the lit lever because its bank owners were Indian. The goal was not only to push out foreigners. The banks lent mostly to big business, and few had an office in a village. There were about 1,800 rural branches in 1969 and about 35,000 in 1991. Economists have found that the new branches helped to lower poverty in the countryside. It did not end: by the government\'s count, more than half of all Indians were still poor in 1974.',
           'Bandaranaike was the first woman in the world to be elected prime minister, in 1960. When her government took over American and British oil property, the United States cut off aid.',
           'These governments were not all alike. India and Ceylon held free elections. Egypt and Tanzania each had one ruling party.'
         ],
@@ -597,7 +597,7 @@ window.BEHISTORICAL_TEACHING = {
           { item: 'Schools and clinics', result: 'partly', resultText: 'Mostly', text: 'By the early 1980s, one of the **highest rates of reading** in Africa.' },
           { item: 'Stand on our own feet', result: 'partly', text: 'Still sold coffee, cotton and sisal abroad, and still took **foreign aid**.' }
         ],
-        verdict: { label: 'Verdict', text: 'Real gains in schooling. Slow growth, and a promise of choice that was not kept.' }
+        verdict: { label: 'Verdict', text: 'Real gains in schooling. Slow growth. Families were first asked to move, then forced.' }
       },
       notes: {
         minutes: 3,
@@ -669,6 +669,7 @@ window.BEHISTORICAL_TEACHING = {
         away: { tag: 'Work', name: 'The old ruler\'s city', note: 'London, Paris, Los Angeles' },
         out: { label: 'Out', text: '**Workers** for the night shift, the building site and the hospital. Languages, foods, music and faiths go with them.' },
         back: { label: 'Home', text: '**Remittances**: money sent home for food, school and a new house. Letters, visits and new ideas go with it.' },
+        chipsLabel: 'Three examples',
         chips: ['South Asians in Britain', 'Algerians in France', 'Filipinos in the United States']
       },
       notes: {
@@ -713,7 +714,7 @@ window.BEHISTORICAL_TEACHING = {
       template: {
         heads: ['Before', 'After', 'Kept going'],
         keys: [
-          { name: 'The country', note: 'Pakistan, Israel, Cambodia', before: 'London and Paris ruled, and drew the lines', after: 'New governments', kept: 'Borders that empires had drawn' },
+          { name: 'The country', note: 'Pakistan, Israel, Cambodia', before: 'Britain and France ruled', after: 'New governments', kept: 'Some old lines (Cambodia). War made others (Israel)' },
           { name: 'The house', note: 'Punjab, Bengal, Palestine', before: 'Families on both sides of a new line', after: 'Strangers, often refugees too', kept: 'Memory and claims' },
           { name: 'The economy', note: 'Egypt, India, Tanzania, Sri Lanka', before: 'Foreign companies, and some local owners', after: 'The government', kept: 'The same crops; loans from outside' },
           { name: 'The old door', note: 'Britain, France, United States', before: 'Open to people from the empire', after: 'Open, with new rules', kept: 'Workers out, money home' }
