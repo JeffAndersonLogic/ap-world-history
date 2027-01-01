@@ -72,6 +72,8 @@
     <path class="flow" d="M1342.2,422.2 Q1475.2,429.3 1582.2,350.0" stroke-dasharray="18 13" style="stroke:#6B4A5A" marker-end="url(#arrow-plum)"/>
     <circle class="badge" cx="1468.7" cy="407.7" r="17" style="fill:#6B4A5A"/>
     <text class="badgenum" x="1468.7" y="414.7" text-anchor="middle">3</text>
+    <path class="flow" d="M0.0,341.7 Q127.3,303.8 260.0,297.2" stroke-dasharray="18 13" style="stroke:#6B4A5A" marker-end="url(#arrow-plum)"/>
+    
   </g>
   <g id="region-labels">
     
@@ -121,5 +123,5 @@
   </g>
 
   <rect x="0" y="948" width="1600" height="52" fill="url(#paper)" opacity=".93"/>
-  <text class="tiny" x="46" y="980">Drawn from modern outlines, not the borders of the time. Arrows join two places; they are not routes. Arrow 3 crosses the Pacific Ocean.</text>
+  <text class="tiny" x="46" y="980">Drawn from modern outlines, not the borders of the time. Arrows join two places; they are not routes. Arrow 3 crosses the Pacific: the right edge and the left edge are the same ocean. India&apos;s government took charge of its banks too, in 1969.</text>
 </svg>

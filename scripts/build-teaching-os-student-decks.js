@@ -507,6 +507,15 @@ const DECKS = [
     backUrl: 'lesson-8-5-decolonization.html#lecture'
   },
   {
+    key: '8.6',
+    sources: [
+      'teacher/data/topic-8-6-teaching-base.js',
+      'teacher/data/topic-8-6-presentation-assets.js'
+    ],
+    student: 'assets/data/presentations/topic-8-6-student.js',
+    backUrl: 'lesson-8-6-newly-independent-states.html#lecture'
+  },
+  {
     // Combined lesson: Topics 7.1 and 7.2 (docs/claude/combined-lessons.md).
     key: '7.12',
     sources: [
@@ -770,7 +779,8 @@ function buildDeck(deck) {
     '8.2': topic31Slides,
     '8.3': topic31Slides,
     '8.4': topic31Slides,
-    '8.5': topic31Slides
+    '8.5': topic31Slides,
+    '8.6': topic31Slides
   };
   return {
     meta: {

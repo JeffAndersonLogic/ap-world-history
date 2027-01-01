@@ -2077,7 +2077,9 @@ module.exports = [
     flows: [
       { from: [72, 30], to: [-0.1, 52.5], via: [[50, 57]], tone: 'plum', label: 'South Asians to Britain' },
       { from: [3, 36.5], to: [2.4, 47.5], tone: 'plum', label: 'Algerians to France' },
-      { from: [122, 14], to: [176, 27], tone: 'plum', label: 'Filipinos to the United States' }
+      { from: [122, 14], to: [176, 27], tone: 'plum', label: 'Filipinos to the United States' },
+      // Arrow 3 again, coming in from the left edge (no label, so no second badge).
+      { from: [-180, 28.5], to: [-121.5, 36.5], tone: 'plum', bow: -0.06 }
     ],
     legend: [
       { kind: 'area', tone: 'gold', text: 'A new border made a new state' },
@@ -2086,6 +2088,6 @@ module.exports = [
       { kind: 'flow', step: 2, tone: 'plum', text: 'Algerians to France' },
       { kind: 'flow', step: 3, tone: 'plum', text: 'Filipinos to the United States' }
     ],
-    note: 'Drawn from modern outlines, not the borders of the time. Arrows join two places; they are not routes. Arrow 3 crosses the Pacific Ocean.'
+    note: 'Drawn from modern outlines, not the borders of the time. Arrows join two places; they are not routes. Arrow 3 crosses the Pacific: the right edge and the left edge are the same ocean. India\'s government took charge of its banks too, in 1969.'
   }
 ];

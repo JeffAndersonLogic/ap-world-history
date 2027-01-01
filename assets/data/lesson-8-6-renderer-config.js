@@ -1,13 +1,11 @@
 // lesson-8-6-renderer-config.js
 // Topic 8.6, Newly Independent States
+// Rebuilt 2027-01-01 from docs/TOPIC-8-6-STORY-DRAFT.md. The deck models skill 3.D on Egypt
+// and the Skill Builder practices it on India, Sri Lanka and Tanzania. Checkpoint 2 asks for
+// the CED's reasoning process, continuity and change, on a country that the student chooses.
+// No surface writes a finished checkpoint answer.
 // RUNTIME-AUTHORITATIVE: all College Board CED text below is verbatim from the
 // AP World History: Modern CED and must not be paraphrased or truncated.
-//
-// Dual-LO topic: GOV/LO G (boundary redrawing → new states + conflict/displacement)
-// + ECN/LO H (economic changes and continuities from decolonization).
-// The renderer's normalizedKeyConcepts() iterates the full collegeBoardKeyConcepts
-// array with no entry-count limit, both pairs and all illustrative examples
-// are rendered via standard cb-card elements. No renderer modification required.
 (() => {
   const lesson = window.BEHISTORICAL_LESSON;
   if (!lesson) return;
@@ -66,125 +64,173 @@
 
   lesson.first10 = {
     ...lesson.first10,
-    title: 'First & 10: Newly Independent States',
+    title: 'First & 10: Who Holds the Keys?',
     embedUrl: 'first-and-10-topic-8-6-newly-independent-states-capture.html?v=response-id-fix-v1',
-    note: 'Read the First & 10 narrative, answer the three questions, build your AI Coach prompt, then return to the 8.6 lesson path.'
+    note: 'Read the First & 10, answer the three questions and rate your confidence, then return to the 8.6 lesson path.'
+  };
+
+  lesson.classPresentation = {
+    title: 'Class Slides: Who Holds the Keys?',
+    desc: 'A grandmother in Lahore locks her door in August 1947 and never opens it again. Follow the keys: to new countries, to houses, to the economy, and to the old ruler\'s city. What changed hands, and what kept going?',
+    url: 'presentation-topic-8-6-student.html'
   };
 
   lesson.map = {
     ...lesson.map,
     key: [
-      { label: 'Pakistan (1947)', detail: 'Created through the Partition of British India, the Radcliffe Line drawn in six weeks divided Punjab and Bengal, producing one of the largest forced migrations in history. Approximately 10–20 million people displaced; an estimated 200,000–2 million killed in intercommunal violence.' },
-      { label: 'Israel (1948)', detail: 'Created through the end of the British Mandate for Palestine, the UN Partition Plan (Resolution 181) proposed separate Jewish and Arab states. Israel declared independence May 14, 1948; the 1948 Arab-Israeli War immediately followed, displacing approximately 700,000 Palestinian Arabs (the Nakba).' },
-      { label: 'Cambodia (1953)', detail: 'Independence from French Indochina through King Norodom Sihanouk\'s diplomacy. Boundaries inherited from French colonial administrative divisions of mainland Southeast Asia.' },
-      { label: 'Egypt (economic development)', detail: 'Nasser\'s nationalization of the Suez Canal (1956) funded the Aswan High Dam (built with Soviet assistance). Arab socialism model: nationalization of banks, insurance, and major industries under state direction.' },
-      { label: 'Tanzania (economic development)', detail: 'Nyerere\'s 1967 Arusha Declaration committed Tanzania to ujamaa, African socialist communal villages. Nationalization of banks and industry; non-aligned Cold War stance; rural development as economic foundation.' }
+      { label: 'A new border made a new state', detail: 'Gold. India and Pakistan, Israel, and Cambodia.' },
+      { label: 'The government took charge of the economy', detail: 'Green. Egypt, Sri Lanka and Tanzania. India did too.' },
+      { label: 'The road to the old ruler\'s city', detail: 'Purple arrows. South Asians to Britain, Algerians to France, Filipinos to the United States.' }
     ]
   };
 
+  const COMMONS = '../assets/images/commons/';
   lesson.stableImages = {
-    map: 'https://commons.wikimedia.org/wiki/Special:FilePath/Decolonization_of_the_Americas.png',
-    first10: 'https://commons.wikimedia.org/wiki/Special:FilePath/Decolonization_of_the_Americas.png',
-    contentDelivery: 'https://commons.wikimedia.org/wiki/Special:FilePath/Decolonization_of_the_Americas.png',
-    beSurreal: 'https://commons.wikimedia.org/wiki/Special:FilePath/Sirimavo_Bandaranaike.jpg',
-    skill: '../assets/images/commons/aswan-high-dam-1c45b5.jpg',
-    checkpoint1: '../assets/images/commons/millions-fled-across-the-border-to-the-other-country-e20147.jpg',
-    evidence: '../assets/images/commons/lord-mountbatten-swears-in-jawaharlal-nehru-as-the-first-prime-ministe-2938fb.jpg',
-    source: 'https://commons.wikimedia.org/wiki/Special:FilePath/Jawaharlal_Nehru_1947.jpg',
-    beInTheRoom: '../assets/images/commons/millions-fled-across-the-border-to-the-other-country-e20147.jpg',
-    checkpoint2: 'https://commons.wikimedia.org/wiki/Special:FilePath/Decolonization_of_the_Americas.png'
+    map: lesson.map.url,
+    first10: '../assets/images/commons/a-refugee-train-punjab-1947-3a7305.jpg',
+    contentDelivery: '../assets/images/commons/columns-of-refugees-from-west-punjab-903c6a.jpg',
+    beSurreal: '../assets/images/commons/dismantling-of-the-statues-of-the-great-temple-863703.jpg',
+    skill: '../assets/images/commons/nasser-cheered-by-supporters-in-1956-53bd2b.jpg',
+    checkpoint1: '../assets/images/commons/declaration-of-state-of-israel-1948-f3deee.jpg',
+    evidence: '../assets/images/commons/ceylon-tea-stamp-1947-093419.jpg',
+    source: COMMONS + 'julius-nyerere-180669.jpg',
+    beInTheRoom: '../assets/images/module-art/unit-8/topic-8-6/beintheroom.svg',
+    checkpoint2: '../assets/images/commons/aswan-high-dam-construction-1964-2-88ca9b.jpg'
   };
 
   lesson.beInTheRoom = {
-    url: '../beintheroom/unit-8/line-through-punjab.html',
-    desc: 'New Delhi, September 1947. India has been independent for weeks. The Radcliffe Line has been published; millions are moving in both directions across the new India–Pakistan border in Punjab; violence and a refugee emergency are overwhelming local administration. You are a senior civil servant in Prime Minister Nehru\'s new government, advising the Emergency Committee of the Cabinet on how to respond to the crisis that is already consuming the subcontinent.'
+    url: '../beintheroom/unit-8/before-the-water.html',
+    desc: 'A farm family in the hills of Mirpur, Pakistan, in the winter of 1961. A new dam will put your village under a lake. There will be some money, some land a long way off, and a cousin in England. Who goes, who stays, and what do you do with the house?'
   };
+
+  lesson.beSurreal = {
+  "title": "BeSurreal: The Temple Had a Number on Every Stone",
+  "desc": "In the 1960s a dam was going to drown a temple and about a hundred villages. The world came to save the temple.",
+  "intro": "Abu Simbel, in the far south of Egypt, January 1966. A crane lifts the knees off a king.",
+  "detail": "Workers are cutting a mountain temple into blocks, and every block gets a number. The people who live nearby have already been moved.",
+  "text": "The lake behind Egypt's new High Dam was going to cover the temple of Abu Simbel, which King Ramses II had cut into a cliff more than 3,000 years before. So engineers from many countries sawed it into more than 1,000 blocks, some as heavy as 30 tons. They gave each block a number and lifted them all away. Then they put the temple back together 64 meters higher up, inside a hill that they had built for it. The work took more than four years and cost about 40 million dollars, and about fifty countries helped to pay. The same lake covered the homes of about 100,000 Nubian people in Egypt and Sudan. Their villages were not numbered or lifted. Trains, boats and buses took the families to new towns, some of them hundreds of miles away. In Sudan some families took the wooden keys out of their front doors before they left, to remember. Today visitors can walk into the temple. Nobody can walk into the villages.",
+  "prompt": "What could a temple be that a village could not? Who wanted each one saved? Then make the larger connection. In two or three sentences, explain what the two stories together show about who gains and who pays when a new government takes charge of a country's development."
+};
+
+  lesson.skillBuilder = {
+  "label": "Claims and evidence practice",
+  "title": "Support, Modify or Refute?",
+  "intro": "In class you tested an argument against three facts from Egypt. Now do it with three other countries. The argument is Kwame Nkrumah's, from 1965: a new state may look independent, but \"in reality its economic system and thus its political policy is directed from outside.\"",
+  "steps": [
+    {
+      "label": "Fact 1",
+      "text": "India, 1969. Indira Gandhi's government takes over the 14 largest private banks. The owners are Indian. The government then makes the banks open offices in the countryside, and the number of rural branches grows from about 1,800 to about 35,000 by 1991."
+    },
+    {
+      "label": "Fact 2",
+      "text": "Sri Lanka, 1975 and 1976. The government takes over the big tea estates, many of them from British companies. A year later tea still brings in 44 percent of what the country earns by selling abroad, and buyers in other countries still set the price."
+    },
+    {
+      "label": "Fact 3",
+      "text": "Tanzania, 1967. The Arusha Declaration says that a country cannot be really independent \"if a nation depends upon gifts and loans from another for its development.\" The government takes over the banks. It still goes on taking aid from several countries in the years that follow."
+    },
+    {
+      "label": "Say it first",
+      "text": "Put Nkrumah's claim in your own words. Who does he say is in charge of a new country's economy? You cannot test a claim that you cannot say."
+    },
+    {
+      "label": "Choose the verb",
+      "text": "Supports: the fact gives us a reason to believe him. Refutes: it shows that the claim, or a part of it, is wrong. Modifies: he is partly right, and the claim has to change. Good readers can disagree about the same fact. What matters is the reason you give."
+    }
+  ],
+  "prompt": "Choose two of the three facts. For each one, write two sentences. Say whether it supports, modifies or refutes Nkrumah's argument, and explain why, beginning the reason with \"because.\" Then write one sentence that changes his claim so that it fits both of your facts."
+};
 
   lesson.checkpoints = [
     {
-      title: 'Checkpoint 1: Economic Changes and Continuities from Decolonization',
-      subtitle: 'Checks Learning Target 3.',
-      cardDesc: 'Economic changes (state-led development) and continuities (migration ties to metropoles) resulting from decolonization.',
-      learningTargets: [lesson.learningTargets[2].target],
-      successCriteria: [lesson.successCriteria[2].criteria],
-      prompt: 'Explain the economic changes and continuities resulting from the process of decolonization. In your response: (1) explain how at least two of the four CED examples, Gamal Abdel Nasser\'s promotion of economic development in Egypt, Indira Gandhi\'s economic policies in India, Julius Nyerere\'s modernization in Tanzania, or Sirimavo Bandaranaike\'s economic policies in Sri Lanka, illustrate the pattern of newly independent governments taking on a strong role in guiding economic life to promote development; and (2) explain how at least one of the three CED migration examples, South Asians to Britain, Algerians to France, or Filipinos to the United States, illustrates an economic and cultural continuity that persisted between former colony and former colonizer after independence.',
-      responseType: 'Checkpoint 1',
-      terms: ['Nasser', 'Egypt', 'Suez Canal', 'nationalization', 'Aswan Dam', 'Indira Gandhi', 'India', 'five-year plan', 'nationalization', 'Nyerere', 'Tanzania', 'ujamaa', 'Arusha Declaration', 'Bandaranaike', 'Sri Lanka', 'Ceylon', 'state-led development', 'economic development', 'South Asians', 'Britain', 'Algerians', 'France', 'Filipinos', 'United States', 'migration', 'remittances', 'metropole', 'continuity', 'change', 'decolonization'],
-      focus: ['Name at least two CED leaders/governments and explain specifically how they guided economic life, what did they nationalize, what five-year plans did they pursue, what development model did they adopt?', 'Explain the continuity mechanism for at least one migration example: why did migration continue after independence, and what economic and cultural ties did it maintain?', 'Connect change and continuity: explain what changed economically with independence (who controls the economy) and what continued (migration and trade ties to the former colonizer).']
-    },
-    {
-      title: 'Checkpoint 2: Political Changes → Territorial, Demographic, and Nationalist Developments',
-      subtitle: 'Checks Learning Targets 1 and 2: how political change produced new borders, displaced people, and new national identities.',
-      cardDesc: 'AP-style explanation: how political changes at decolonization led to new state creation, conflict, and mass displacement.',
+      title: 'Checkpoint 1: The Line and the House',
+      subtitle: 'Checks Learning Targets 1 and 2, and Success Criteria 1 and 2.',
+      cardDesc: 'How a new border made a new state, and why people had to move.',
       learningTargets: [lesson.learningTargets[0].target, lesson.learningTargets[1].target],
       successCriteria: [lesson.successCriteria[0].criteria, lesson.successCriteria[1].criteria],
-      prompt: 'Explain how political changes in the period from c. 1900 to the present led to territorial, demographic, and nationalist developments. In your response: (1) explain how the redrawing of political boundaries after colonial withdrawal led to the creation of at least one new state, using Israel, Cambodia, or Pakistan as your example, and explain what specific political decisions or colonial withdrawals produced that state; (2) explain how boundary redrawing led to conflict and population displacement in either the Partition of India or the creation of the state of Israel, naming the specific populations displaced, the approximate scale of displacement, and the connection between the boundary decision and the human consequences; and (3) connect both parts to the Learning Objective: how did this political change (colonial withdrawal and boundary redrawing) produce a territorial change (new state), a demographic change (population displacement), and a nationalist development (new political identity)?',
+      prompt: 'Choose ONE: the Partition of India or the creation of Israel. Write two short paragraphs. (1) Explain how the new state got its border. Who decided it, and how? Give at least one date. (2) Explain how this led to conflict and made people leave their homes. Name at least TWO different groups of people who had to move, and say why each one left.',
+      responseType: 'Checkpoint 1',
+      skill: 'Causation',
+      terms: ['partition', 'Radcliffe Line', 'Punjab', 'Bengal', 'Pakistan', 'Hindus', 'Sikhs', 'Muslims', 'Palestine', 'United Nations', 'State of Israel', 'Palestinian Arabs', 'Nakba', 'Iraq', 'displacement', 'resettlement', 'because'],
+      focus: ['A date is not a reason. After "in August 1947," say what was decided, and by whom.', 'If you can name only one group of people who moved, look again. In both places people moved in more than one direction.', 'Connect the line to the people. Why did this border, in this place, make a family afraid to stay?']
+    },
+    {
+      title: 'Checkpoint 2: What Changed Hands, and What Kept Going',
+      subtitle: 'Checks Learning Targets 3 and 4, and Success Criteria 3 and 4.',
+      cardDesc: 'One change and one continuity in the economy, and one tie that migration kept going.',
+      learningTargets: [lesson.learningTargets[2].target, lesson.learningTargets[3].target],
+      successCriteria: [lesson.successCriteria[2].criteria, lesson.successCriteria[3].criteria],
+      prompt: 'Write two paragraphs about what changed and what kept going after independence. (1) Choose ONE country: Egypt, India, Sri Lanka or Tanzania. Explain one thing in its economy that changed because the government took charge, and one thing that kept going or that the change did not solve. Use a specific detail for each. (2) Choose ONE migration: South Asians to Britain, Algerians to France or Filipinos to the United States. Explain why people went there, and one economic or cultural tie that it kept going. End with one sentence: looking at both paragraphs, was there more change or more continuity? Say why.',
       responseType: 'Checkpoint 2',
-      terms: ['Partition', 'India', 'Pakistan', 'Radcliffe Line', 'Israel', 'Palestine', 'UN Partition Plan', 'Nakba', 'Cambodia', 'Norodom Sihanouk', 'British Mandate', 'boundary redrawing', 'population displacement', 'colonial withdrawal', 'new state', 'refugee', 'Arab-Israeli War', 'intercommunal violence', 'demographic', 'territorial', 'nationalist', 'decolonization'],
-      focus: ['Explain the specific mechanism: not just that a new state was created, but HOW the boundary decision produced it, who drew the line, what colonial withdrawal produced the vacuum, what political decisions were made.', 'For displacement: name both populations affected and the approximate scale. For Partition: 10–20 million displaced, up to 2 million killed. For Israel 1948: approximately 700,000 Palestinian Arabs displaced (Nakba); approximately 850,000 Jews from Arab countries emigrated to Israel.', 'Connect to the LO: territorial development (new map), demographic development (population movement), nationalist development (new political identity formed around new state or secessionist claim).']
+      skill: 'Continuity and Change',
+      terms: ['nationalize', 'Gamal Abdel Nasser', 'Suez Canal', 'Aswan High Dam', 'Indira Gandhi', 'banks', 'Sirimavo Bandaranaike', 'tea estates', 'Julius Nyerere', 'Arusha Declaration', 'self-reliance', 'metropole', 'remittances', 'although', 'still'],
+      focus: ['"The government took over" is half an answer. What did the country still sell, still borrow or still not solve?', 'A word like "although" or "still" helps you to put a change and a continuity in one sentence.', 'For the migration, say what traveled: money, a language, a skill, a religion. Then say between which two places.', 'Your last sentence is a judgment. Give the fact that made you decide.']
     }
   ];
 
-
   // ── Module 07, Evidence Lab ───────────────────────────────────────────────
+  // Every card is a real photograph, map, stamp or printed page. No AI picture and no drawing.
   lesson.evidenceLab = {
     title: 'Evidence Lab: Build and Test a Claim',
-    task: 'Work this as an evidence pool, not a worksheet. Choose at least two cards that genuinely fit the claim you want to make, name a specific detail in each, explain the inference you draw from that detail, and say whether your cards corroborate or complicate one another. Reject a card that does not fit rather than forcing it in, and state one limitation of the evidence you kept. Captions identify the object and its provenance. The conclusion is yours.',
-    prompt: 'Explain how decolonization produced territorial and demographic change while also creating economic continuities. Use evidence from at least two categories and make clear whether the cards corroborate or complicate one another.'
+    task: 'Work this as an evidence pool, not a worksheet. Choose at least two cards from two different places that fit the claim you want to make. Name a specific detail in each, explain what you infer from it, and say whether the cards corroborate (support) or complicate one another. You do not have to use every card. End with one limitation of the evidence you used. Captions identify the source and where it came from. The conclusion is yours.',
+    prompt: 'Make a claim about what changed, or what kept going, when empires left. Use at least two cards from two different places, and describe a detail from each. Say whether your cards corroborate or complicate one another. Then say what your cards cannot show. Remember who made each one, and why.'
   };
 
   lesson.images = [
-    {
-      title: 'Jawaharlal Nehru and Lord Mountbatten, August 1947',
-      url: '../assets/images/commons/lord-mountbatten-swears-in-jawaharlal-nehru-as-the-first-prime-ministe-2938fb.jpg',
-      sourceUrl: 'https://commons.wikimedia.org/wiki/File:Lord_Mountbatten_swears_in_Jawaharlal_Nehru_as_the_first_Prime_Minister_of_free_India_on_Aug_15%2C_1947.jpg',
-      caption: 'India\'s first Prime Minister Jawaharlal Nehru with Lord Mountbatten, the last British Viceroy of India, at independence. The handoff of power was negotiated, but the Partition it accompanied produced one of the largest humanitarian crises of the 20th century.',
-      prompt: 'What does this image reveal about the relationship between negotiated independence and the human costs of boundary redrawing? How does Nehru\'s presence here connect to his role in managing the Partition crisis as head of a weeks-old government?'
-    },
-    {
-      title: 'Julius Nyerere signs the Arusha Declaration, 1967',
-      url: '../assets/images/commons/julius-nyerere-180669.jpg',
-      sourceUrl: 'https://commons.wikimedia.org/wiki/File:Julius_Nyerere.jpg',
-      caption: 'Julius Nyerere, President of Tanzania, at the time of the 1967 Arusha Declaration, which committed Tanzania to African socialism (ujamaa) and nationalization of banks and major industries as the path to postcolonial development.',
-      prompt: 'What does Nyerere\'s African socialist development model reveal about the economic choices newly independent states faced? How does ujamaa compare to Nasser\'s model in Egypt or Indira Gandhi\'s in India, what do they share as an approach to postcolonial development?'
-    },
-    {
-      title: 'South Asian immigrants arriving in Britain, 1960s',
-      url: '../assets/images/commons/passenger-list-header-m-v-empire-windrush-tilbury-june-1948-b2137d.jpg',
-      sourceUrl: 'https://commons.wikimedia.org/wiki/File:Passenger_list_header_M.V._%22Empire_Windrush%22%2C_Tilbury_June_1948.jpg',
-      caption: 'South Asian Commonwealth citizens arriving in Britain during the 1960s, one of the three CED migration examples illustrating how former colonial subjects moved to imperial metropoles, maintaining cultural and economic ties after independence.',
-      prompt: 'How does the migration of South Asians to Britain illustrate KC-6.2.III.B? What does it reveal about the economic relationship between former colonies and former colonizers that persisted after formal independence? What \'continuities\' does this migration represent?'
-    },
-    {
-      title: 'Radcliffe Line and Partition',
-      label: 'Boundary and demographic record · British India, 1947',
-      sourceText: [
-        'A new boundary divided Punjab and Bengal between India and Pakistan at the end of British rule.',
-        'Millions of Hindus, Muslims, and Sikhs crossed the new borders amid widespread violence.'
-      ],
-      caption: 'A boundary drawn through Punjab and Bengal by a commission, and what followed it.',
-      prompt: 'What territorial change and demographic consequence are directly supported here? What evidence would you need before assigning responsibility for the violence to one cause?'
-    },
-    {
-      title: 'UN Partition Plan and the creation of Israel',
-      label: 'International and demographic record · Palestine/Israel, 1947-1949',
-      sourceText: [
-        'U.N. General Assembly Resolution 181 proposed separate Arab and Jewish states in 1947.',
-        'War followed Israel\'s 1948 declaration of independence, and about 700,000 Palestinian Arabs became refugees or were displaced.'
-      ],
-      caption: 'A partition proposed by international vote, the war that followed, and the displacement counted afterward.',
-      prompt: 'How does this evidence connect boundary decisions to state creation and displacement? What additional evidence is necessary to explain the competing national claims?'
-    },
-    {
-      title: 'Commonwealth citizenship and migration to Britain',
-      label: 'Legal and migration record · British Nationality Act, 1948 and postwar migration',
-      sourceText: [
-        'The 1948 law recognized citizenship rights across Britain and much of the Commonwealth.',
-        'Large numbers of people from the Caribbean and South Asia migrated to Britain in the following decades.'
-      ],
-      caption: 'The statute that made citizens of the former empire able to enter Britain, and the migration that followed.',
-      prompt: 'How can this card support a continuity claim about ties between former colonies and the metropole? What economic data would strengthen that claim?'
-    }
-  ];
+  {
+    "title": "Two Lines Through Punjab",
+    "label": "Map · British Foreign Office, 1948",
+    "alt": "A printed black-and-white map of Punjab with rivers in green. A key names two colored lines. Blue is the notional boundary between India and Pakistan. Red is the final boundary as demarcated by the Boundary Commission. The two lines run apart between the districts of Gurdaspur, Amritsar and Lahore.",
+    "url": "../assets/images/commons/map-of-the-partition-boundaries-in-the-punjab-research-dept-f-o-septem-e02574.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Map_of_the_partition_boundaries_in_the_Punjab,_Research_Dept.,_F.O.,_September,_1948.jpg",
+    "caption": "Find the key in the top corner. \"Notional boundary\" (blue) is a temporary line that the British law of July 1947 used until the real one was ready. \"Demarcated\" means marked out. The red line is the one that Cyril Radcliffe's commission chose. This map was made a year later by British officials. Public domain.",
+    "prompt": "NOTICE where the blue line and the red line are in the same place, and where they part. Which towns or districts are near the gap? INFER what it would mean to own a farm in the space between the two lines in August 1947. What does this map show about a border that the word \"independence\" leaves out?"
+  },
+  {
+    "title": "On the Road to Lebanon, 1948",
+    "label": "Photograph · Galilee",
+    "alt": "A black-and-white photograph of a dry, stony hillside. Women, men and children walk along a dirt road with large bundles on their heads and backs. Behind them is an old car, piled with belongings.",
+    "url": "../assets/images/commons/palestinian-refugees-1948-5baa2a.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Palestinian_refugees_1948.jpg",
+    "caption": "Palestinian Arabs leave Galilee for Lebanon in October or November 1948, during the war. Fred Csasznik, who took the picture, was an Israeli photographer. Public domain.",
+    "prompt": "NOTICE what people are carrying, and how. What does that tell you about how long they expected to be away, or how much time they had to pack? INFER what had happened before the picture was taken. What can the camera not tell us about why they left?"
+  },
+  {
+    "title": "A Camp for New Arrivals, 1950",
+    "label": "Photograph · Israel",
+    "alt": "A black-and-white photograph of several large dark tents on stony ground, with a line of white rocks beside a path. A woman and a child stand with their backs to the camera, looking at the tents.",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ma%27abara_(997008136928205171.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ma'abara_(997008136928205171.jpg",
+    "caption": "A ma'abara, a camp for Jewish immigrants to Israel, in the summer of 1950. Almost 700,000 came between 1948 and 1951, from Europe and from Arab countries. The record does not say where these people came from. Photograph by Benno Rothenberg, National Library of Israel, CC BY 4.0.",
+    "prompt": "NOTICE the ground, the tents and the stones along the path. Who might have put the stones there, and why? INFER what the new state could offer these people in 1950 and what it could not yet. Put this card beside another card about people who moved. What is alike, and what is different?"
+  },
+  {
+    "title": "A Stamp From Ceylon",
+    "label": "Postage stamp · Ceylon",
+    "alt": "A blue and brown postage stamp with the word Ceylon. A woman with a large basket on her back picks leaves from a low bush. In an oval at the upper left is the portrait of a European man. The stamp says Plucking Tea and 20 cents.",
+    "url": "../assets/images/commons/ceylon-tea-stamp-1947-093419.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ceylon_Tea_Stamp_1947.jpg",
+    "caption": "Ceylon was a British colony until 1948 and is now called Sri Lanka. \"Plucking\" means picking. The man in the oval is George VI, the king of Britain. Most tea pickers on the big estates were Tamils, whose families had come from southern India to do this work. The Commons page gives the year as 1947. Public domain.",
+    "prompt": "NOTICE the two people on the stamp. Which one has a name here, and where is each one placed? INFER what the British government of Ceylon wanted people to know about the colony. In 1975 the tea estates got a new owner. Which parts of this picture would have to change, and which would stay the same?"
+  },
+  {
+    "title": "A Ujamaa Village, 1976",
+    "label": "Photograph · Hondogo, Tanzania",
+    "alt": "HONDOGO_ALT",
+    "url": "../assets/images/commons/collectie-tropenmuseum-zicht-op-het-ujamaa-dorp-hondogo-tmnr-20014585-937dd5.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:COLLECTIE_TROPENMUSEUM_Zicht_op_het_Ujamaa_dorp_Hondogo_TMnr_20014585.jpg",
+    "caption": "Ujamaa is a Swahili word for \"familyhood.\" It was the name of the plan to bring farm families together in shared villages. By 1976 millions of people had been moved, and many had not been given a choice. This picture belongs to the National Museum of World Cultures in the Netherlands, CC BY-SA 3.0. The photographer is not recorded.",
+    "prompt": "NOTICE how the houses are placed, and what they are made of. Is anything here shared by the whole village? INFER why a government would want farm families to live close together. What would you need to ask the people who live here before you could say whether the plan worked?"
+  },
+  {
+    "title": "How Do They Live?",
+    "label": "Magazine page · Paris, 15 February 1952",
+    "alt": "Part of a yellowed magazine page with two photographs. In one, men work at a machine on a building site. In the other, a man in a work cap bends over heavy sacks. A caption in French is printed underneath.",
+    "url": "../assets/images/commons/19520215-regards-comment-vivent-les-130-000-nord-africains-a-paris-pag-d35821.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:19520215_-_Regards_-_Comment_vivent_les_130_000_Nord-Africains_%C3%A0_Paris_-_page_6.jpg",
+    "caption": "From an article called \"How do the 130,000 North Africans in Paris live?\" Most of them were Algerians. The caption says that many are out of work, that they are given the dirtiest jobs, and that \"they are paid less for the same work than French workers.\" It adds that a union had won equal pay on this building site. Regards was a magazine close to the French Communist Party. Public domain.",
+    "prompt": "NOTICE the date. Was Algeria still ruled by France? NOTICE also what the men are building or carrying. INFER why France wanted these workers and why they came. Who made this magazine, and what might it want its French readers to do?"
+  }
+];
 
 })();

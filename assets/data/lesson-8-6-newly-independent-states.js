@@ -24,49 +24,58 @@
 })();
 
 window.BEHISTORICAL_LESSON = {
-
   meta: {
     course: "AP WORLD HISTORY",
     unit: "Unit 8: Cold War and Decolonization",
     topic: "Topic 8.6",
     title: "Newly Independent States",
-    subtitle: "How the redrawing of colonial boundaries created new states, produced conflict and mass displacement, and shaped the economic choices newly independent governments made in building their nations",
+    subtitle: "In 1947 a grandmother in Lahore locked her door and walked away from a city that was about to change countries. When an empire leaves, who holds the keys, and what keeps going anyway?",
     feedbackToolUrl: "https://student.magicschool.ai/s/login?joinCode=czwb9Q",
     canvasSubmissionNote: "Organize your thinking here, submit your final work in Canvas."
   },
 
   learningTargets: [
     {
-      target: "I can explain how the redrawing of political boundaries after the withdrawal of former colonial authorities led to the creation of new states.",
+      target: "I can explain how new borders, drawn as empires left, created new states.",
       kc: "KC-6.2.III.A.i",
       theme: "Governance"
     },
     {
-      target: "I can explain how the redrawing of political boundaries led to conflict, population displacement, and resettlement, including those related to the Partition of India and the creation of the state of Israel.",
+      target: "I can explain how new borders in some places led to conflict and forced people to move, as in the Partition of India and the creation of Israel.",
       kc: "KC-6.2.III.A.ii",
       theme: "Governance"
     },
     {
-      target: "I can explain the economic changes and continuities resulting from decolonization, including governments guiding economic life to promote development and the migration of former colonial subjects to imperial metropoles.",
-      kc: "KC-6.3.I.C / KC-6.2.III.B",
+      target: "I can explain how governments in new states took charge of their economies, and what kept going anyway.",
+      kc: "KC-6.3.I.C",
+      theme: "Economic Systems"
+    },
+    {
+      target: "I can explain how migration to the country that used to rule them kept old ties going.",
+      kc: "KC-6.2.III.B",
       theme: "Economic Systems"
     }
   ],
 
   successCriteria: [
     {
-      criteria: "I can explain how the redrawing of colonial boundaries created at least two of the three CED new-state examples, Israel, Cambodia, or Pakistan, describing the specific colonial withdrawal process that produced each new state and what boundary decisions were involved.",
+      criteria: "I can explain how one new state got its border: who decided it, and how.",
       kc: "KC-6.2.III.A.i",
       theme: "Governance"
     },
     {
-      criteria: "I can explain how boundary redrawing led to conflict and mass displacement in both the Partition of India and the creation of the state of Israel, identifying the specific populations displaced in each case and connecting the displacement to the boundary decisions made at independence.",
+      criteria: "I can explain how a new border led to conflict, and name at least two groups of people who had to move and why.",
       kc: "KC-6.2.III.A.ii",
       theme: "Governance"
     },
     {
-      criteria: "I can explain at least two of the four CED examples of governments guiding economic life (Nasser in Egypt, Indira Gandhi in India, Nyerere in Tanzania, Bandaranaike in Sri Lanka) and at least one of the three CED migration examples (South Asians to Britain, Algerians to France, Filipinos to the United States), connecting the migration pattern to continued ties between former colonies and metropoles.",
-      kc: "KC-6.3.I.C / KC-6.2.III.B",
+      criteria: "I can explain one thing in a new state's economy that changed because the government took charge, and one thing that kept going or was not solved.",
+      kc: "KC-6.3.I.C",
+      theme: "Economic Systems"
+    },
+    {
+      criteria: "I can explain one economic or cultural tie that migration kept going after the empire ended.",
+      kc: "KC-6.2.III.B",
       theme: "Economic Systems"
     }
   ],
@@ -136,156 +145,177 @@ window.BEHISTORICAL_LESSON = {
   ],
 
   lecture: {
-    title: "Newly Independent States: Boundaries, Displacement, and Economic Choices",
-    intro: "Use these cards to trace how colonial withdrawal produced new states, how the lines drawn at independence generated conflict and displacement, and how newly independent governments faced the challenge of building economies, while the migration of former colonial subjects to metropoles maintained connections across the end of empire.",
+    title: "Newly Independent States: Who Holds the Keys?",
+    intro: "Follow four keys: to the country, to the house, to the economy, and to the old ruler's city. Set up a page with four columns and three rows: who held it before, who holds it after, and what kept going.",
     videos: [
       {
-        title: "Newly INDEPENDENT States [AP World History] Unit 8 Topic 6 (8.6)",
+        title: "Newly Independent States (Heimler's History, Topic 8.6)",
         url: "https://youtu.be/IlqIqvcWvF8",
-        youtubeId: "IlqIqvcWvF8",
-        prompt: "Use this clip to review how boundary redrawing created new states, the specific cases of Partition and Israeli independence, and the economic choices made by newly independent governments. Pay attention to the continuity question: what changed with independence, and what stayed the same?"
+        previewImage: "../assets/images/commons/a-refugee-train-punjab-1947-3a7305.jpg",
+        prompt: "Write down one new border that the video explains and one thing that it says a government took charge of. Beside each, write one thing that kept going anyway. Put a star beside anything that is not in today's lesson."
       }
     ],
     segments: [
       {
-        title: "New Lines, New States",
+        title: "I. The Keys at Her Waist",
         bullets: [
-          "When European colonial powers withdrew, whether through negotiation or military defeat, they left behind political boundaries. In most cases, those boundaries were inherited directly from colonial administrative divisions, often drawn for administrative convenience rather than to reflect the ethnic, religious, linguistic, or cultural communities that lived within them. The CED's KC-6.2.III.A.i identifies three illustrative examples of new states created through boundary redrawing: **Israel**, **Cambodia**, and **Pakistan**.",
-          "**Pakistan** was created through the Partition of British India in 1947. The Indian Independence Act created two dominions simultaneously, India and Pakistan, dividing the subcontinent along religious lines. Pakistan was itself divided into two non-contiguous territories: West Pakistan and East Pakistan (later Bangladesh, 1971). The boundary was drawn by **Cyril Radcliffe**, a British lawyer who had never visited India and completed the task in six weeks. The **Radcliffe Line** cut through Punjab in the west and Bengal in the east, bisecting communities, irrigation systems, and trade networks that had functioned for generations.",
-          "**Israel** was created through the end of the **British Mandate for Palestine**. Britain had promised both Jewish immigration and Arab political rights through competing wartime commitments (the Balfour Declaration of 1917 and the Hussein-McMahon Correspondence). As Jewish immigration accelerated during and after the Holocaust, intercommunal violence between Jewish and Arab communities escalated. Britain turned the question over to the newly formed United Nations in 1947. The **UN Partition Plan (UN Resolution 181)** proposed dividing Mandatory Palestine into separate Jewish and Arab states. The State of Israel declared independence on May 14, 1948; the following day, the first Arab-Israeli War began.",
-          "**Cambodia** achieved independence from **French Indochina** in 1953, under King Norodom Sihanouk, through a combination of diplomacy and political maneuvering against the French colonial administration. The French Empire in Southeast Asia was already crumbling under Viet Minh military pressure in Vietnam; Cambodia's independence came through negotiation rather than armed struggle. Cambodia's boundaries reflected French colonial administrative divisions of mainland Southeast Asia, borders drawn by France for administrative purposes in the 19th and early 20th centuries, not by Cambodians.",
-          "Across all three cases, the mechanism is the same: **colonial withdrawal produced new states whose sovereignty rested on boundaries that had been drawn by someone else, at an earlier time, for different purposes.** The question of whether those boundaries would work, whether the communities inside them would cohere as national political units, was answered differently in each case, with consequences that echoed for decades."
+          "**Lahore, August 1947.** British rule in India is about to end, and the land will be split into two countries. Nobody has been told where the line will go.",
+          "A Hindu grandmother is sure that Lahore will be in India. When rioting breaks out she \"locked up her house, tucked her keys into her waist and walked out,\" her granddaughter wrote.",
+          "On 17 August the line is announced. Lahore is in Pakistan. \"She never returned.\"",
+          "The question for today: when an empire leaves, **who holds the keys now**, to the country, to the houses and to the economy? And **what keeps going anyway**?"
         ],
         image: {
-          title: "Partition of India, August 1947",
-          caption: "The Radcliffe Line dividing British India into India and Pakistan, drawn in six weeks by a British lawyer who had never visited India, cut through Punjab and Bengal, displacing an estimated 10–20 million people.",
-          url: "../assets/images/commons/partition-of-india-1947-en-5c3271.svg",
-          sourceUrl: "https://commons.wikimedia.org/wiki/File:Partition_of_India_1947_en.svg"
+          title: "A refugee train, Punjab, 1947",
+          caption: "People leave their homes on a crowded train. Trains like this ran in both directions across the new border. The photographer is not recorded. Public domain.",
+          url: "../assets/images/commons/a-refugee-train-punjab-1947-3a7305.jpg",
+          sourceUrl: "https://commons.wikimedia.org/wiki/File:A_refugee_train,_Punjab,_1947.jpg"
         }
       },
       {
-        title: "When the Lines Cut Through People",
+        title: "II. The Key to the Country",
         bullets: [
-          "KC-6.2.III.A.ii identifies the human cost of boundary redrawing directly: 'The redrawing of political boundaries in some cases led to conflict as well as population displacement and/or resettlements, including those related to the Partition of India and the creation of the state of Israel.' Both cases produced mass population movements at a scale that shocked even those who planned them.",
-          "**The Partition of India (1947)** was one of the largest forced migrations in history. When the **Radcliffe Line** was published on August 17, two days after independence, it set off a catastrophic population exchange. Muslim families in India moved toward Pakistan; Hindu and Sikh families in Pakistan moved toward India. The movement happened along routes that were simultaneously used by both communities going in opposite directions, through territory where communal violence was erupting simultaneously. An estimated **10–20 million people were displaced** across the Punjab and Bengal partition lines. An estimated **200,000 to 2 million people died** in the intercommunal violence accompanying the transfer, in massacres, on trains, in refugee columns. The violence was worst in Punjab, where armed Sikh jathas (armed bands) and Muslim mobs attacked columns of refugees moving in opposite directions. Trains arrived at their destinations carrying massacred passengers instead of live refugees.",
-          "The human geography of what followed is staggering: overnight, the cities of Lahore and Karachi became majority Muslim; Amritsar and Delhi received millions of Hindu and Sikh refugees. The new governments of India and Pakistan each inherited a refugee crisis that overwhelmed their administrative capacity within weeks of independence. The economic and social effects of Partition, the disruption of industries, the loss of skilled workers, the destruction of trade networks, shaped both countries for decades.",
-          "**The creation of the state of Israel (1948)** was accompanied by the **1948 Arab-Israeli War**, in which the Arab League members (Egypt, Jordan, Syria, Iraq, and others) attacked the newly declared state. In the course of the war, approximately **700,000 Palestinian Arabs fled or were expelled** from their homes, an event Palestinians call the **Nakba** (Arabic: 'catastrophe'). These refugees and their descendants, numbering in the millions today, remain displaced, the majority in refugee camps in Jordan, Lebanon, Syria, the West Bank, and Gaza. The 1948 war also produced a smaller counter-movement: Jewish communities in Arab countries faced increasing persecution after 1948, and approximately **850,000 Jews emigrated from Arab countries** to Israel between 1948 and 1972.",
-          "Both cases illustrate the CED's key framing: boundary decisions are demographic events, not just map events. **When borders are drawn without adequate planning for the communities that straddle them, the consequences are measured in human displacement, intercommunal violence, and refugee crises that persist for generations.** The Partition of India and the creation of Israel were both products of colonial withdrawal, and both produced humanitarian emergencies that the colonial power did not fully anticipate or plan for before departing."
+          "**Pakistan.** Cyril Radcliffe, a British lawyer who had never been to India, had about five weeks to cut two provinces, Punjab and Bengal, in two. Dividing one land into separate states is called **partition**. India and Pakistan became independent in the middle of August 1947. The **Radcliffe Line** was kept back until 17 August.",
+          "**Israel.** Britain ruled Palestine, where about two thirds of the people were Arabs and one third were Jews. Both called it their homeland. In November 1947 the United Nations voted to divide it. Jewish leaders accepted the plan, and Arab leaders rejected it. War began.",
+          "On **14 May 1948** Britain left and Jewish leaders declared the **State of Israel**. Armies of five Arab states joined the war. In 1949 Israel held about 78 percent of the land, and Jordan and Egypt held the rest. The Arab state in the plan was never set up.",
+          "**Cambodia.** France had ruled Cambodia, Laos and Vietnam as one colony, French Indochina. In November 1953 Cambodia became independent, inside lines that France had drawn."
         ],
         image: {
-          title: "1948 Arab-Israeli War and Palestinian displacement",
-          caption: "Palestinian Arab refugees displaced during the 1948 Arab-Israeli War, approximately 700,000 people fled or were expelled from their homes. The displacement, known as the Nakba, remains unresolved.",
+          title: "Tel Aviv, 14 May 1948",
+          caption: "David Ben-Gurion reads out the declaration of the State of Israel. The portrait on the wall is Theodor Herzl, who had called for a Jewish state fifty years before. Photograph by Rudi Weissenstein. Public domain.",
+          url: "../assets/images/commons/declaration-of-state-of-israel-1948-f3deee.jpg",
+          sourceUrl: "https://commons.wikimedia.org/wiki/File:Declaration_of_State_of_Israel_1948.jpg"
+        }
+      },
+      {
+        title: "III. The Key to the House",
+        bullets: [
+          "**Displacement** means being forced out of your home. **Resettlement** means being settled in a new one. The same border could do both.",
+          "**Partition.** Muslims left for Pakistan. Hindus and Sikhs left for India. By 1951 about 14.5 million people had moved. Estimates of the dead run from 200,000 to 2 million. Many families were given houses that others had fled.",
+          "**Palestinians.** About 700,000 Palestinian Arabs fled or were driven out in 1948 and 1949. Israel did not let most of them return. Palestinians call this the **Nakba**, the catastrophe. Israelis call the war their War of Independence.",
+          "**Into Israel.** From 1948 to 1951 almost 700,000 Jews arrived. Many had survived the Holocaust. Many others left Arab countries where life had become dangerous. About 120,000 left Iraq after a law said that they could go if they gave up their citizenship."
+        ],
+        image: {
+          title: "On the road to Lebanon, 1948",
+          caption: "Palestinian refugees leave Galilee, in the north, in the fall of 1948. Photograph by Fred Csasznik. Public domain.",
           url: "../assets/images/commons/palestinian-refugees-1948-5baa2a.jpg",
           sourceUrl: "https://commons.wikimedia.org/wiki/File:Palestinian_refugees_1948.jpg"
         }
       },
       {
-        title: "Building Economies, Keeping Ties",
+        title: "IV. The Key to the Economy",
         bullets: [
-          "Political independence did not automatically produce economic independence. The economies of newly independent states had been structured to serve colonial interests, extracting raw materials, supplying the metropole's industries, importing finished goods from European manufacturers. When independence came, newly independent governments faced a fundamental choice: continue in the economic structures inherited from colonialism, or reshape the economy through state direction. The CED identifies a clear pattern: **'In newly independent states after World War II, governments often took on a strong role in guiding economic life to promote development.'** (KC-6.3.I.C)",
-          "**Gamal Abdel Nasser** in Egypt pursued economic development through nationalization and state investment. The **nationalization of the Suez Canal in 1956** was not just a political act, it was an economic one, bringing the canal's revenues under Egyptian state control and funding the **Aswan High Dam** (built with Soviet assistance after the United States withdrew financing). Nasser nationalized banks, insurance companies, and major industries. His model of **Arab socialism** combined state-led economic development with pan-Arab political ideology.",
-          "**Indira Gandhi** in India built on the state-led development model established by her father Nehru, which had prioritized heavy industry and import substitution through five-year plans. During her tenure as Prime Minister (1966–1977, 1980–1984), Gandhi nationalized India's major banks (1969) and pursued **garibi hatao** ('eliminate poverty') as a political program. Her **Emergency period (1975–1977)** also included compulsory sterilization programs, an example of how state-directed development could become coercive. India's mixed economy combined state-owned enterprises with private industry under heavy regulation.",
-          "**Julius Nyerere** in Tanzania pursued **ujamaa**, 'familyhood', a distinctly African socialist model. Nyerere's 1967 **Arusha Declaration** nationalized banks and industry and committed Tanzania to rural socialist development through communal villages (vijiji). Nyerere positioned Tanzania as non-aligned and explicitly African, rejecting both Cold War blocs. The ujamaa village program was ultimately coercive and economically unsuccessful, but it reflected a genuine attempt to build a development model rooted in African communal values rather than either Western capitalism or Soviet communism.",
-          "**Sirimavo Bandaranaike** in Ceylon (Sri Lanka) pursued economic nationalism through nationalization of key industries, import substitution, and Sinhala cultural policies. Bandaranaike became the **world's first elected female head of government** in 1960, a landmark in itself for a newly independent state. Her economic policies continued the state-led development approach of her husband, Solomon Bandaranaike, including nationalization of oil companies and insurance.",
-          "**The migration connection (KC-6.2.III.B):** Even as new states worked to reshape their economies, the connection to former colonizers persisted through migration. **South Asians moved to Britain**, Commonwealth citizenship rights allowed Pakistanis, Indians, and Bangladeshis to settle in Britain's industrial cities (Birmingham, Bradford, Leicester) through the 1950s–1970s, sending remittances home and maintaining family networks across thousands of miles. **Algerians moved to France**, Algerian laborers had been recruited into French industry since the 1920s; after independence, the migration continued, with large Algerian communities establishing themselves in Paris, Lyon, and Marseille. **Filipinos moved to the United States**, the Philippines, a former American colony, had migration connections to the U.S. going back to the early 20th century; Filipino nurses, domestic workers, and agricultural laborers became significant communities in California and Hawaii. In every case, migration maintained cultural and economic ties between former colony and former colonizer, remittances, cultural influence, and labor flows that continued long after formal empire ended."
+          "Many colonies had been run to send out a few raw goods, and much of what was worth owning belonged to outsiders. So new governments stepped in. To **nationalize** is to make something the property of the government.",
+          "**Egypt.** In July 1956 the United States and Britain took back their offer of money for a dam at Aswan. A week later **Gamal Abdel Nasser** nationalized the Suez Canal company. The Soviet Union lent money. The **Aswan High Dam** was finished in 1970. Its lake drowned the homeland of about 100,000 Nubians.",
+          "**India.** In 1969 **Indira Gandhi** nationalized the 14 largest private banks, whose owners were Indian. Banks had to open branches in the countryside.",
+          "**Sri Lanka** (then Ceylon). **Sirimavo Bandaranaike** was the first woman in the world elected prime minister. Her government took over property of American and British oil companies, and in 1975 the big tea estates. A year later tea still brought in 44 percent of what the country earned abroad.",
+          "**Tanzania.** In 1967 **Julius Nyerere** and his party promised \"self-reliance.\" The government took over the banks. It asked families to move into shared villages, and from 1973 it ordered them to. Schools spread, and the economy grew slowly."
         ],
         image: {
-          title: "Aswan High Dam, Egypt",
-          caption: "The Aswan High Dam, funded in part by revenues from Nasser's nationalization of the Suez Canal, is the most visible symbol of state-led economic development in Nasser's Egypt. Built with Soviet technical assistance, it was completed in 1970.",
-          url: "../assets/images/commons/aswan-high-dam-1c45b5.jpg",
-          sourceUrl: "https://commons.wikimedia.org/wiki/File:Aswan_High_Dam.jpg"
+          title: "Building the dam, March 1964",
+          caption: "The building site of the Aswan High Dam. Work had begun four years before. Photograph by Manfred Niermann, CC BY-SA 4.0.",
+          url: "../assets/images/commons/aswan-high-dam-construction-1964-2-88ca9b.jpg",
+          sourceUrl: "https://commons.wikimedia.org/wiki/File:Aswan_High_Dam,_Construction,_1964_(2).jpg"
+        }
+      },
+      {
+        title: "V. The Old Door",
+        bullets: [
+          "The **metropole** is the country that ruled an empire. After independence, people from the old colonies kept moving to its big cities.",
+          "**South Asians to Britain.** A law of 1948 let people from the empire and the former colonies live and work in Britain. A law of 1962 let fewer in. By 1971 about 450,000 people born in India or Pakistan lived in England and Wales.",
+          "**Algerians to France.** Algeria fought France for more than seven years. Yet the number of Algerians in France grew from about 211,000 in 1954 to about 710,000 in 1975.",
+          "**Filipinos to the United States.** The United States had ruled the Philippines and opened nursing schools there that taught in English. More than 25,000 Filipino nurses came between 1966 and 1985.",
+          "What kept going: **remittances** (money sent home) are an economic tie. Language, food, music and faith are cultural ties."
+        ],
+        image: {
+          title: "Nanterre, near Paris, 1964",
+          caption: "Homes that workers and their families built from scrap. Many of the people who lived here came from Algeria. Photograph by Jean Pottier, Archives of Hauts-de-Seine, CC BY-SA 4.0.",
+          url: "../assets/images/commons/bidonville-de-nanterre-vers-1965-01-2deebc.jpg",
+          sourceUrl: "https://commons.wikimedia.org/wiki/File:Bidonville_de_Nanterre,_vers_1965,_01.jpg"
+        }
+      },
+      {
+        title: "VI. Whose Argument Holds?",
+        bullets: [
+          "In 1965 **Kwame Nkrumah**, the leader of Ghana, argued that a new state may look independent, but \"in reality its economic system and thus its political policy is directed from outside.\" He called this **neo-colonialism**.",
+          "Hold a fact up against an argument. It can **support** it (a reason to believe it), **refute** it (it shows that a part is wrong) or **modify** it (the argument is partly right and has to change).",
+          "Try Egypt. The offer of money was taken back. Then Egypt took the canal. Then it borrowed from the Soviet Union. Which fact does what, and why?",
+          "The \"because\" is the part that counts."
+        ],
+        image: {
+          title: "Cairo, 1 August 1956",
+          caption: "Crowds cheer Nasser six days after he announced that Egypt had taken over the Suez Canal company. The photographer is not recorded. Public domain.",
+          url: "../assets/images/commons/nasser-cheered-by-supporters-in-1956-53bd2b.jpg",
+          sourceUrl: "https://commons.wikimedia.org/wiki/File:Nasser_cheered_by_supporters_in_1956.jpg"
+        }
+      },
+      {
+        title: "VII. Put It Together",
+        bullets: [
+          "Retell your page as a ring with four keys: the country, the house, the economy and the old door. For each one, say who held it before, who held it after, and what kept going.",
+          "Which key changed hands the most completely? Which one changed the least? Give a place and a fact.",
+          "Then look across the four. What is the largest change? What is the strongest thing that kept going?",
+          "Governments changed. But inside new countries and old ones, many people still had no say. **What do you do about a power that will not listen?** That is Topic 8.7."
+        ],
+        image: {
+          title: "What the lake covered",
+          caption: "A Nubian village on Heisa, an island near Aswan, photographed in 2018. It is one of the few old Nubian villages in Egypt that were not flooded. Photograph by Sherief H. Hassan, CC BY-SA 4.0.",
+          url: "https://commons.wikimedia.org/wiki/Special:FilePath/Heisa_Island_Aswan_3.jpg",
+          sourceUrl: "https://commons.wikimedia.org/wiki/File:Heisa_Island_Aswan_3.jpg"
         }
       }
     ]
   },
 
   map: {
-    title: "Newly Independent States, 1947–1965",
+    title: "Map: Who Holds the Keys?",
     url: "../assets/images/instructional-maps/topic-8-6.svg",
     sourceUrl: "../assets/images/instructional-maps/topic-8-6.svg",
-    caption: "The wave of new state creation following colonial withdrawal, showing the geographic range of new states and the boundaries drawn at independence.",
-    intro: "Use the map to trace where new states were created through boundary redrawing. Note the geographic clustering: South Asia (1947), the Middle East (1948), Southeast Asia (early 1950s), and sub-Saharan Africa (1957–1965). What patterns do you see in how colonial withdrawal created new states?",
-    prompt: "Compare the three CED new-state examples, Pakistan, Israel, Cambodia. What do they share? How do their creation processes differ? What does each reveal about the relationship between colonial withdrawal, boundary redrawing, and new state formation?",
+    caption: "A BeHistorical instructional map: new states, governments that took charge of the economy, and three roads to the country that used to rule. It is drawn with modern outlines, so its borders are not exactly those of the time.",
+    intro: "Two colors for two keys. Three arrows for the old door.",
+    prompt: "Find Lahore and Jerusalem. What color is the land around Lahore, and what does that color mean? Next, follow arrow 1 from end to end. Who ruled the place where it starts, before 1947? Now do the same for arrows 2 and 3, and say what the three arrows have in common. Then name one thing about a new border that this map cannot show you.",
     notes: [
-      "Pakistan (1947): created through the Partition of British India, the Radcliffe Line divided the subcontinent into two dominions simultaneously, cutting through Punjab and Bengal communities.",
-      "Israel (1948): created through the end of the British Mandate for Palestine, the UN Partition Plan proposed separate states; Israel declared independence May 14, 1948; the first Arab-Israeli War began immediately.",
-      "Cambodia (1953): independence from French Indochina through diplomacy under King Sihanouk, colonial administrative boundaries inherited directly from French administration.",
-      "India (1947): created simultaneously with Pakistan through Partition, accompanied by one of the largest forced migrations in history.",
-      "Tanzania (1961/1964): Tanganyika independent 1961; merged with Zanzibar to form Tanzania 1964; site of Nyerere's ujamaa socialist development experiment."
+      "**Gold** marks places where a new border made a new state: India and Pakistan in 1947, Israel in 1948 and Cambodia in 1953. Israel and the Palestinian territories are very small on this map, under the dot for Jerusalem.",
+      "**Green** marks places where the government took charge of the economy in today's story: Egypt, Sri Lanka and Tanzania. India's government did too.",
+      "**Purple arrows** show three migrations to the country that used to rule. An arrow joins two places. It is not a route.",
+      "Bangladesh, shaded with India and Pakistan, was the eastern part of Pakistan until 1971.",
+      "Many more states became independent in these years. These are the ones in today's story."
     ]
   },
 
   deepReading: {
-    title: "The Line, and the People on It",
-    desc: "A textbook-depth companion on the gap between transferring sovereignty and transferring capacity, worked through a drawn border and the states that inherited it. Optional, and useful when a checkpoint asks about the challenges facing newly independent states.",
+    title: "Three Keys and a Stamp",
+    desc: "A longer companion to the First & 10. Follow three real keys, from Lahore, Jerusalem and a village on the Nile, and the stamp on a paper in Baghdad that meant a family could leave and never come back. Who locked the door, who opened it next, and what do people do with a key that fits nothing? Optional, for students who want to know more.",
     url: "deep-reading-topic-8-6-newly-independent-states.html"
   },
 
   first10: {
-    title: "First & 10: Newly Independent States",
-    embedUrl: "first-and-10-topic-8-6-newly-independent-states-capture.html?v=response-id-fix-v1"
+    title: "First & 10: Who Holds the Keys?",
+    note: "Read the First & 10, answer the three questions and rate your confidence, then return to the 8.6 lesson path."
   },
 
-  images: [
-    {
-      title: "Jawaharlal Nehru and Lord Mountbatten, August 1947",
-      url: "../assets/images/commons/lord-mountbatten-swears-in-jawaharlal-nehru-as-the-first-prime-ministe-2938fb.jpg",
-      sourceUrl: "https://commons.wikimedia.org/wiki/File:Lord_Mountbatten_swears_in_Jawaharlal_Nehru_as_the_first_Prime_Minister_of_free_India_on_Aug_15%2C_1947.jpg",
-      caption: "India's first Prime Minister Jawaharlal Nehru with Lord Mountbatten, the last British Viceroy of India, at independence. The handoff of power was negotiated, but the Partition it accompanied produced one of the largest humanitarian crises of the 20th century.",
-      prompt: "What does this image reveal about the relationship between negotiated independence and the human costs of boundary redrawing? How does Nehru's presence here connect to his role in managing the Partition crisis as head of a weeks-old government?"
-    },
-    {
-      title: "Julius Nyerere signs the Arusha Declaration, 1967",
-      url: "../assets/images/commons/julius-nyerere-180669.jpg",
-      sourceUrl: "https://commons.wikimedia.org/wiki/File:Julius_Nyerere.jpg",
-      caption: "Julius Nyerere, President of Tanzania, at the time of the 1967 Arusha Declaration, which committed Tanzania to African socialism (ujamaa) and nationalization of banks and major industries as the path to postcolonial development.",
-      prompt: "What does Nyerere's African socialist development model reveal about the economic choices newly independent states faced? How does ujamaa compare to Nasser's model in Egypt or Indira Gandhi's in India, what do they share as an approach to postcolonial development?"
-    },
-    {
-      title: "South Asian immigrants arriving in Britain, 1960s",
-      url: "../assets/images/commons/passenger-list-header-m-v-empire-windrush-tilbury-june-1948-b2137d.jpg",
-      sourceUrl: "https://commons.wikimedia.org/wiki/File:Passenger_list_header_M.V._%22Empire_Windrush%22%2C_Tilbury_June_1948.jpg",
-      caption: "South Asian Commonwealth citizens arriving in Britain during the 1960s, one of the three CED migration examples illustrating how former colonial subjects moved to imperial metropoles, maintaining cultural and economic ties after independence.",
-      prompt: "How does the migration of South Asians to Britain illustrate KC-6.2.III.B? What does it reveal about the economic relationship between former colonies and former colonizers that persisted after formal independence? What 'continuities' does this migration represent?"
-    }
-  ],
+  images: [],
 
   evidenceLab: {
-    title: "Evidence Lab: New States, New Problems",
-    task: "Choose one image and explain what it reveals about the political and economic changes resulting from decolonization. Your response should connect the image to at least one CED key concept (KC-6.2.III.A.i, KC-6.2.III.A.ii, KC-6.3.I.C, or KC-6.2.III.B) and explain what the image reveals about either territorial/demographic change or economic change/continuity after independence.",
-    prompt: "This image shows... It is evidence of [choose: new state creation / population displacement / state-led economic development / migration continuity] because... This connects to the CED because..."
+    title: "Evidence Lab: Build and Test a Claim",
+    task: "Choose two cards from two different places. Name a detail in each.",
+    prompt: "My claim is... One card shows... The other card shows... What these cards cannot show is..."
   },
 
   primarySource: {
-    title: "Primary Source: Jawaharlal Nehru, 'Tryst with Destiny' Speech (August 14, 1947)",
-    intro: "At midnight between August 14 and 15, 1947, as India officially became independent, Prime Minister Jawaharlal Nehru delivered this speech to the Constituent Assembly. For AP sourcing analysis: who is the audience (the Assembly, but also the Indian people and the world)? What is the purpose (marking a historical transition, defining what independence means)? What does the choice of language, 'tryst with destiny,' 'the soul of a nation', reveal about how Nehru sought to frame Indian independence? And what does the timing, delivered just as the Partition and its violence were already beginning, reveal about the gap between the promise of independence and its immediate consequences?",
-    text: "Long years ago we made a tryst with destiny, and now the time comes when we shall redeem our pledge, not wholly or in full measure, but very substantially. At the stroke of the midnight hour, when the world sleeps, India will awake to life and freedom. A moment comes, which comes but rarely in history, when we step out from the old to the new, when an age ends, and when the soul of a nation, long suppressed, finds utterance. It is fitting that at this solemn moment we take the pledge of dedication to the service of India and her people and to the still larger cause of humanity. At the dawn of history India started on her unending quest, and trackless centuries are filled with her striving and the grandeur of her successes and her failures. Through good and ill fortune alike she has never lost sight of that quest or forgotten the ideals which gave her strength. We end today a period of ill fortune and India discovers herself again. The achievement we celebrate today is but a step, an opening of opportunity, to the greater triumphs and achievements that await us. Are we brave enough and wise enough to grasp this opportunity and accept the challenge of the future?",
-    questions: [
-      "Nehru uses the phrase 'tryst with destiny' to describe Indian independence. What does this language reveal about how he is framing the moment, and who is his intended audience beyond the Constituent Assembly? How does the speech's language connect the moment of independence to a longer historical narrative about India?",
-      "Nehru says India's independence is 'not wholly or in full measure, but very substantially.' What does this qualification reveal about the context in which the speech was delivered, specifically, what was already happening as he spoke? How does this phrase connect to KC-6.2.III.A.ii?",
-      "This speech was delivered at midnight, August 14/15, 1947. The Partition was simultaneously producing one of the largest forced migrations in history. How does the gap between Nehru's language of 'freedom' and 'destiny' and the human reality of the Partition crisis illustrate the AP concept of a turning point: what changed with independence, and what did not, or could not, change overnight?"
-    ]
-  },
-
-  beSurreal: {
-    title: "BeSurreal: The World's First Elected Female Head of Government",
-    desc: "On July 21, 1960, Sirimavo Bandaranaike became Prime Minister of Ceylon, the first elected female head of government in history. She had never held elected office before. She became PM because her husband was assassinated.",
-    intro: "Solomon Bandaranaike, Prime Minister of Ceylon, was shot by a Buddhist monk in September 1959 and died the following day. His Sri Lanka Freedom Party had built its power on Sinhala Buddhist nationalism and state-led economic development. In the 1960 elections, the SLFP ran Sirimavo, Solomon's widow, who had been active in party social work but had never run for office, as its candidate.",
-    detail: "The SLFP won. Sirimavo Bandaranaike became Prime Minister of Ceylon on July 21, 1960, becoming the first woman elected to lead a national government in human history. She served three times as PM (1960–1965, 1970–1977, 1994–2000). During her first term, she continued her husband's economic program: nationalization of oil companies and insurance, expanded state control of education, and Buddhist cultural policies that deepened tensions with Ceylon's Tamil minority. Ceylon became Sri Lanka in 1972 under her government. Her economic policies, a combination of state direction and social protection, were a version of the same approach that Nasser, Nyerere, and Indira Gandhi were each pursuing in their newly independent states: the belief that the post-colonial state, not the market, had to direct development. The remarkable thing about Bandaranaike's rise is not just that she was a woman, it is that she was a woman in a newly independent country barely a decade old, governing through a constitutional democratic system the British had left behind, shaping the economic life of a nation that had not existed as an independent entity within living memory.",
-    prompt: "What does Sirimavo Bandaranaike's rise to Prime Minister reveal about the political possibilities created by independence? How does her economic program connect to the broader pattern the CED identifies in KC-6.3.I.C, that newly independent governments 'often took on a strong role in guiding economic life to promote development'?"
-  },
-
-  skillBuilder: {
-    label: "Continuity and Change Over Time practice",
-    title: "What Changed, What Continued: Decolonization and Economic Life",
-    intro: "AP Learning Objective H asks you to 'explain the economic changes and continuities resulting from the process of decolonization.' The key terms are changes AND continuities, not just what was new, but what persisted. This Skill Builder asks you to build a two-column chart identifying at least three economic changes and at least two economic continuities across the decolonization period, using CED examples.",
-    steps: [
-      { label: "CHANGE: Sovereignty over economic decisions", text: "What changed: Newly independent governments could now decide how to organize their economies, they were no longer required to structure economic life to serve colonial interests. Examples: Nasser nationalized the Suez Canal (formerly Anglo-French controlled); Nyerere nationalized banks and industries in Tanzania; Indira Gandhi nationalized Indian banks." },
-      { label: "CHANGE: State-directed development models", text: "What changed: Newly independent governments typically chose state direction over free-market economics, using nationalization, five-year plans, and import substitution to promote development. Examples: Nasser's Arab socialism in Egypt; Nyerere's ujamaa in Tanzania; Bandaranaike's nationalization program in Sri Lanka; Indira Gandhi's mixed economy policies in India." },
-      { label: "CONTINUITY: Migration corridors linking colony to metropole", text: "What continued: The migration of former colonial subjects to imperial metropoles, South Asians to Britain, Algerians to France, Filipinos to the United States, maintained economic and cultural ties between former colony and former colonizer. Workers in the metropole sent remittances home; cultural connections persisted through diaspora communities." },
-      { label: "CONTINUITY: Trade and economic dependency ties", text: "What continued: Newly independent states often remained economically tied to their former colonizers through trade patterns, currency zones (the franc zone in former French West Africa), and debt. Economic independence was harder to achieve than political independence, the structures of the colonial economy remained even after the political structure changed." }
+    title: "Primary Source: The Arusha Declaration, 1967",
+    intro: "In February 1967 Julius Nyerere and his party, TANU, the only party allowed in mainland Tanzania, agreed on a plan for the country at a meeting in the town of Arusha, and then published it. Within days the government took over the banks. \"External\" means from outside. \"He who pays the piper calls the tune\" means that the person who pays gets to decide. \"Self-reliance\" means depending on yourself. Dots show where words are left out.",
+    text: "... even if it were possible for us to get enough money for our needs from external sources, is this what we really want? Independence means self-reliance. Independence cannot be real if a nation depends upon gifts and loans from another for its development. ...<br><br>How can we depend upon gifts, loans, and investments from foreign countries and foreign companies without endangering our independence? The English people have a proverb which says, 'He who pays the piper calls the tune'. How can we depend upon foreign governments and companies for the major part of our development without giving to those governments and countries a great part of our freedom to act as we please? The truth is that we cannot. ...<br><br>Between money and people it is obvious that the people and their hard work are the foundation of development, and money is one of the fruits of that hard work. From now on we shall stand upright and walk forward on our feet rather than look at this problem upside down.",
+    attribution: "The Arusha Declaration, TANU, 5 February 1967, in the English version at the Marxists Internet Archive",
+    sourceLinks: [
+      {
+        label: "The full text at the Marxists Internet Archive",
+        url: "https://www.marxists.org/subject/africa/nyerere/1967/arusha-declaration.htm"
+      }
     ],
-    prompt: "Using the four entries above as a starting point, write a continuity and change argument in three or four sentences: describe one economic change that resulted from decolonization and explain how it represented a departure from the colonial economic relationship; describe one economic continuity and explain why it persisted despite formal political independence; and identify one factor that accounts for why change was easier in some areas (political sovereignty over economic decisions) than in others (trade patterns, migration dependencies)."
+    questions: [
+      "What is the claim in the first paragraph? Put it in your own words, in one sentence.",
+      "Why would an African leader choose an English proverb to make his point? Think about who ruled Tanzania before 1961, and who might read the English version.",
+      "Hold one fact from the lesson up against this argument. From 1973 the government ordered families to move into new villages. Does that support, modify or refute the idea that \"the people and their hard work are the foundation of development\"? Explain why."
+    ]
   }
-
 };
