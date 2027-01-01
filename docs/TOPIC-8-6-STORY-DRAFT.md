@@ -108,7 +108,7 @@ The migrants did not make the tie. The empire had made it: a language, a school,
 
 Was he right? Test it. The money for Egypt's dam was taken away in Washington and London, which *supports* him. But Nasser then took the canal and kept it, which *refutes* part of it: a new state could act. Sri Lanka *modifies* it: by 1976 the country owned the tea estates, and yet tea was still 44 percent of what it sold abroad, and the price was set by buyers far away. The owner changed. The crop did not.
 
-**Landing.** Four keys. Some changed hands. Some opened the same doors as before. And some, like the ones in a Hindu grandmother's waistband, had no door left to open. Governments changed. But inside new countries and old ones, many people still had no say. What do you do about a power that will not listen? That is Topic 8.7.
+**Landing.** Four keys. Some changed hands. Some opened the same doors as before. And some no longer opened anything for the family that had locked the door. Governments changed. But inside new countries and old ones, many people still had no say. What do you do about a power that will not listen? That is Topic 8.7.
 
 ## 4. The spine
 

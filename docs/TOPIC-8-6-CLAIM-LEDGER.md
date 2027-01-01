@@ -6,7 +6,7 @@ NARROWED, REMOVED or NEEDS JEFF.
 
 | # | Claim | Where | Source and what it actually says | Status |
 |---|---|---|---|---|
-| 1 | In August 1947 Ritu Menon's grandmother, in Lahore, was sure the city would be in India; she "locked up her house, tucked her keys into her waist and walked out"; "She figured she'd soon be back"; "She never returned" | All | Ritu Menon, *The Daily Star* (Dhaka), 24 August 2017, read in full. The article does not say what became of the keys, so no page says | VERIFIED |
+| 1 | In August 1947 Ritu Menon's grandmother, in Lahore, was sure the city would be in India; she "locked up her house, tucked her keys into her waist and walked out"; "She figured she'd soon be back"; "She never returned" | All | Ritu Menon, *The Daily Star* (Dhaka), 24 August 2017, read in full. **Menon tells it differently in *A Stone Thrown in a Pond* (excerpt in *Scroll*, read in full): her grandmother left "her house keys, with a neighbour, saying she'd return soon."** The reading, the slide notes and the deep reading now say that there are two tellings | NARROWED |
 | 2 | Cyril Radcliffe had never been to India, reached Delhi on 8 July 1947 and had about five weeks | All | Standard accounts of the Radcliffe Line; Sengupta, *Refugee Watch* 39-40 (2012) | VERIFIED |
 | 3 | The line was ready by 12 August and announced on 17 August, two days after independence | All | The Punjab award is dated 12 August 1947; published 17 August | VERIFIED |
 | 4 | Lahore went to Pakistan | All | Punjab award | VERIFIED |
@@ -50,5 +50,18 @@ NARROWED, REMOVED or NEEDS JEFF.
 | 42 | Algerians in France: 211,000 in 1954, 350,000 in 1962, about 710,000 in 1975 | All | Musée de l'histoire de l'immigration, Paris | VERIFIED |
 | 43 | The United States ruled the Philippines until 1946 and opened nursing schools there that taught in English; more than 25,000 Filipino nurses came from 1966 to 1985 | All | Catherine Choy, *Empire of Care* (2003) | VERIFIED |
 | 44 | Nkrumah, 1965: "In reality its economic system and thus its political policy is directed from outside" | All | *Neo-Colonialism*, introduction, text read at marxists.org | VERIFIED |
+| 45 | Ghada Karmi later found the house, with other people living in it | Deck, deep reading | Her memoir describes finding it; her 2015 talk (Mondoweiss) says that an Israeli family lived there when a *New York Times* reporter, living in an apartment built on top, invited her about 2005. The year 1998 was removed: no source read gives it | NARROWED |
+| 46 | Fatima became a refugee too, when her village, al-Maliha, fell | Deck, deep reading | Jerusalem Story's review of the memoir: she "learned that she too became a refugee when al-Maliha fell" | VERIFIED |
+| 47 | Emily, a neighbor, gave the Karmis the keys to her own house: "It must end soon, and we'll be back" | Deep reading | Karmi, excerpt at jerusalemstory.com | VERIFIED |
+| 48 | Deir Yassin, 9 April 1948; about 78 killed in the hospital convoy of 13 April | Deck notes | Standard accounts; "about" kept | VERIFIED |
+| 49 | UN resolution of December 1948: refugees who wish to live at peace should be permitted to return | Deck notes | Resolution 194 (III), paragraph 11 | VERIFIED |
+| 50 | Baruch Meiri, age ten, left Baghdad with his family: taxi, "a very long line," the transit camp, the tent carried into the Ayalon River; his father, a jeweler, was sent to farm | Deck notes, deep reading | The Media Line interview, in Ynet, 2021, read in full | VERIFIED |
+| 51 | Nubian trains: a last look, the wooden keys, prayers at the graves; Abdallah al-Hassan, 13, and the dog Asad | Deep reading | *Sudanow*, "Recollections From the Nubian Exodus," read in full | VERIFIED |
+| 52 | Abu Simbel: over 1,000 blocks, up to 30 tons, 64 m higher, reopened September 1968, about 40 million dollars | BeSurreal | UNESCO | VERIFIED |
+| 53 | Mangla: over 65,000 acres, about 200 villages, old Mirpur; 50,000 to 110,000 displaced; the offers; no consultation; the vouchers; the fare | BeInTheRoom only | Kalra, *From Textile Mills to Taxi Ranks* (2000), pp. 57 to 67; 110,000 in other accounts | VERIFIED |
+| 54 | Britain promised special vouchers to families from the lake | BeInTheRoom record | Kalra, p. 63: "not that easy to substantiate." Given as stories that are hard to prove | NARROWED |
+| 55 | Vouchers needed from 1 July 1962 | BeInTheRoom | Hansard, 1964 | VERIFIED |
+| 56 | Old Mirpur comes up when the water is low; "Every year I visit this place" | BeInTheRoom record | Shaukat, *The Friday Times*, 26 January 2018, read in full | VERIFIED |
+| 57 | The 1952 page: many out of work, the dirtiest jobs, paid less for the same work; the union won equal pay on that site | Evidence Lab | *Regards*, 15 February 1952, caption read in French | VERIFIED |
 
 ## Review findings

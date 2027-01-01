@@ -100,7 +100,7 @@
 
   lesson.beInTheRoom = {
     url: '../beintheroom/unit-8/before-the-water.html',
-    desc: 'A farm family in the hills of Mirpur, Pakistan, in the winter of 1961. A new dam will put your village under a lake. There will be some money, some land a long way off, and a cousin in England. Who goes, who stays, and what do you do with the house?'
+    desc: 'A farm family in the hills of Mirpur, Pakistan, in January 1963. A new dam will put your village under a lake. There will be some money, some land a long way off, and a cousin in England. Who goes, who stays, and what do you do with the house?'
   };
 
   lesson.beSurreal = {

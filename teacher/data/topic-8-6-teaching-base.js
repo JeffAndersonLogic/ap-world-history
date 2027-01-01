@@ -280,10 +280,10 @@ window.BEHISTORICAL_TEACHING = {
       },
       notes: {
         minutes: 2,
-        keys: ['Tell it, do not read it', 'She did not know which country she was in', 'Locked, not sold: she expected to return', 'The page does not say what became of the keys'],
+        keys: ['Tell it, do not read it', 'She did not know which country she was in', 'Locked, not sold: she expected to return', 'Told twice: keys at her waist, or left with a neighbor'],
         land: [
           'The account is by Ritu Menon, a writer and publisher in India, in the Daily Star of Dhaka, 24 August 2017. She says that her grandmother lived the rest of her life moving between her sons\' homes.',
-          'The article does not say what happened to the keys, so neither do we.'
+          'Menon has told it more than once. In a later essay her grandmother leaves the keys with a neighbor, saying that she will return soon. Family stories change as they are retold. What does not change is that she expected to come back. Tell students this: it is good practice with a source.'
         ],
         ask: 'What does a locked door tell you about what she expected?',
         listenFor: 'You do not lock a house that you are leaving for good. She thought this was for a few days.',
@@ -441,7 +441,7 @@ window.BEHISTORICAL_TEACHING = {
           'They took a few clothes and a taxi to Damascus, in Syria.',
           'Israel won that part of the city. The family could not go back. Fatima became a **refugee** too.'
         ],
-        opens: 'The house was still there. In 1998 Ghada found it. Other people were living in it.'
+        opens: 'The house was still there. Years later Ghada found it. Other people were living in it.'
       },
       notes: {
         minutes: 2,
@@ -496,6 +496,7 @@ window.BEHISTORICAL_TEACHING = {
         minutes: 2,
         keys: ['1948 to 1951: Israel\'s Jewish population doubles', 'Resettlement, and another displacement', 'Iraq\'s Jews: a community over 2,000 years old', 'Not a trade: different people, different causes'],
         land: [
+          'One of them was a boy of ten from Baghdad, later named Baruch Meiri. He remembered a taxi and a very long line at the airport. In the hard winter that followed, a flood carried away the tent that his family lived in. He tells this in the deep reading.',
           'Jews had lived in Iraq for more than two thousand years. After 1948 they faced arrests, lost jobs and threats. Once most had signed up to leave, the government froze what they owned.',
           'Some Jews from Arab countries wanted to come to Israel. Others felt they had no choice. Often both were true.',
           'Some of the newcomers were housed in homes that Palestinians had left. Students may notice that this is what happened in Lahore and Delhi.',
@@ -634,14 +635,15 @@ window.BEHISTORICAL_TEACHING = {
       }
     },
     {
-      phase: 'doors', kind: 'cine-trio', eyebrow: 'V · The Old Door', kc: M,
+      phase: 'doors', kind: 'story-scene', eyebrow: 'V · The Old Door', kc: M,
       title: 'Three roads to the country that used to rule them.',
+      footer: 'Historians call the country that ruled an empire the **metropole**.',
       template: {
-        claimLabel: 'The metropole', claim: 'The country that ruled an empire. After independence, people **kept coming** to its cities.',
-        panels: [
-          { label: 'To Britain', note: 'From India and Pakistan', items: ['Mills, buses, hospitals', 'About 450,000 by 1971'] },
-          { label: 'To France', note: 'From Algeria', items: ['211,000 in 1954', '710,000 in 1975'] },
-          { label: 'To the United States', note: 'From the Philippines', items: ['Nurses trained in English', '25,000, 1966 to 1985'] }
+        theme: 'paper',
+        steps: [
+          { label: 'To Britain', text: 'From India and Pakistan, to mills, buses and hospitals. About **450,000** by 1971.' },
+          { label: 'To France', key: true, text: 'From Algeria, to car plants and building sites. **211,000** in 1954. **710,000** in 1975.' },
+          { label: 'To the United States', text: 'From the Philippines, to hospitals. More than **25,000** nurses, 1966 to 1985.' }
         ]
       },
       notes: {

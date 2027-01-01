@@ -160,7 +160,7 @@ window.BEHISTORICAL_LESSON = {
         title: "I. The Keys at Her Waist",
         bullets: [
           "**Lahore, August 1947.** British rule in India is about to end, and the land will be split into two countries. Nobody has been told where the line will go.",
-          "A Hindu grandmother is sure that Lahore will be in India. When rioting breaks out she \"locked up her house, tucked her keys into her waist and walked out,\" her granddaughter wrote.",
+          "A Hindu grandmother is sure that Lahore will be in India. Then rioting breaks out. She \"locked up her house, tucked her keys into her waist and walked out,\" her granddaughter wrote.",
           "On 17 August the line is announced. Lahore is in Pakistan. \"She never returned.\"",
           "The question for today: when an empire leaves, **who holds the keys now**, to the country, to the houses and to the economy? And **what keeps going anyway**?"
         ],

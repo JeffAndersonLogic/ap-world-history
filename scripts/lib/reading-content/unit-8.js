@@ -1360,11 +1360,11 @@ module.exports = {
           },
           {
             "type": "p",
-            "html": "In one house an older woman, a Hindu, is refusing to leave. She is sure that Lahore will be part of India. Then rioting breaks out. She packs a few clothes, a little money, some gold, and a hamper full of spices and home remedies. Then, her granddaughter wrote, she \"locked up her house, tucked her keys into her waist and walked out.\""
+            "html": "In one house an older woman, a Hindu, is refusing to leave. She is sure that Lahore will be part of India. Then rioting breaks out, and she is not so sure. She packs a few clothes, a little money, some gold, and a hamper full of spices and home remedies. Then, her granddaughter wrote, she \"locked up her house, tucked her keys into her waist and walked out.\""
           },
           {
             "type": "p",
-            "html": "\"She figured she'd soon be back,\" wrote the granddaughter, Ritu Menon, seventy years later. \"She never returned.\" On 17 August the line was announced. Lahore was in Pakistan."
+            "html": "\"She figured she'd soon be back,\" wrote the granddaughter, Ritu Menon, seventy years later. \"She never returned.\" On 17 August the line was announced. Lahore was in Pakistan. Menon has told the story more than once. In another telling, her grandmother left the keys with a neighbor. In both, she was sure that she would be back."
           },
           {
             "type": "p",
@@ -1515,7 +1515,7 @@ module.exports = {
           },
           {
             "type": "p",
-            "html": "So who holds the keys? New governments held the key to the country. In many places they took the key to the economy. Millions of people lost the key to a house, and others were handed one. And some things kept going: old borders, old crops, old roads to the old ruler's cities. Some keys, like the ones at a grandmother's waist, had no door left to open."
+            "html": "So who holds the keys? New governments held the key to the country. In many places they took the key to the economy. Millions of people lost the key to a house, and others were handed one. And some things kept going: old borders, old crops, old roads to the old ruler's cities. And a key from a house in Lahore or Jerusalem no longer opened anything for the family that had locked the door."
           }
         ],
         "callout": {
