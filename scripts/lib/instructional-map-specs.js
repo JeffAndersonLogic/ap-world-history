@@ -2023,20 +2023,34 @@ module.exports = [
   {
     id: 'topic-8-5',
     code: 'Topic 8.5',
-    title: 'Decolonization, 1945-1975',
-    subtitle: 'Topic 8.5 \u00b7 How empires ended',
+    title: 'Two Roads Out of Empire',
+    subtitle: 'Six places that became independent, 1947 to 1975, and three movements that wanted something else',
+    outlines: 'countries',
     highlights: [
-      { zone: 'southAsia', label: 'INDIA 1947', tone: 'gold', legend: 'India and Pakistan, 1947: negotiated, then partitioned' },
-      { zone: 'seAsia', label: 'INDOCHINA & INDONESIA', tone: 'bronze', legend: 'Indonesia 1949 and Vietnam 1954: won by armed struggle' },
-      { zone: 'westAfrica', label: 'GHANA 1957', tone: 'sage', legend: 'Ghana 1957, then most of West Africa by 1960' },
-      { zone: 'northAfrica', label: 'ALGERIA 1962', tone: 'plum', legend: 'Algeria 1962: independence after a brutal war' },
-      { zone: 'eastAfrica', label: 'EAST AFRICA', tone: 'sand', legend: 'Kenya and East Africa in the early 1960s' },
-      { zone: 'southernAfrica', label: 'LUSOPHONE 1975', tone: 'slate', legend: 'Angola and Mozambique, 1975: last European withdrawals' }
+      { zone: [77, 22, 12, 12], countries: ['India', 'Pakistan', 'Bangladesh'], label: '', tone: 'gold' },
+      { zone: [-1.2, 8, 2, 3], countries: ['Ghana'], label: '', tone: 'gold' },
+      { zone: [-4, 15, 14, 9], countries: ['Senegal', 'Guinea', 'Mali', 'Niger', "Côte d'Ivoire", 'Benin', 'Burkina Faso', 'Mauritania'], label: '', tone: 'gold' },
+      { zone: [106, 16, 4, 8], countries: ['Vietnam'], label: '', tone: 'plum' },
+      { zone: [2.6, 28, 9, 9], countries: ['Algeria'], label: '', tone: 'plum' },
+      { zone: [17.5, -12.3, 6, 6], countries: ['Angola'], label: '', tone: 'plum' }
     ],
-    flows: [
-      { from: 'southAsia', to: 'westAfrica', label: 'independence movements learn from each other', bow: 0.22 }
+    points: [
+      { at: [79, 23], label: 'India', note: 'and Pakistan, 1947', side: 'right', labelAt: [72, 2], dot: 0 },
+      { at: [-1.2, 7.5], label: 'Gold Coast', note: 'Ghana, 1957', side: 'left', labelAt: [-22, -6], dot: 0 },
+      { at: [-7, 17], label: 'French West Africa', note: 'Guinea 1958, the rest 1960', side: 'left', labelAt: [-30, 22], dot: 0 },
+      { at: [107, 16], label: 'Vietnam', note: '1954', side: 'right', labelAt: [113, 31], dot: 0 },
+      { at: [2.6, 29], label: 'Algeria', note: '1962', side: 'right', labelAt: [30, 48], dot: 0 },
+      { at: [17.5, -12.3], label: 'Angola', note: '1975', side: 'right', labelAt: [48, -20], dot: 0 },
+      { at: [74.3, 31.5], label: 'Lahore', note: 'Muslim League, 1940', side: 'right', labelAt: [86, 42] },
+      { at: [7.5, 6], label: 'Biafra', note: '1967 to 1970', side: 'right', labelAt: [32, 2] },
+      { at: [-71.2, 46.8], label: 'Québec', note: 'votes, 1980 and 1995', side: 'left' }
     ],
-    note: 'BeHistorical instructional map. Decolonization after 1945 ran across Asia and Africa, on timelines that differed by how each empire chose to leave.'
+    legend: [
+      { kind: 'area', tone: 'gold', text: 'Left the empire by talks' },
+      { kind: 'area', tone: 'plum', text: 'Left the empire after a war' },
+      { kind: 'dot', text: 'A movement that wanted something else' }
+    ],
+    note: 'BeHistorical instructional map, drawn from modern outlines, not the borders of the time. Many other colonies became independent in these years and are not shaded.'
   },
   {
     id: 'topic-8-6',

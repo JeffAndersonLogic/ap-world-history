@@ -10,8 +10,8 @@ Concept sentences.
 requires a unit map before a unit's first story and Unit 8 had none.** Under Jeff's standing rule of
 2026-10-12, the parts the 8.1 build depends on (the unit spine, the 8.1 section, the splits between 8.1
 and 8.2, 8.3, 8.5 and 8.6, and the hand-off) go through the 8.1 independent reviewer loop. The 8.2 section goes through
-the 8.2 loop, the 8.3 section through the 8.3 loop, and the 8.4 section through the 8.4 loop. **The 8.5 to 8.9
-sections are proposals for Jeff.** Each topic build starts from this page; if Jeff changes a topic
+the 8.2 loop, the 8.3 section through the 8.3 loop, the 8.4 section through the 8.4 loop, and the 8.5 section
+through the 8.5 loop. **The 8.6 to 8.9 sections are proposals for Jeff.** Each topic build starts from this page; if Jeff changes a topic
 section, that build follows his change.
 
 Drafted from the CED source file, `docs/UNIT-8-DEEP-AUDIT.md` (kept where it agrees with the CED), the
@@ -122,10 +122,18 @@ origins to have profound effects on economic, political, social, and cultural as
 
 ### 8.5 Decolonization After 1900
 
-- **Story spine (proposal):** colonies left empires by two main roads, talks and war, and some groups wanted
-  borders the new states did not give them.
-- **Reasoning move:** Comparison (pp. 141 and 142), answering LO F. Suggested skill 5.B.
-- **This topic owns:** KC-6.2.II.A, KC-6.2.I.C and KC-6.2.II.B, with the leaders and parties.
+- **Story spine (built 2026-12-31, `docs/TOPIC-8-5-STORY-DRAFT.md`):** colonies left their empires by two roads,
+  talks and war. On both roads people asked and pushed, and how the empire answered helped to decide the
+  road. Some groups, before and after independence, wanted something else: more say inside the country, or a
+  border of their own.
+- **Reasoning move:** Comparison (pp. 141 and 142), answering LO F. Suggested skill 5.B, Making Connections (p. 148).
+- **This topic owns:** KC-6.2.II.A, KC-6.2.I.C and KC-6.2.II.B, with the leaders and parties. All thirteen of the CED's
+  optional examples appear; Algeria, the Gold Coast, French West Africa and Vietnam carry the comparison.
+- **Bridge only:** Hanoi in 1945 and why the war weakened the empires (8.1); the Non-Aligned Movement (8.2); the
+  war inside Angola after 1975 (8.3); land in Vietnam (8.4); the Partition of India's border and refugees, and
+  Nasser's economy (8.6); nonviolence as an idea (8.7).
+- **Hands to 8.6:** "The flags changed. Most of the borders did not. What did the new countries do with what the
+  empires had left them?"
 
 ### 8.6 Newly Independent States
 

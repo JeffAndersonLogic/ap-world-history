@@ -24,53 +24,54 @@
 })();
 
 window.BEHISTORICAL_LESSON = {
-
   meta: {
     course: "AP WORLD HISTORY",
     unit: "Unit 8: Cold War and Decolonization",
     topic: "Topic 8.5",
     title: "Decolonization After 1900",
-    subtitle: "How nationalist leaders, mass movements, and the legacies of inherited imperial boundaries drove the end of formal empire across Asia and Africa — through negotiation, armed struggle, and the unresolved conflicts that followed",
+    subtitle: "On one Sunday in 1958 a people in West Africa voted itself free. On the same day the same empire was fighting a war to keep another people from leaving. Why?",
     feedbackToolUrl: "https://student.magicschool.ai/s/login?joinCode=czwb9Q",
     canvasSubmissionNote: "Organize your thinking here, submit your final work in Canvas."
   },
-
   learningTargets: [
     {
-      target: "I can explain how nationalist leaders and parties in Asia and Africa sought varying degrees of autonomy within or independence from imperial rule.",
+      target: "I can explain what nationalist leaders and parties in Asia and Africa asked for, from self-rule inside an empire to full independence.",
       kc: "KC-6.2.II.A",
       theme: "Governance"
     },
     {
-      target: "I can compare the processes by which colonies negotiated independence after World War II with those that achieved independence through armed struggle.",
-      kc: "KC-6.2.II.B",
+      target: "I can compare how colonies became independent, some through talks and others through armed struggle.",
+      kc: "KC-6.2.I.C",
       theme: "Governance"
     },
     {
-      target: "I can explain how regional, religious, and ethnic movements challenged colonial rule and inherited imperial boundaries, including movements that advocated for autonomy.",
-      kc: "KC-6.2.I.C",
+      target: "I can explain how regional, religious and ethnic movements challenged colonial rule and the borders that empires had drawn.",
+      kc: "KC-6.2.II.B",
       theme: "Governance"
     }
   ],
-
   successCriteria: [
     {
-      criteria: "I can explain the strategies and goals of at least two of the four CED nationalist leaders or parties, the Indian National Congress (nonviolent resistance, mass mobilization), Ho Chi Minh (Viet Minh, armed resistance and independence declaration), Kwame Nkrumah in British Gold Coast (CPP, Positive Action, negotiated independence), and Gamal Abdel Nasser in Egypt (revolution, Suez Canal nationalization), and explain how each sought autonomy or independence.",
+      criteria: "I can explain what two nationalist leaders or parties asked for, and how far each one wanted to go.",
       kc: "KC-6.2.II.A",
       theme: "Governance"
     },
     {
-      criteria: "I can compare at least one colony that negotiated independence (India from the British Empire, the Gold Coast from the British Empire, or French West Africa) with at least one that achieved independence through armed struggle (Algeria from the French empire, Angola from the Portuguese empire, or Vietnam from the French empire), explaining at least one factor that accounts for the difference in processes.",
+      criteria: "I can explain what one regional, religious or ethnic movement wanted, and connect it to a border or a union that an empire had made.",
       kc: "KC-6.2.II.B",
       theme: "Governance"
     },
     {
-      criteria: "I can explain how at least two of the three CED regional, religious, or ethnic movements, the Muslim League in British India (demand for Pakistan), the Québécois separatist movement in Canada, and the Biafra secessionist movement in Nigeria, challenged inherited colonial boundaries and explain why imperial boundary drawing produced these conflicts.",
+      criteria: "I can compare how one colony left by talks and one by war, with something alike and something different.",
       kc: "KC-6.2.I.C",
+      theme: "Governance"
+    },
+    {
+      criteria: "I can give a reason that helps to explain why the two colonies took different roads.",
+      kc: "Unit 8: Learning Objective F",
       theme: "Governance"
     }
   ],
-
   collegeBoardKeyConcepts: [
     {
       code: "Thematic Focus, Governance (GOV)",
@@ -89,14 +90,14 @@ window.BEHISTORICAL_LESSON = {
       theme: "Governance",
       text: "Nationalist leaders and parties in Asia and Africa sought varying degrees of autonomy within or independence from imperial rule.",
       illustrativeExamples: [
-        "Indian National Congress",
-        "Ho Chi Minh in French Indochina (Vietnam)",
-        "Kwame Nkrumah in British Gold Coast (Ghana)",
-        "Gamal Abdel Nasser in Egypt"
+        "Nationalist leaders and parties: Indian National Congress",
+        "Nationalist leaders and parties: Ho Chi Minh in French Indochina (Vietnam)",
+        "Nationalist leaders and parties: Kwame Nkrumah in British Gold Coast (Ghana)",
+        "Nationalist leaders and parties: Gamal Abdel Nasser in Egypt"
       ]
     },
     {
-      code: "KC-6.2.II.B",
+      code: "KC-6.2.I.C",
       theme: "Governance",
       text: "After the end of World War II, some colonies negotiated their independence, while others achieved independence through armed struggle.",
       illustrativeExamples: [
@@ -109,165 +110,182 @@ window.BEHISTORICAL_LESSON = {
       ]
     },
     {
-      code: "KC-6.2.I.C",
+      code: "KC-6.2.II.B",
       theme: "Governance",
       text: "Regional, religious, and ethnic movements challenged colonial rule and inherited imperial boundaries. Some of these movements advocated for autonomy.",
       illustrativeExamples: [
-        "Muslim League in British India",
-        "Québécois separatist movement in Canada",
-        "Biafra secessionist movement in Nigeria"
+        "Regional, religious, and ethnic movements: Muslim League in British India",
+        "Regional, religious, and ethnic movements: Québécois separatist movement in Canada",
+        "Regional, religious, and ethnic movements: Biafra secessionist movement in Nigeria"
       ]
     }
   ],
-
   lecture: {
-    title: "Decolonization After 1900: Leaders, Roads, and Boundaries",
-    intro: "Use these cards to trace how nationalist leaders built independence movements, why some colonies negotiated independence while others fought for it, and how the boundaries drawn by colonial empires became fault lines for new conflicts after independence.",
+    title: "Decolonization After 1900: Who Gets Asked?",
+    intro: "Follow a slip of paper with a question on it. Set up a page with three columns: what people asked for, what the empire answered, and how it ended. Give three rows to colonies that left by talks and three to colonies that left by war. Keep a strip at the bottom for three movements that wanted something else.",
     videos: [
       {
-        title: "Heimler's History — Topic 8.5: Decolonization After 1900",
-        url: "https://youtu.be/1l8_KGvzrFQ",
-        youtubeId: "1l8_KGvzrFQ",
-        prompt: "Use this clip to review the key nationalist leaders, the negotiated vs. armed-struggle distinction, and the regional/ethnic movements that challenged post-independence boundaries. Listen especially for how the CED comparison question works: what conditions pushed a colony toward negotiation vs. armed resistance?"
+        title: "Decolonization After 1900 (Heimler's History, Topic 8.5)",
+        url: "https://youtu.be/YrhcC7GSdDU",
+        previewImage: "../assets/images/commons/lord-mountbatten-swears-in-jawaharlal-nehru-as-the-first-prime-ministe-2938fb.jpg",
+        prompt: "Write down one colony that the video says left by talks and one that it says left by war. For each, write one thing people did to push the empire. Put a star beside anything that is not in today's lesson."
       }
     ],
     segments: [
       {
-        title: "The Leaders and the Parties",
+        title: "I. The Gift of a Yes",
         bullets: [
-          "The **Indian National Congress (INC)**, founded in 1885, became the organizational backbone of India's independence movement. Under **Mohandas Gandhi**, the INC built mass nonviolent resistance, the Salt March of 1930, the civil disobedience campaigns of the 1930s, and the Quit India Movement of 1942. The INC sought not just independence but a particular kind of sovereignty: moral legitimacy through nonviolent means, which also cultivated international sympathy and made British repression politically costly at home. **Jawaharlal Nehru**, the INC's other central figure, would become India's first prime minister after the Indian Independence Act of 1947.",
-          "**Ho Chi Minh** founded the **Viet Minh** in 1941, combining Vietnamese nationalism with communist ideology and organizing resistance against both French colonial rule and Japanese occupation. On September 2, 1945, he declared Vietnamese independence, pointedly quoting the American Declaration of Independence and the French Declaration of the Rights of Man. France refused to accept the declaration, and the **First Indochina War (1946–1954)** followed. The Viet Minh's decisive victory at **Dien Bien Phu** in 1954 forced French withdrawal and the division of Vietnam at the 17th parallel, a case of armed struggle where the colonial power's refusal to negotiate led to military defeat. (This continues from Topic 8.4's discussion of communist revolution and Vietnamese land redistribution.)",
-          "**Kwame Nkrumah** returned to the Gold Coast in 1947 after studying in the United States and Britain, where he had attended the 1945 Pan-African Congress in Manchester alongside W.E.B. Du Bois, Jomo Kenyatta, and others. He split from the more conservative **United Gold Coast Convention (UGCC)** in 1949 to found the **Convention People's Party (CPP)**, with the slogan 'Self-Government Now.' In January 1950, Nkrumah launched the **Positive Action** campaign, nonviolent strikes and boycotts, was arrested and imprisoned by British colonial authorities, and then released from prison to serve as Prime Minister after the CPP won the 1951 Gold Coast legislative elections. In 1957, **Ghana became the first sub-Saharan African nation to achieve independence** from colonial rule.",
-          "**Gamal Abdel Nasser** led the military coup that overthrew King Farouk in 1952 and became President of Egypt in 1954. Egypt had been nominally independent since 1922 but remained under British military and economic influence. Nasser's signature act, the **nationalization of the Suez Canal in 1956**, directly challenged British and French economic interests and imperial prestige. Britain and France responded with military force (the **Suez Crisis, 1956**), but the United States and Soviet Union both opposed the invasion, forcing a humiliating British and French withdrawal. The Suez Crisis demonstrated the limits of European imperial power in the postwar world, and made Nasser the symbol of pan-Arab nationalism and decolonization."
+          "**28 September 1958.** Voters in Guinea, a French colony in West Africa, choose between two slips of paper. Yes accepts a new French constitution and **autonomy**: run many of your own affairs and stay tied to France. No means independence at once.",
+          "Charles de Gaulle, the leader of France, had said so in Guinea a month earlier. France would not stop a colony that voted No, but there would be \"consequences.\"",
+          "Guinea's leader, Ahmed Sékou Touré, gives the slip he did not use to a reporter: \"I make you a gift of my Yes.\" About 95 in 100 voters choose No.",
+          "On the same Sunday France has hundreds of thousands of soldiers in **Algeria**, in a war to stop it from leaving."
         ],
         image: {
-          title: "Kwame Nkrumah declares Ghana's independence, March 6, 1957",
-          caption: "Kwame Nkrumah proclaims Ghana's independence on March 6, 1957, the first sub-Saharan African nation to achieve independence, with a leader who had been imprisoned by British colonial authorities just six years earlier.",
-          url: "../assets/images/commons/kwame-nkrumah-portrait-the-national-archives-uk-cabef7.jpg",
-          sourceUrl: "https://commons.wikimedia.org/wiki/File:Kwame_Nkrumah_Portrait%2C_The_National_Archives_UK.jpg"
+          title: "The other side of that Sunday",
+          caption: "A Yes slip from the vote of 28 September 1958. It asks the question in French, in Arabic and in a Berber language, which suggests that it was printed for Algeria. Algerians voted that day too, but for them a No was not a way out. CC BY-SA 4.0.",
+          url: "../assets/images/commons/1958-09-28-bulletin-referendum-fc13d9.jpg",
+          sourceUrl: "https://commons.wikimedia.org/wiki/File:1958-09-28-Bulletin_Referendum.jpg"
         }
       },
       {
-        title: "Two Roads Out",
+        title: "II. What Did They Ask For?",
         bullets: [
-          "After World War II, two distinct paths to independence emerged. The CED captures the comparison precisely: 'some colonies negotiated their independence, while others achieved independence through armed struggle.' The learning objective asks you to compare these processes, not just list the cases, but explain what drove each colony down one road or the other.",
-          "**Negotiated independence** was the path taken where the colonial power calculated that the cost of holding the colony outweighed the benefit. **India** achieved independence through the **Indian Independence Act of 1947**, the result of mass nonviolent resistance, wartime exhaustion of British resources, and a Labour government in London more sympathetic to Indian self-determination than its predecessors. **The Gold Coast** (Ghana) achieved independence in 1957 after Nkrumah's CPP demonstrated, through the 1951 election and through Positive Action, that the British could not govern without the CPP's participation. **French West Africa** negotiated a series of independence agreements in 1960, as France recognized the unsustainability of empire after its defeat in Indochina.",
-          "**Independence through armed struggle** was the path taken where the colonial power refused to negotiate, often because significant numbers of European settlers had political and economic stakes in maintaining control, or because the metropole's political culture resisted acknowledgment of colonial people's rights. **Algeria's** war of independence (1954–1962) was fought by the **FLN (Front de Libération Nationale)** against France, which at the time classified Algeria not as a colony but as a department of France itself, making withdrawal a constitutional and political crisis as well as a military one. Over 1 million Algerians died. **Angola** fought Portuguese rule until 1975 (continuing Topic 8.3's Luanda Decision). **Vietnam**, the third armed-struggle case in the CED, was fought first against France (1946–1954) and then against American-backed South Vietnamese forces (1955–1975).",
-          "**What conditions pushed a colony one road or the other?** Four factors matter for AP comparison: (1) **Settler presence**, large European settler populations (Algeria, Angola) gave the metropole political reasons to resist withdrawal; (2) **Metropole politics**, Labour Britain was more willing to negotiate exit than the French Fourth Republic facing Algeria; (3) **Leadership strategy**, Gandhi and Nkrumah built nonviolent mass movements that made British repression politically costly; Ho Chi Minh chose armed resistance because France refused to recognize the 1945 independence declaration; (4) **Cold War stakes**, both the U.S. and the USSR pressured former European powers to decolonize, but Cold War framing also meant that movements labeled 'communist' faced different responses from Western powers."
+          "A **nationalist** believes that their people should govern themselves. Nationalists did not all ask for the same thing.",
+          "**A share.** The **Indian National Congress**, founded in 1885, first asked for more Indians in the government of India.",
+          "**Autonomy.** By the 1920s many in the Congress wanted what Canada had. **Ho Chi Minh** declared Vietnam independent in 1945. In March 1946, with French troops arriving, he accepted less: \"a free state\" inside the French Union.",
+          "**Independence.** The Congress called for complete independence in December 1929. In 1949 **Kwame Nkrumah** started a party in the Gold Coast with the slogan \"Self-Government Now.\"",
+          "**Independence that is real.** Egypt was free on paper from 1922, but British soldiers stayed. **Gamal Abdel Nasser** and other officers removed the king in 1952. The last British soldiers left in June 1956, and a month later Nasser took over the company that ran the Suez Canal."
         ],
         image: {
-          title: "FLN fighters, Algerian War of Independence, late 1950s",
-          caption: "Fighters of the Front de Libération Nationale (FLN) during Algeria's war of independence (1954–1962). Algeria's path, armed struggle, contrasted sharply with the negotiated independence achieved by India and the Gold Coast.",
-          url: "../assets/images/commons/a-female-fighter-of-the-front-de-liberation-nationale-fln-fc1c7b.jpg",
-          sourceUrl: "https://commons.wikimedia.org/wiki/File:A_female_fighter_of_the_Front_de_Lib%C3%A9ration_Nationale_%28FLN%29.jpg"
+          title: "Ho Chi Minh in France, 1946",
+          caption: "Ho Chi Minh shakes hands with Marius Moutet, the French minister in charge of the colonies, after signing a limited agreement in September 1946. Three months later the fighting in the south became a war across the whole country. Public domain.",
+          url: "../assets/images/commons/vietnam-france-modus-vivendi-1a36f7.jpg",
+          sourceUrl: "https://commons.wikimedia.org/wiki/File:Vietnam_France_modus_vivendi.JPG"
         }
       },
       {
-        title: "Boundaries Under Challenge",
+        title: "III. The Road of Talks",
         bullets: [
-          "Colonial empires drew borders without regard for ethnic, religious, linguistic, or cultural communities. When European powers withdrew, these borders, inherited by newly independent states, became fault lines for some of the most violent conflicts of the postwar world. The CED identifies this pattern in KC-6.2.I.C: 'Regional, religious, and ethnic movements challenged colonial rule and inherited imperial boundaries.' Some of these movements emerged before independence; others broke out after.",
-          "The **Muslim League**, founded in 1906, represented Muslim political interests within British India. As the INC under Gandhi and Nehru pushed for a unified independent India, League leader **Muhammad Ali Jinnah** argued that Muslim-majority regions needed a separate state to protect Muslim political and cultural rights in a Hindu-majority country. The result was **Partition in 1947**, the simultaneous creation of India and Pakistan, with one of the largest forced migrations in history: approximately 10–20 million people displaced and an estimated 200,000–2 million killed in intercommunal violence. Partition was not just the end of British rule; it was the violent redrawing of colonial boundaries along a fault line the British had both created and deepened.",
-          "The **Québécois separatist movement** in Canada arose from the political and cultural marginalization of French-speaking Québécois within an English-dominated confederation. Though Canada was never formally colonized in the same way as Asian or African territories, the Conquest of 1760 created a persistent linguistic and cultural minority within a state whose dominant language and culture were English. The **Parti Québécois** (founded 1968) pursued independence through democratic means; the **FLQ (Front de libération du Québec)** used political violence during the **October Crisis of 1970**. Quebec held independence referenda in 1980 (rejected 60-40) and 1995 (rejected 50.6-49.4). The movement illustrates that 'inherited imperial boundaries' challenged political legitimacy even within established Western democracies.",
-          "The **Biafra secessionist movement** demonstrated the violence possible when post-independence states refused to accept challenges to colonial-era boundaries. **Nigeria** gained independence from Britain in 1960 as a federation of three major ethnic groups: Hausa-Fulani (north), Yoruba (southwest), and Igbo (southeast). The boundaries were British, the federation was artificial, and political and economic competition between groups was intense. After a 1966 military coup, anti-Igbo pogroms drove Igbo people back to the southeast, and the Igbo-majority southeastern region declared independence as the **Republic of Biafra** in 1967. The **Biafran War (1967–1970)** killed an estimated 1–3 million people, many from the famine blockade imposed by the Nigerian government. Nigeria's reunification preserved the colonial-era boundary, but at catastrophic human cost."
+          "**India.** For about thirty years the Congress organized boycotts, marches and strikes, and tens of thousands went to jail. After the war Britain was deep in debt. British ministers, the Congress and the Muslim League talked, and British rule ended in **August 1947**.",
+          "**The Gold Coast.** In 1948 police in Accra shot three ex-soldiers who were taking a letter to the governor. In 1950 Nkrumah was jailed after his party called strikes. In 1951 he won an election from his cell, and the governor let him out to help govern. On **6 March 1957** the Gold Coast became Ghana.",
+          "**French West Africa.** Eight colonies voted on the same day in 1958. Guinea chose No and lost French aid. The other seven chose Yes and autonomy. By the end of **1960** all of them were independent, by agreement.",
+          "Talks were not a gift. People had to push to get them."
         ],
         image: {
-          title: "Partition of India, August 1947 — refugees crossing the border",
-          caption: "Millions of people displaced during the 1947 Partition of India and Pakistan, one of the largest forced migrations in history, produced by the redrawing of colonial-era boundaries along religious lines when Britain withdrew.",
-          url: "../assets/images/commons/millions-fled-across-the-border-to-the-other-country-e20147.jpg",
-          sourceUrl: "https://commons.wikimedia.org/wiki/File:Millions_fled_across_the_border_to_the_other_country.jpg"
+          title: "At the crossroads in Accra",
+          caption: "A modern photograph of the monument in Accra to the three ex-soldiers who were shot on 28 February 1948: Sergeant Adjetey, Corporal Attipoe and Private Odartey Lamptey. Photograph by Obruni, Public domain.",
+          url: "../assets/images/commons/accra-riots-1-faf75b.jpg",
+          sourceUrl: "https://commons.wikimedia.org/wiki/File:Accra_Riots_1.jpg"
+        }
+      },
+      {
+        title: "IV. The Road of War",
+        bullets: [
+          "**Vietnam.** Fighting began in the south in September 1945. The agreement of 1946 broke down over what \"free\" meant and over the south. In November French ships shelled the port of Haiphong, and the war spread across the country. In May **1954** Vietnamese forces captured the French base at **Dien Bien Phu**, and France agreed to leave.",
+          "**Algeria.** On 1 November 1954 the **National Liberation Front (FLN)** attacked police and army posts. Its leaflet offered France talks as well. The French prime minister answered that Algeria was part of France.",
+          "The war in Algeria lasted more than seven years. The FLN bombed cafés and killed civilians. The French army used torture and moved about two million villagers into camps. Estimates of the Algerian dead run from about 250,000 to 1.5 million. Algerians voted for independence in July **1962**.",
+          "**Angola.** In 1960 Angolan nationalists asked Portugal for talks. The ruling party's newspaper made fun of them: Angola was a province, so there was nothing to talk about. War began in 1961. In April **1974** officers in Lisbon, tired of the wars in Africa, overthrew their own dictatorship. Cease-fires followed, then an agreement in January 1975. Angola became independent that November."
+        ],
+        image: {
+          title: "The Geneva Conference, 1954",
+          caption: "Delegates meet in Geneva, Switzerland, to talk about Vietnam, Laos and Cambodia. France agreed to leave. The war had spread when talks broke down, and it ended with talks. US Army photograph. Public domain.",
+          url: "../assets/images/commons/1954-geneva-conference-b58d28.jpg",
+          sourceUrl: "https://commons.wikimedia.org/wiki/File:1954_Geneva_Conference.jpg"
+        }
+      },
+      {
+        title: "V. Why Two Roads?",
+        bullets: [
+          "Start with what was alike. Look back at your page. On both roads, who asked? Who was arrested? How did it end?",
+          "Now three things that help to explain why an empire said no. **Who lived there:** about a million Europeans lived in Algeria, one person in ten.",
+          "**What the empire called the place:** France said that Algeria was part of France. Portugal called Angola a province.",
+          "**What was happening at home:** Portugal was a dictatorship, so nobody could vote the war away.",
+          "Then test those reasons on Vietnam, which had few French settlers. What was going on in France in 1946?"
+        ],
+        image: {
+          title: "Algiers, January 1960",
+          caption: "A barricade built by European settlers in Algiers. They were protesting against their own government, because de Gaulle had said that Algerians should decide their future. Photograph credited to Michel Marcheux, digitized by Christophe Marcheux, CC BY-SA 3.0.",
+          url: "../assets/images/commons/semaine-des-barricades-alger-1960-haute-qualite-1f5664.jpg",
+          sourceUrl: "https://commons.wikimedia.org/wiki/File:Semaine_des_barricades_Alger_1960_Haute_Qualit%C3%A9.jpg"
+        }
+      },
+      {
+        title: "VI. Whose Country Is It?",
+        bullets: [
+          "Empires had drawn borders around many different peoples. Some of those peoples wanted another border, or more say inside it.",
+          "**A religious movement.** The **Muslim League** said that it spoke for the Muslims of British India, about a quarter of the people. In 1940 it called for \"independent states\" where most people were Muslim. In 1946 it accepted, for a few weeks, a plan for self-rule inside one India.",
+          "**An ethnic and regional movement.** Britain had joined many peoples into one colony, Nigeria. After thousands of **Igbo** people were killed in 1966, the southeast declared itself a country, **Biafra**, in 1967. Nigeria fought to stop it. Between 500,000 and 3 million people died, most of them from hunger, by most estimates.",
+          "**A movement with a ballot.** Britain took Québec from France in 1763. In 1867 it became a province of a new country, Canada, under a British law. Many **Québécois** wanted a **sovereign** Québec, one that ruled itself, and still shared a currency with Canada. In **1980** voters were asked to let their government bargain for that (about 60 in 100 said No). They voted again in **1995**, when the question asked if Québec should \"become sovereign\" (No won by about one vote in a hundred)."
+        ],
+        image: {
+          title: "Lahore, March 1940",
+          caption: "Leaders of the Muslim League at the meeting that called for \"independent states.\" The photographer is not recorded. Public domain.",
+          url: "../assets/images/commons/all-india-muslim-league-working-committee-lahore-1940-fa76d8.jpg",
+          sourceUrl: "https://commons.wikimedia.org/wiki/File:All_India_Muslim_League_Working_Committee_Lahore_1940.jpg"
+        }
+      },
+      {
+        title: "VII. Put It Together",
+        bullets: [
+          "Retell your page: they asked, the empire answered, and it ended with talks or with war.",
+          "Pick one row from each road. What was alike in how the two peoples went about it? What was different?",
+          "Then the strip at the bottom. How was the question that those three movements asked different from the one that Nkrumah asked?",
+          "The flags changed. Most of the borders did not. **What did the new countries do with what the empires had left them?** That is Topic 8.6."
+        ],
+        image: {
+          title: "Still asking, 2017",
+          caption: "Men who were wounded fighting for Biafra meet to talk about a new movement for independence, almost fifty years after the war. Photograph by Chika Oduah, Voice of America. Public domain.",
+          url: "../assets/images/commons/disabled-biafran-war-veterans-f55e04.jpg",
+          sourceUrl: "https://commons.wikimedia.org/wiki/File:Disabled_Biafran_war_veterans.jpg"
         }
       }
     ]
   },
-
   map: {
-    title: "Decolonization, 1945–1975",
+    title: "Map: Two Roads Out of Empire",
     url: "../assets/images/instructional-maps/topic-8-5.svg",
     sourceUrl: "../assets/images/instructional-maps/topic-8-5.svg",
-    caption: "The wave of decolonization from the end of World War II through the mid-1970s, showing the geographic range of independence movements in Asia, Africa, and the Caribbean.",
-    intro: "Use the map to trace the geography of decolonization. Note where independence came earliest (India, 1947), where it clustered (sub-Saharan Africa in 1960, the 'Year of Africa'), and where it was most delayed (Angola and other Portuguese colonies, 1975). The geographic pattern reflects the political and military conditions that shaped each colony's path.",
-    prompt: "What patterns do you notice in when and where independence came? What does the timing and geography of decolonization suggest about the conditions that produced negotiated versus armed-struggle paths to independence?",
+    caption: "A BeHistorical instructional map: six places that became independent between 1947 and 1975, and three places where a movement wanted something else. It is drawn with modern outlines, so its borders are not exactly those of the time.",
+    intro: "Two colors for two roads. Three dots for three movements.",
+    prompt: "Find French West Africa (Guinea was one of its eight colonies) and then Algeria. They are neighbors, and France ruled both. Which road did each one take? Next, find the three dots. Which dot lies inside a shaded place? What does the color of that place tell you? Then name one thing about these roads that a map cannot show you.",
     notes: [
-      "India (1947): independence through the Indian Independence Act, following mass nonviolent resistance by the Indian National Congress, and accompanied by Partition into India and Pakistan.",
-      "Gold Coast / Ghana (1957): first sub-Saharan African nation to independence, following Nkrumah's CPP campaign and the Positive Action movement.",
-      "French West Africa (1960): negotiated series of independence agreements in the 'Year of Africa.'",
-      "Algeria (1962): independence after eight years of armed struggle (1954–1962), the longest and most violent decolonization war in Africa.",
-      "Angola (1975): independence through armed struggle after 14 years of anti-Portuguese guerrilla war, immediately followed by civil war (Topic 8.3).",
-      "Vietnam (1954/1975): independence achieved through military defeat of France (1954) then the U.S.-backed South (1975), the most costly armed decolonization conflict."
+      "**Gold** marks places that left their empire by talks. **Purple** marks places that left after a war for independence.",
+      "French West Africa was eight colonies. Guinea became independent in 1958 and the other seven in 1960.",
+      "The dots mark Lahore, where the Muslim League called for \"independent states\" in 1940; Biafra, in southeastern Nigeria; and Québec, in Canada.",
+      "Nigeria also became independent by talks, in 1960. It is not shaded, because today's story about it is the war over Biafra.",
+      "Many more colonies became independent in these years. These are the ones in today's story."
     ]
   },
-
   deepReading: {
-    title: "Two Roads Out of Empire",
-    desc: "A textbook-depth companion on why some colonies negotiated independence and others fought for years, and why the difference is not that some empires were more reasonable than others. Optional, and useful when a checkpoint asks you to compare negotiated and armed decolonization.",
+    title: "Six Ballots",
+    desc: "A longer companion to the First & 10. Follow six votes from the end of empire: one that a crowd pushed for, one that was promised and never held, one won from a prison cell, one that was rigged, one whose winners could not agree on what it meant, and one held by a people who had not been asked. Optional, for students who want to know more.",
     url: "deep-reading-topic-8-5-decolonization.html"
   },
-
   first10: {
-    title: "First & 10: Decolonization After 1900",
-    embedUrl: "first-and-10-topic-8-5-decolonization-capture.html?v=response-id-fix-v1"
+    title: "First & 10: Who Gets Asked?",
+    note: "Read the First & 10, answer the three questions and rate your confidence, then return to the 8.5 lesson path."
   },
-
-  images: [
-    {
-      title: "Mahatma Gandhi, Salt March, 1930",
-      url: "../assets/images/commons/gandhi-salt-march-c406ad.jpg",
-      sourceUrl: "https://commons.wikimedia.org/wiki/File:Gandhi_Salt_March.jpg",
-      caption: "Gandhi leads the Salt March in 1930, a 240-mile walk to the sea to collect salt illegally, defying British tax law. The march was a mass act of nonviolent civil disobedience that galvanized Indian independence and drew global attention.",
-      prompt: "How does the Salt March illustrate the INC's strategy for pursuing independence? What does it reveal about how Gandhi sought to challenge British imperial rule without armed violence, and why that strategy was effective?"
-    },
-    {
-      title: "Gamal Abdel Nasser after Suez Canal nationalization, 1956",
-      url: "../assets/images/commons/gamal-abd-el-nasser-1956-3dc4c4.png",
-      sourceUrl: "https://commons.wikimedia.org/wiki/File:Gamal_Abd_El-Nasser_1956.png",
-      caption: "Nasser after announcing the nationalization of the Suez Canal in 1956. The nationalization triggered the Suez Crisis, Britain and France invaded, but U.S. pressure forced their withdrawal, demonstrating the limits of European imperial power in the postwar world.",
-      prompt: "What does Nasser's nationalization of the Suez Canal reveal about how decolonization extended beyond formal political independence? How does the Suez Crisis illustrate the role of Cold War superpower pressure in accelerating European decolonization?"
-    },
-    {
-      title: "Biafra, Nigerian Civil War, 1967–1970",
-      url: "../assets/images/commons/food-aid-nigeria-852bc5.png",
-      sourceUrl: "https://commons.wikimedia.org/wiki/File:Food_aid_Nigeria.png",
-      caption: "The Biafran War (1967–1970): the secessionist movement of the Igbo-majority southeast challenged Nigeria's colonial-era boundaries. An estimated 1–3 million people died, many from the famine produced by the Nigerian blockade of Biafra.",
-      prompt: "How does the Biafra secessionist movement illustrate the argument that inherited imperial boundaries became fault lines after independence? What does the Biafran War reveal about the relationship between colonial boundary-drawing and postcolonial conflict?"
-    }
-  ],
-
+  images: [],
   evidenceLab: {
-    title: "Evidence Lab: The Roads to Independence",
-    task: "Choose one image and explain what it reveals about the processes by which peoples pursued independence after 1900. Your response should connect the image to at least one of the CED cases and explain what it reveals about the comparison between negotiated and armed-struggle paths, or about how inherited boundaries produced new conflicts.",
-    prompt: "This image shows... It is evidence of [choose: nationalist resistance / nonviolent mass movement / armed struggle / inherited boundary conflict] because... Compared to other independence processes, this reveals..."
+    title: "Evidence Lab: Build and Test a Claim",
+    task: "Choose two cards from two different places. Name a detail in each.",
+    prompt: "My claim is... One card shows... The other card shows... What these cards cannot show is..."
   },
-
   primarySource: {
-    title: "Primary Source: Ho Chi Minh, 'Declaration of Vietnamese Independence' (September 2, 1945)",
-    intro: "On September 2, 1945, four years before Mao proclaimed the People's Republic of China and twelve years before Ghana achieved independence, Ho Chi Minh read the Vietnamese Declaration of Independence in Hanoi's Ba Dinh Square. The declaration deliberately echoed the American Declaration of Independence and the French Declaration of the Rights of Man and Citizen. For AP sourcing analysis, notice: who is the audience (both Vietnamese and foreign)? What is the purpose (declaring independence, shaping international legitimacy)? What does the choice to quote American and French documents reveal about the context and strategy of anti-colonial nationalism?",
-    text: "All men are created equal. They are endowed by their Creator with certain inalienable rights, among these are Life, Liberty, and the pursuit of Happiness. This immortal statement was made in the Declaration of Independence of the United States of America in 1776. In a broader sense, this means: All the peoples on the earth are equal from birth, all the peoples have a right to live, to be happy and free. The Declaration of the French Revolution made in 1791 on the Rights of Man and the Citizen also states: 'All men are born free and with equal rights, and must always remain free and have equal rights.' Those are undeniable truths. Nevertheless, for more than eighty years, the French imperialists, abusing the standard of Liberty, Equality, and Fraternity, have violated our Fatherland and oppressed our fellow-citizens. They have acted contrary to the ideals of humanity and justice.",
-    questions: [
-      "Ho Chi Minh opens his declaration by quoting the American Declaration of Independence and the French Declaration of the Rights of Man. What does this choice of sources reveal about his intended audience and the strategic purpose of the declaration?",
-      "How does Ho Chi Minh use the language of 'liberty' and 'equality' to argue against French colonial rule? What does this reveal about how nationalist leaders framed their independence claims to maximize international legitimacy?",
-      "France refused to recognize this declaration and fought a war against the Viet Minh from 1946–1954. What does the gap between the declaration's appeal to universal rights and France's military response reveal about the comparison between negotiated and armed-struggle paths to independence? Why might France negotiate Indian independence (through Britain) but refuse Vietnamese independence?"
-    ]
-  },
-
-  beSurreal: {
-    title: "BeSurreal: Released from Prison to Run a Country",
-    desc: "On February 21, 1951, Kwame Nkrumah was serving a prison sentence for organizing illegal strikes. On February 22, he was released to become Prime Minister-elect of the Gold Coast.",
-    intro: "In January 1950, Kwame Nkrumah launched Positive Action, nonviolent general strikes and boycotts demanding immediate self-government. The British colonial government arrested him for inciting an illegal strike.",
-    detail: "Nkrumah was sentenced to three years in prison. While he was incarcerated, his Convention People's Party contested the February 1951 Gold Coast legislative elections, the first held under the new Coussey Constitution, and won a landslide. The CPP won 34 of 38 elected seats. British Governor Charles Arden-Clarke faced a constitutional reality: he could not form a government without the leader of the winning party. He ordered Nkrumah released from James Fort Prison and invited him to Government House. Within 24 hours, Nkrumah went from prison cell to leader of government business. In 1952, he became Prime Minister. In 1957, the Gold Coast became Ghana, the first sub-Saharan African nation to achieve independence. The same colonial legal system that imprisoned him for demanding self-government had to release him to give it.",
-    prompt: "What does the sequence, Positive Action → arrest → CPP electoral victory → release to govern, reveal about how Nkrumah's independence strategy worked? How did the CPP's ability to win elections undermine the British colonial argument that the Gold Coast was not ready for self-government?"
-  },
-
-  skillBuilder: {
-    label: "Comparison practice",
-    title: "Two Roads Out: Build the Process Chart",
-    intro: "AP Learning Objective F asks you to 'compare the processes by which various peoples pursued independence after 1900.' The key word is processes, not just outcomes. This Skill Builder asks you to build a two-column comparison chart using at least four CED examples (two negotiated, two armed struggle), identify one factor that explains each pairing's difference, and then draft a comparison argument.",
-    steps: [
-      { label: "India (Negotiated, 1947)", text: "Process: Mass nonviolent resistance (Salt March, Quit India) + political negotiation with Labour Britain. Factor: Britain's wartime exhaustion + Gandhi/Nehru built a mass movement that made repression politically costly at home and abroad. Effect: Indian Independence Act 1947, but accompanied by Partition, which produced its own violence." },
-      { label: "The Gold Coast / Ghana (Negotiated, 1957)", text: "Process: Positive Action (nonviolent strikes/boycotts) → CPP electoral victory → negotiated transfer of power. Factor: Nkrumah's CPP demonstrated mass organizational strength and electoral legitimacy, making continued British governance impossible without CPP participation. Effect: first sub-Saharan independence, Ghana becomes a model." },
-      { label: "Algeria (Armed Struggle, 1954–1962)", text: "Process: FLN guerrilla war + urban terrorism + French military repression → international isolation of France → French constitutional crisis → Évian Accords 1962. Factor: large French settler (pied-noir) population gave the French government political reasons to resist withdrawal; France classified Algeria as a domestic department, not a colony. Effect: independence after over 1 million Algerian deaths." },
-      { label: "Vietnam (Armed Struggle, 1946–1954 / 1955–1975)", text: "Process: Viet Minh military resistance → Dien Bien Phu → Geneva Accords 1954 → continued armed conflict vs. U.S.-backed South → reunification 1975. Factor: France (and later the U.S.) refused to recognize Vietnamese independence declaration; Cold War stakes made Vietnam a proxy battlefield. Effect: independence through military defeat of two successive foreign powers." }
+    title: "Primary Source: To the Algerian People, 1954",
+    intro: "On 1 November 1954 a new group, the National Liberation Front, attacked police and army posts across Algeria. The same day it gave out this leaflet. \"Proclamation\" means a public announcement. \"Sovereign\" means ruling itself. \"Subjugate\" means to bring under control by force. \"Animated by good faith\" means being honest. \"The right to dispose of themselves\" means the right to decide their own future. Dots show where words are left out.",
+    text: "... colonialism, our only blind and obstinate enemy, which has always refused to grant the least freedom by peaceful means. ...<br><br>Goal: NATIONAL INDEPENDENCE by: The restoration of the sovereign, democratic and social Algerian state, within the framework of Islamic principles. The respect of all fundamental liberties without distinction of race or religion ...<br><br>... in order to prove our real desire for peace, to limit the number of human lives lost and the amount of blood spilled, we propose to French authorities an honorable platform of discussion, if these latter are animated by good faith and recognize once and for all in the people they subjugate the right to dispose of themselves ...<br><br>French cultural and economic interests, honestly acquired, will be respected, as will persons and families. All Frenchmen wishing to remain in Algeria will have the choice between their nationality of origin ... or they will opt for Algerian nationality ...",
+    attribution: "Proclamation of the National Liberation Front, 1 November 1954. Translated from French by Mitch Abidor for the Marxists Internet Archive",
+    sourceLinks: [
+      {
+        label: "The full text at the Marxists Internet Archive",
+        url: "https://www.marxists.org/history/algeria/1954/proclamation.htm"
+      }
     ],
-    prompt: "Using the four cases above, write a comparison argument in three or four sentences: identify one similarity in the processes of peoples pursuing independence after 1900 (something true of both paths), explain one key difference between the negotiated and armed-struggle paths, and explain one factor that accounts for the difference, connecting it to at least two specific CED examples."
+    questions: [
+      "The leaflet speaks to more than one group of people. Find a part that is meant for the Europeans who lived in Algeria. What does it promise them? Why would the FLN want them to read it?",
+      "The writers say that colonialism \"has always refused to grant the least freedom by peaceful means.\" Why would they want readers to know that on the first day of a war?",
+      "The French prime minister answered that Algeria was part of France. Read the offer of talks again. Which part of it could a government that believed this not accept? Explain why."
+    ]
   }
-
 };

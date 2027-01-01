@@ -119,4 +119,6 @@
 
 // 2026-12-31, Topic 8.4: twenty candidates were checked on a GitHub runner (run 52904986274).
 // Thirteen were verified; they are used in the lesson and the deck from copies kept on this site.
+// 2026-12-31, Topic 8.5: forty-two candidates were checked on a GitHub runner (run 52999507952, stopped by its
+// time limit after the checks were done). Thirty-five were verified; the ones used are served from this site.
 module.exports = [];
