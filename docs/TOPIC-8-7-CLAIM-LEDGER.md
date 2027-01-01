@@ -7,7 +7,7 @@ NARROWED, REMOVED or NEEDS JEFF.
 | # | Claim | Where | Source and what it actually says | Status |
 |---|---|---|---|---|
 | 1 | 11 September 1906, Empire Theatre, Johannesburg, "packed from floor to ceiling"; Haji Habib proposed an oath with God as witness; Gandhi warned them; "all present, standing with upraised hands," swore not to obey the law | All | Gandhi, *Satyagraha in South Africa*, ch. 12 (mkgandhi.org), written years later. South African History Online gives the same date, place and purpose | VERIFIED |
-| 2 | The law made Indians over eight register, give fingerprints and carry a certificate that police could demand | All | South African History Online, "Gandhi and burning passes." It also covered Chinese people, and some were at the meeting | VERIFIED |
+| 2 | The law made Indians aged eight and older register, give fingerprints and carry a certificate that police could demand | All | South African History Online, "Gandhi and burning passes." It also covered Chinese people, and some were at the meeting | VERIFIED |
 | 3 | 16 August 1908: more than 2,000 certificates burned outside the Hamidia Mosque in Johannesburg | All | South African History Online: "more than 2 000 certificates were burnt" | VERIFIED |
 | 4 | 1913: women joined, then thousands of Indian coal miners and plantation workers went on strike | All | South African History Online, "1913 Satyagraha Campaign resumes": 4,000 to 5,000 miners within two weeks | VERIFIED |
 | 5 | 1914: the government ended the £3 tax on former contract workers and recognized Hindu and Muslim marriages; other unfair laws stayed | All | The same page: "even though it did not mean an end to all the oppressive laws against them"; Indians' Relief Act, 26 June 1914 | VERIFIED |
@@ -137,3 +137,16 @@ Not counted as defects but made safer: the invented Parent in the room no longer
 | P2-7 | "Impaired" and "repressive" were explained only in the notes | Fixed on the slides |
 | P2-8 | Checkpoint 2's "the government's answer" did not fit the weapons choice | Fixed: "the use of force, or of more weapons" |
 | P2-9 | The deep reading pointed to a lecture card that eBook readers do not have | Fixed |
+
+### Pass 2, history reviewer (2027-01-01): 6 findings, 6 supported
+
+| # | Finding | What was done |
+|---|---|---|
+| H2-1 | Deep reading: the mine strike of 1913 was in Natal, not the Transvaal | Fixed |
+| H2-2 | The room's record put Fred Shuttlesworth in the hospital on 10 May. He was there when King agreed on 8 May, and he helped to read the agreement on 10 May (King Institute) | Fixed |
+| H2-3 | BeSurreal: it took two blows, and the museum's own historian says another minister handed over the keys; no source for "golden" | Fixed (La Nacion; ReVista). The sentence no longer says who handed them over |
+| H2-4 | The hammer's caption did not say that another museum claims the real one, and both alt texts misdescribed it | Fixed |
+| H2-5 | The law covered children aged eight, not only over eight (Gandhi, *Satyagraha in South Africa*) | Fixed in the reading and the story |
+| H2-6 | Slide 18's alt text said the stones lie on the ground | Fixed |
+
+Also narrowed from the reviewer's "could not verify" list: in Nairobi, people in the embassy went to the windows (State Department review board), not people in every office around; and a sentence about hospitals' records was removed.

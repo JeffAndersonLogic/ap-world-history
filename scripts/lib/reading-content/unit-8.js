@@ -1528,7 +1528,7 @@ module.exports = {
         "blocks": [
           {
             "type": "p",
-            "html": "Tuesday, 11 September 1906. Johannesburg, in the Transvaal (\"trahns-vahl\"), a British colony that is now part of South Africa. The Empire Theatre is packed from floor to ceiling, and nobody has come to see a show. The government wants a new law. Every Indian over the age of eight will have to register, give fingerprints, and carry a certificate that any police officer can ask to see."
+            "html": "Tuesday, 11 September 1906. Johannesburg, in the Transvaal (\"trahns-vahl\"), a British colony that is now part of South Africa. The Empire Theatre is packed from floor to ceiling, and nobody has come to see a show. The government wants a new law. Every Indian aged eight or older will have to register, give fingerprints, and carry a certificate that any police officer can ask to see."
           },
           {
             "type": "p",

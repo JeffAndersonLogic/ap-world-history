@@ -143,7 +143,7 @@ module.exports = {
       "useThis": {
         "tool": "Draw the chain: arrest, full jail, pictures, pressure. Mark the link that Pritchett cut.",
         "limit": "Most of what we know about his plan comes from interviews that he gave himself. He had a reason to sound clever.",
-        "comparison": "Compare the Transvaal in <span class=\"num\">1913,</span> where the strikers were needed in the mines. Could a careful policeman have ended a strike?"
+        "comparison": "Compare Natal, in South Africa, in <span class=\"num\">1913,</span> where the strikers were needed in the mines. Could a careful policeman have ended a strike?"
       },
       "terms": [
         [
@@ -350,7 +350,7 @@ module.exports = {
               "p": "The American embassy stood at a busy corner in the middle of Nairobi. There was a bank on one side. On the other was Ufundi House, an office building with a secretarial college in it. Buses went by."
             },
             {
-              "p": "At about half past ten a truck drove up to the back of the embassy. A guard would not open the gate. One of the men in the truck threw a small grenade. People in the offices all around heard the noise and went to their windows to see what it was. Then the bomb in the truck exploded."
+              "p": "At about half past ten a truck drove up to the back of the embassy. A guard would not open the gate. One of the men in the truck threw a small grenade. Many people working in the embassy heard the noise and went to their windows to see what it was. Then the bomb in the truck exploded."
             }
           ]
         },
@@ -378,7 +378,7 @@ module.exports = {
       ],
       "useThis": {
         "tool": "Find the three groups of people in this section: the ones who were the target of the message, the ones who were hurt, and the ones who watched. How much do they overlap?",
-        "limit": "Numbers of injured people are estimates. Hospitals were too full to keep good records.",
+        "limit": "Numbers of injured people are estimates, and sources do not all give the same one.",
         "comparison": "A memorial stone near Washington remembers everyone who died in the two bombings. Why might people in Nairobi want a memorial of their own?"
       },
       "terms": [

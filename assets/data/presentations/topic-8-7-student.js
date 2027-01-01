@@ -330,7 +330,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
             ],
             "visual": {
               "url": "../assets/images/commons/abolicion-ejercito-museo-nacional-cri-01-2020-4178-120485.jpg",
-              "alt": "A heavy sledgehammer with a wooden handle stands upright on a stand in a museum",
+              "alt": "A dark, rough-surfaced sledgehammer leans at an angle on a wooden stand in a museum",
               "credit": "Hammer on display, National Museum of Costa Rica · Photo 2020, Mariordo · CC BY-SA 4.0",
               "position": "50% 45%"
             }
@@ -523,7 +523,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
         ],
         "visual": {
           "url": "../assets/images/commons/memorial-el-ojo-que-llora-detalle-3-1a2462.jpg",
-          "alt": "Rounded gray stones with names written on them lie in rows on the ground. A white rose lies on one of them. The stone beside the rose reads Tarata",
+          "alt": "Rounded stones of different colors stand in a low gray base. Words are written on them by hand. A white rose leans against one that reads Tarata, 30",
           "credit": "El Ojo que Llora, Lima · Photo 2017, Lapalabranecesaria · CC BY-SA 4.0",
           "position": "78% 55%"
         },
