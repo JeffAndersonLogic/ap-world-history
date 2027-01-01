@@ -747,7 +747,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
       "kind": "sentence-frame",
       "eyebrow": "VI · Put It Together · Read a Source for Its Audience",
       "title": "Do not stop at \"who wrote it.\"",
-      "footer": "You will use this in the Skill Builder, on a page that a president held in his hands.",
+      "footer": "You will use this in the Skill Builder, on a page that was typed for a president to read aloud.",
       "kc": "Unit 8: Learning Objective I",
       "template": {
         "largeLabels": true,

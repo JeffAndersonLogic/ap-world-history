@@ -59,7 +59,7 @@ NARROWED, REMOVED or NEEDS JEFF.
 | 51 | El Mercurio notice, 26 September 1973: "Ubicar y detener a las siguientes personas" | Evidence Lab | Read from the scan. No name is in the picture | VERIFIED |
 | 52 | El Ojo que Llora, Lima, by Lika Mutal; large stones named for Tarata (Shining Path car bomb, 1992) only; other stones remember people killed by soldiers; attacked and damaged more than once | Evidence Lab, deck | Wikipedia on the memorial and on both killings. The numbers on the stones are not explained by any source found, so no surface explains them | NARROWED |
 | 53 | Gandhi was to march "on the eleventh day of this month" | Deck | mkgandhi.org, letter of 2 March 1930 | VERIFIED |
-| 54 | Figueres struck a battlement that had been loosened first; a press photographer caught it; he gave golden keys to the minister of education; the fort became the National Museum | BeSurreal | Harvard *ReVista*, "From Barracks to Museum": "(which had previously been loosened)"; Teletica | VERIFIED |
+| 54 | Figueres struck a battlement that had been loosened first; the second of two blows broke it; one photographer caught it; the keys went to the minister of education; the fort became the National Museum | BeSurreal | Harvard *ReVista*, "From Barracks to Museum": "(which had previously been loosened)"; Teletica | VERIFIED |
 | 55 | The hammer in the National Museum is the one he used | BeSurreal, deck | The museum's label says so; the Don Pepe Museum at his farm also says that it has the hammer. Surfaces say that the museum shows "a hammer" | NARROWED |
 | 56 | Nine days after the ceremony armed men crossed from Nicaragua, some for the former leaders; Costa Rica asked the Organization of American States for help | BeSurreal | Standard account of the December 1948 invasion and the first use of the Rio Treaty | VERIFIED |
 | 57 | King's letter: both quoted passages, 16 April 1963, to eight clergymen who called the protests "unwise and untimely" | Primary Source, deck | letterfromjail.com, compared word for word | VERIFIED |
@@ -80,7 +80,7 @@ NARROWED, REMOVED or NEEDS JEFF.
 | 72 | María Elena Moyano: women's federation, glass of milk, peace march of 14 February 1992, killed the next day | Deep reading | Encyclopedia.com; Human Rights Watch. The figure of 300,000 at the funeral has one source, so the chapter says "huge crowds" | NARROWED |
 | 73 | Nairobi: 213 dead, 12 of them Americans, about 4,000 injured; people went to their windows after the first grenade; 11 dead in Dar es Salaam | Deep reading, deck | Standard accounts of the bombings | VERIFIED |
 | 74 | Montgomery bus 2857 is the bus | Deck | The museum's claim; the caption says so | NARROWED |
-| 75 | In 1966 Obote sent the army, with Amin leading, against the palace of the king of Buganda; Obote made himself president; Amin overthrew him in January 1971 while he was abroad; Obote and about 20,000 refugees went to Tanzania | Reading, lecture card, slide 15, model answer | Wikipedia, *Mengo Crisis* and *Idi Amin*, citing Southall, Okoth and Peterson | VERIFIED |
+| 75 | In early 1966 Obote made himself president (4 March by one account, 15 April by another); on 24 May he sent the army, with Amin leading, against the palace of the king of Buganda; Amin overthrew him on 25 January 1971 while he was in Singapore; he took refuge in Tanzania, and thousands of Ugandans fled there | Reading, lecture card, slide 15, model answer | *New Vision*; US Library of Congress country study; Wikipedia, *Mengo Crisis* and *Idi Amin* | VERIFIED |
 | 76 | Ugandans who had fled fought beside Tanzania's army in 1978 and 1979 | Reading, lecture card, slide 15 notes | Wikipedia, *Uganda-Tanzania War* (joint Tanzanian and UNLF force took Kampala) | VERIFIED |
 | 77 | Many Greenham women were arrested and some went to jail | Reading, lecture card | House of Commons written answers, 16 March 1983 (received into Holloway prison); 34 arrested in March 1982 | VERIFIED |
 | 78 | In July 1962 the county sheriff beat the lawyer C. B. King with a cane, and the picture went around the world | Deep reading | New Georgia Encyclopedia, *C. B. King* | VERIFIED |
@@ -150,3 +150,15 @@ Not counted as defects but made safer: the invented Parent in the room no longer
 | H2-6 | Slide 18's alt text said the stones lie on the ground | Fixed |
 
 Also narrowed from the reviewer's "could not verify" list: in Nairobi, people in the embassy went to the windows (State Department review board), not people in every office around; and a sentence about hospitals' records was removed.
+
+### Pass 3 (2027-01-01): page reviewer 2 findings, history reviewer 3 findings, all supported
+
+| # | Finding | What was done |
+|---|---|---|
+| P3-1 | The note sheet had no row for "who was meant to be watching", which card VII asks students to fill in | Fixed in the lecture's directions and the slide 4 notes: five rows |
+| P3-2 | The reading's takeaway said both groups wanted new states. Al-Qaeda wanted new governments | Fixed |
+| H3-1 | Uganda: Obote made himself president before the attack on the palace, not after | Fixed in the reading and the slide 15 notes |
+| H3-2 | Uganda: Obote was abroad at the coup, so he did not flee | Fixed in the reading, notes, story and model answer |
+| H3-3 | Uganda: no source for "because nobody was allowed to count" | Fixed: nobody ever made a full count |
+
+Also narrowed from the "could not verify" list: Albany's own jail did not fill up; Eisenhower's page was typed for him to read aloud, and no surface says that he held it. All three history findings were in the passage added after pass 2, and none was in older text. Trend: 25, 14, 5.

@@ -120,7 +120,7 @@ window.BEHISTORICAL_LESSON = {
   ],
   lecture: {
     title: "Global Resistance After 1900: One Date, Three Answers",
-    intro: "Draw three calendar pages across the top of a sheet: 11 September 1906, 1973 and 2001. Under each page make four rows: they faced, they did, who was hurt, what it caused. Leave a strip at the bottom for the people who said no to war itself. Fill it in as you go.",
+    intro: "Draw three calendar pages across the top of a sheet: 11 September 1906, 1973 and 2001. Under each page make five rows: they faced, they did, who was hurt, who was meant to be watching, what it caused. Leave a strip at the bottom for the people who said no to war itself. Fill it in as you go.",
     videos: [
       {
         title: "RESISTANCE to Power Structures After 1900 [AP World History Review, Unit 8 Topic 7]",

@@ -227,10 +227,10 @@ window.BEHISTORICAL_TEACHING = {
       },
       notes: {
         minutes: 1,
-        keys: ['Read the six headers aloud', 'Page: three calendar pages', 'Four rows under each', 'Leave a strip at the bottom'],
+        keys: ['Read the six headers aloud', 'Page: three calendar pages', 'Five rows under each', 'Leave a strip at the bottom'],
         land: [
           'Read the headers aloud. Every story slide names its section.',
-          'Have students draw three calendar pages across the top of a sheet: 1906, 1973, 2001. Under each, four rows: they faced, they did, who was hurt, what it caused. Leave a strip at the bottom for the people who said no to war. This is the shape of the retelling slide.'
+          'Have students draw three calendar pages across the top of a sheet: 1906, 1973, 2001. Under each, five rows: they faced, they did, who was hurt, who was meant to be watching, what it caused. Leave a strip at the bottom for the people who said no to war. Slide 22 and the retelling slide fill the same rows.'
         ],
         ask: 'What do you already know about one of these three years?',
         listenFor: 'Almost always 2001. Ask what they know about the other two, and leave it open.'
@@ -504,8 +504,8 @@ window.BEHISTORICAL_TEACHING = {
         land: [
           'The last column is blank on purpose. Students fill it from the First & 10. Do Chile together: Pinochet\'s police killed opponents in other countries, and armed groups formed at home. Then pairs take Spain or Uganda and say the row as one sentence with "so" in it.',
           'Spain: in 1959 young Basques started ETA, which later killed more than 800 people. Most of them died after Franco was dead. A conflict can outlive the person who fed it.',
-          'Uganda: estimates of the dead run from 80,000 to 500,000, because nobody was allowed to count. At least 50,000 Asians were ordered out in 1972. Many had been born in Uganda or had lived there for generations.',
-          'Uganda, first column: in 1966 the prime minister, Milton Obote, sent the army under Amin against the king of Buganda. Amin overthrew Obote in 1971. Last column: Obote and thousands of others had fled to Tanzania. In 1978 Amin\'s army invaded Tanzania, and in April 1979 Tanzanian soldiers and Ugandan exiles took his capital. Say "ee-dee ah-meen."'
+          'Uganda: estimates of the dead run from 80,000 to 500,000. Nobody ever made a full count. At least 50,000 Asians were ordered out in 1972. Many had been born in Uganda or had lived there for generations.',
+          'Uganda, first column: in 1966 Milton Obote, who had just made himself president, sent the army under Amin against the king of Buganda. Amin overthrew Obote in 1971. Last column: Obote had taken refuge in Tanzania, and thousands of Ugandans had fled there. In 1978 Amin\'s army invaded Tanzania, and in April 1979 Tanzanian soldiers and Ugandan exiles took his capital. Say "ee-dee ah-meen."'
         ],
         ask: 'Pick a row. What would you have to show to prove that force caused the bigger dispute?',
         listenFor: 'That the people who fought back gave the force as their reason, or that it happened because of what the ruler did. "It came after" is not enough.',
@@ -532,7 +532,7 @@ window.BEHISTORICAL_TEACHING = {
         land: [
           'The military-industrial complex is a huge army and a huge weapons industry together. The name is from President Dwight Eisenhower\'s last speech, 17 January 1961. He had been a five-star general.',
           'He warned of "unwarranted influence," more power than it should have. He did not say that the country needed no army.',
-          'The Skill Builder uses the page that he read from, with words underlined by hand. Do not analyze the speech here.',
+          'The Skill Builder uses a page of the copy that was made for him to read from, with words underlined by hand. Do not analyze the speech here.',
           'Topic 8.3 told where the weapons went.'
         ],
         ask: 'Where could somebody break this loop?',
@@ -649,7 +649,7 @@ window.BEHISTORICAL_TEACHING = {
       },
       notes: {
         minutes: 3,
-        keys: ['They wanted a hard answer', 'Afghanistan: 2001 to 2021', 'Neither got the state it wanted', 'A mufti: a senior expert in Islamic law', 'He spoke as bin Laden\'s countryman'],
+        keys: ['They wanted a hard answer', 'Afghanistan: 2001 to 2021', 'Neither got the government it wanted', 'A mufti: a senior expert in Islamic law', 'He spoke as bin Laden\'s countryman'],
         land: [
           'Compare it with slide 8. Nonviolence also gives the state a hard choice. The difference is who pays for it.',
           'Peru\'s truth commission found that Shining Path meant to provoke the army.',
@@ -718,7 +718,7 @@ window.BEHISTORICAL_TEACHING = {
     {
       phase: 'frame', kind: 'sentence-frame', eyebrow: 'VI · Put It Together · Read a Source for Its Audience', kc: LO,
       title: 'Do not stop at "who wrote it."',
-      footer: 'You will use this in the Skill Builder, on a page that a president held in his hands.',
+      footer: 'You will use this in the Skill Builder, on a page that was typed for a president to read aloud.',
       template: {
         largeLabels: true,
         frame: '{{who}} was speaking to {{audience}} at a time when {{situation}}. So the purpose was to {{purpose}}. I can tell because {{words from the source}}.',
