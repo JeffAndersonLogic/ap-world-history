@@ -597,7 +597,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
     {
       "kind": "cause-chain",
       "eyebrow": "V · 2001: Terror · What Did It Cause?",
-      "title": "A small group cannot beat a big state. So what is the plan?",
+      "title": "A small group attacks a big state. What happens next?",
       "footer": "The chief mufti of **Saudi Arabia**, 15 September 2001: \"terrorizing innocent people\" is \"a form of injustice that cannot be tolerated by Islam.\"",
       "kc": "KC-6.2.V.D",
       "template": {
@@ -616,8 +616,8 @@ window.BEHISTORICAL_STUDENT_DECK = {
             "text": "Villagers in Peru. Tens of thousands of Afghan civilians."
           },
           {
-            "label": "The group hopes",
-            "text": "Angry people will join. Some do."
+            "label": "The group",
+            "text": "Some people join it. But it does not get the government it wanted."
           }
         ],
         "links": [

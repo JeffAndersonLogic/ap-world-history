@@ -1680,7 +1680,7 @@ module.exports = {
           },
           {
             "type": "p",
-            "html": "What did it cause? A small group cannot defeat a large country in battle. It can try to make that country strike back, hard. In October 2001 the United States and its allies went to war in Afghanistan, where Al-Qaeda had its bases. The war lasted almost twenty years and killed tens of thousands of Afghan civilians. Al-Qaeda lost its bases and its leader, and it did not get the new governments it wanted."
+            "html": "What did it cause? A small group cannot defeat a large country in battle. It can try to make that country strike back, or frighten it into leaving. Historians disagree about which one bin Laden expected. In October 2001 the United States and its allies went to war in Afghanistan, where Al-Qaeda had its bases. The war lasted almost twenty years and killed tens of thousands of Afghan civilians. Al-Qaeda lost its bases and its leader, and it did not get the new governments it wanted."
           }
         ],
         "callout": {

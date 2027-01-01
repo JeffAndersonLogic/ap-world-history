@@ -67,7 +67,7 @@ module.exports = {
           "heading": "Who was not in the crowd",
           "blocks": [
             {
-              "p": "Most people in South Africa were Africans. They had to carry passes too, and had for a long time. They had even less say in the government than Indians had. Gandhi knew this. His movement did not ask them to join, and he did not speak for them."
+              "p": "Most people in South Africa were Africans. They had to carry passes too, and had for a long time. In the Transvaal they could not vote, and neither could Indians. Gandhi knew this. His movement did not ask them to join, and he did not speak for them."
             },
             {
               "p": "It was worse than silence. For much of his time there he wrote about Africans with an insulting word. In <span class=\"num\">1904</span> he asked the city of Johannesburg to move Africans out of a poor neighborhood where Indians lived too."
@@ -292,7 +292,7 @@ module.exports = {
               "p": "Villa El Salvador was a town that poor families had built out of sand and straw mats at the edge of Lima. María Elena Moyano grew up there. She led its women's federation. The women cooked together in neighborhood kitchens, and every day they gave children a glass of milk."
             },
             {
-              "p": "Shining Path hated this. It wanted the poor to be desperate enough for a revolution. A kitchen that worked was in the way. In <span class=\"num\">1991</span> it bombed a building where the women stored food."
+              "p": "Shining Path hated this. It wanted the poor to be desperate enough for a revolution. A kitchen that worked was in the way. In <span class=\"num\">1991</span> a bomb destroyed a building where the women stored food. Moyano said that Shining Path had done it. Shining Path denied it and blamed her."
             }
           ]
         },
@@ -370,7 +370,7 @@ module.exports = {
               "note": {
                 "kind": "misconception",
                 "label": "Common mistake to avoid",
-                "html": "Do not write that most of the dead were American. They were Kenyans and Tanzanians. Then look at the pattern. A group attacks civilians to make a government react. The government reacts, and more people learn about the group. It does not follow that a government should do nothing. It does mean that the group is counting on the audience."
+                "html": "Do not write that most of the dead were American. They were Kenyans and Tanzanians. Then look at the pattern. A group attacks civilians where many people will see it. The government answers, and more people learn about the group. It does not follow that a government should do nothing. It does mean that the group is counting on the audience."
               }
             }
           ]

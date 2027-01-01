@@ -84,6 +84,8 @@ NARROWED, REMOVED or NEEDS JEFF.
 | 76 | Ugandans who had fled fought beside Tanzania's army in 1978 and 1979 | Reading, lecture card, slide 15 notes | Wikipedia, *Uganda-Tanzania War* (joint Tanzanian and UNLF force took Kampala) | VERIFIED |
 | 77 | Many Greenham women were arrested and some went to jail | Reading, lecture card | House of Commons written answers, 16 March 1983 (received into Holloway prison); 34 arrested in March 1982 | VERIFIED |
 | 78 | In July 1962 the county sheriff beat the lawyer C. B. King with a cane, and the picture went around the world | Deep reading | New Georgia Encyclopedia, *C. B. King* | VERIFIED |
+| 79 | What bin Laden expected from the attacks of 2001 is debated: he later said he wanted a long war; Nelly Lahoud, from his captured papers, says Al-Qaeda expected a limited airstrike and hoped Americans would press for withdrawal | Reading, slide 21 and notes, story, model answer | CBS News interview with Nelly Lahoud, 2022; Peter Bergen, "Five myths about Osama bin Laden," 2021 | NARROWED |
+| 80 | A bomb destroyed the women's food store in Villa El Salvador in September 1991; Moyano blamed Shining Path, which denied it and blamed her | Deep reading | Truth and Reconciliation Commission of Peru, vol. VII, Moyano case | NARROWED |
 
 ## Review findings
 
@@ -162,3 +164,13 @@ Also narrowed from the reviewer's "could not verify" list: in Nairobi, people in
 | H3-3 | Uganda: no source for "because nobody was allowed to count" | Fixed: nobody ever made a full count |
 
 Also narrowed from the "could not verify" list: Albany's own jail did not fill up; Eisenhower's page was typed for him to read aloud, and no surface says that he held it. All three history findings were in the passage added after pass 2, and none was in older text. Trend: 25, 14, 5.
+
+### Pass 4, targeted history reviewer (2027-01-01): 3 findings, 3 supported. The loop stops here, as the rule says
+
+| # | Finding | What was done |
+|---|---|---|
+| H4-1 | The lesson said as settled that Al-Qaeda wanted a large American war. Historians disagree | Fixed on every surface (row 79). Slide 21 has a new title and last step, and no longer calls the war a plan |
+| H4-2 | Deep reading: Africans had "even less say" than Indians. In the Transvaal neither could vote | Fixed |
+| H4-3 | Deep reading: who bombed the food store in 1991 was disputed | Fixed (row 80) |
+
+Also narrowed: the count of 57 countries is gone from the slide 21 notes. Trend: 25, 14, 5, then 3 on the surfaces read closest. The fourth pass is not clean, and its first finding was not small, so the outside review matters here. Ask it to look hard at section V.

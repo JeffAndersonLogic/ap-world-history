@@ -636,25 +636,25 @@ window.BEHISTORICAL_TEACHING = {
     },
     {
       phase: 'hitback', kind: 'cause-chain', eyebrow: 'V · 2001: Terror · What Did It Cause?', kc: D,
-      title: 'A small group cannot beat a big state. So what is the plan?',
+      title: 'A small group attacks a big state. What happens next?',
       footer: 'The chief mufti of **Saudi Arabia**, 15 September 2001: "terrorizing innocent people" is "a form of injustice that cannot be tolerated by Islam."',
       template: {
         steps: [
           { label: 'Attack', text: 'Kill civilians where everyone will see it.' },
           { label: 'The state hits back', text: 'Peru sends its army. The US and its allies go to war in Afghanistan.', key: true },
           { label: 'More people die', text: 'Villagers in Peru. Tens of thousands of Afghan civilians.' },
-          { label: 'The group hopes', text: 'Angry people will join. Some do.' }
+          { label: 'The group', text: 'Some people join it. But it does not get the government it wanted.' }
         ],
         links: ['so', 'and', 'then']
       },
       notes: {
         minutes: 3,
-        keys: ['They wanted a hard answer', 'Afghanistan: 2001 to 2021', 'Neither got the government it wanted', 'A mufti: a senior expert in Islamic law', 'He spoke as bin Laden\'s countryman'],
+        keys: ['What did bin Laden expect? Debated', 'Afghanistan: 2001 to 2021', 'Neither got the government it wanted', 'A mufti: a senior expert in Islamic law', 'He spoke as bin Laden\'s countryman'],
         land: [
           'Compare it with slide 8. Nonviolence also gives the state a hard choice. The difference is who pays for it.',
-          'Peru\'s truth commission found that Shining Path meant to provoke the army.',
+          'Did the groups want the state to hit back? Peru\'s truth commission found that Shining Path meant to provoke the army. Historians disagree about Al-Qaeda. Bin Laden said later that he had wanted a long war. Papers found in his house suggest that he expected a few air strikes, and hoped that Americans would demand that their soldiers come home.',
           'What came of it: Shining Path was broken after 1992. Al-Qaeda lost its bases in Afghanistan, and bin Laden was killed in 2011. Neither got the new government it wanted.',
-          'Read the footer slowly. Bin Laden said that he acted for Muslims. The chief religious official of his own country said that this was a crime. Governments of 57 mostly Muslim countries, through their shared organization, condemned it too.'
+          'Read the footer slowly. Bin Laden said that he acted for Muslims. The chief religious official of his own country said that this was a crime. The organization of the world\'s mostly Muslim countries condemned it too.'
         ],
         ask: 'Who was the mufti speaking to?',
         listenFor: 'Muslims, who should not be fooled. The rest of the world, which should not blame them. That is audience again.',

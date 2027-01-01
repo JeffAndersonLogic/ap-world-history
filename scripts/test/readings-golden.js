@@ -517,7 +517,11 @@ const approvedUnit7Rewrite = !fromDisk && fs.existsSync(unit7SourcePath)
 // in part) and one fresh reviewer's pass over the changed passages (5 findings, all fixed;
 // docs/TOPIC-8-5-CLAIM-LEDGER.md); approved under Jeff's standing rule of 2026-10-12. Against
 // 75545a8b only the 8.5 entry changed.
-const APPROVED_UNIT8_REWRITE_BLOB = '74b0ea88ad00ee75c1903357854317a15a510a57';
+// 2027-01-01, later: moved for 8.7, "One Date, Three Answers", after three independent review passes
+// and one targeted fourth history pass (docs/TOPIC-8-7-CLAIM-LEDGER.md, "Review findings"); approved
+// under Jeff's standing rule of 2026-10-12, the loop stopping at its safety valve. Against 20d701e1
+// only the 8.7 entry changed.
+const APPROVED_UNIT8_REWRITE_BLOB = 'cd477bcc3a371883306e114c4d4589b37602dd3a';
 const unit8SourcePath = path.join(ROOT, 'scripts', 'lib', 'reading-content', 'unit-8.js');
 const approvedUnit8Rewrite = !fromDisk && fs.existsSync(unit8SourcePath)
   && gitBlobSha(fs.readFileSync(unit8SourcePath, 'utf8')) === APPROVED_UNIT8_REWRITE_BLOB;
@@ -797,6 +801,10 @@ for (const topic of allTopics()) {
   }
   if (approvedUnit8Rewrite && topic.topicKey === '8.5') {
     if (all.length) accepted.add('Topic 8.5 (2026-12-31, after three review passes and a targeted fourth) First & 10 story-first rewrite approved under the standing rule; guarded by the exact authored Unit 8 source Git blob hash.');
+    continue;
+  }
+  if (approvedUnit8Rewrite && topic.topicKey === '8.7') {
+    if (all.length) accepted.add('Topic 8.7 (2027-01-01, after three review passes and a targeted fourth) First & 10 story-first rewrite approved under the standing rule; guarded by the exact authored Unit 8 source Git blob hash.');
     continue;
   }
   const diffs = [];
