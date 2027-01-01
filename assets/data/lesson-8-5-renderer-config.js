@@ -1,9 +1,11 @@
 // lesson-8-5-renderer-config.js
 // Topic 8.5, Decolonization After 1900
+// Rebuilt 2026-12-31 from docs/TOPIC-8-5-STORY-DRAFT.md. The deck models skill 5.B on two
+// events in the Gold Coast and the Skill Builder practices it on three in the French empire.
+// Checkpoint 2 asks for the CED's reasoning process, comparison, on a pair that the student
+// chooses. No surface writes a finished checkpoint answer.
 // RUNTIME-AUTHORITATIVE: all College Board CED text below is verbatim from the
 // AP World History: Modern CED and must not be paraphrased or truncated.
-// Illustrative examples preserved exactly, including "British Gold Coast (Ghana)",
-// "French empire" (lowercase), and the accent in "Québécois".
 (() => {
   const lesson = window.BEHISTORICAL_LESSON;
   if (!lesson) return;
@@ -27,16 +29,6 @@
       ]
     },
     {
-      "code": "KC-6.2.II.B",
-      "theme": "Governance",
-      "text": "Regional, religious, and ethnic movements challenged colonial rule and inherited imperial boundaries. Some of these movements advocated for autonomy.",
-      "illustrativeExamples": [
-        "Muslim League in British India",
-        "Québécois separatist movement in Canada",
-        "Biafra secessionist movement in Nigeria"
-      ]
-    },
-    {
       "code": "KC-6.2.I.C",
       "theme": "Governance",
       "text": "After the end of World War II, some colonies negotiated their independence, while others achieved independence through armed struggle.",
@@ -48,128 +40,194 @@
         "Angola from the Portuguese empire",
         "Vietnam from the French empire"
       ]
+    },
+    {
+      "code": "KC-6.2.II.B",
+      "theme": "Governance",
+      "text": "Regional, religious, and ethnic movements challenged colonial rule and inherited imperial boundaries. Some of these movements advocated for autonomy.",
+      "illustrativeExamples": [
+        "Muslim League in British India",
+        "Québécois separatist movement in Canada",
+        "Biafra secessionist movement in Nigeria"
+      ]
     }
   ];
 
   lesson.first10 = {
     ...lesson.first10,
-    title: 'First & 10: Decolonization After 1900',
+    title: 'First & 10: Who Gets Asked?',
     embedUrl: 'first-and-10-topic-8-5-decolonization-capture.html?v=response-id-fix-v1',
-    note: 'Read the First & 10 narrative, answer the three questions, build your AI Coach prompt, then return to the 8.5 lesson path.'
+    note: 'Read the First & 10, answer the three questions and rate your confidence, then return to the 8.5 lesson path.'
+  };
+
+  lesson.classPresentation = {
+    title: 'Class Slides: Who Gets Asked?',
+    desc: 'On one Sunday in 1958 a French colony voted itself free while France fought a war to keep another. Follow a slip of paper through the end of empire: who asked, what the empire answered, and who wanted a different border.',
+    url: 'presentation-topic-8-5-student.html'
   };
 
   lesson.map = {
     ...lesson.map,
     key: [
-      { label: 'India (1947)', detail: 'Independence through the Indian Independence Act 1947, the result of INC mass nonviolent resistance, British wartime exhaustion, and Labour government willingness to negotiate. Accompanied by Partition into India and Pakistan, the violent redrawing of borders along a religious fault line drawn by colonial rule.' },
-      { label: 'Gold Coast / Ghana (1957)', detail: 'First sub-Saharan African nation to independence. Nkrumah\'s CPP used Positive Action (nonviolent strikes/boycotts) and won 1951 elections while Nkrumah was in prison, demonstrating British inability to govern without CPP participation.' },
-      { label: 'Algeria (1954–1962)', detail: 'Independence through armed struggle, the FLN\'s eight-year war against France, which classified Algeria as a department of France itself. Over 1 million Algerians died. France\'s defeat ended the Fourth Republic and brought de Gaulle back to power.' },
-      { label: 'Nigeria / Biafra (1967–1970)', detail: 'Post-independence challenge to inherited colonial boundaries: the Biafran War (1967–1970) when the Igbo-majority southeastern region declared independence. Approximately 1–3 million deaths, many from famine. Nigeria\'s colonial-era boundaries preserved at catastrophic cost.' }
+      { label: 'Left the empire by talks', detail: 'Gold. India and Pakistan, the Gold Coast (Ghana), and the eight colonies of French West Africa.' },
+      { label: 'Left the empire after a war', detail: 'Purple. Vietnam, Algeria and Angola.' },
+      { label: 'Movements that wanted something else', detail: 'Dots. Lahore (the Muslim League), Biafra in Nigeria, and Québec in Canada.' }
     ]
   };
 
+  const COMMONS = '../assets/images/commons/';
   lesson.stableImages = {
-    map: 'https://commons.wikimedia.org/wiki/Special:FilePath/Decolonization_of_the_Americas.png',
-    first10: 'https://commons.wikimedia.org/wiki/Special:FilePath/Decolonization_of_the_Americas.png',
-    contentDelivery: 'https://commons.wikimedia.org/wiki/Special:FilePath/Decolonization_of_the_Americas.png',
-    beSurreal: '../assets/images/commons/kwame-nkrumah-portrait-the-national-archives-uk-cabef7.jpg',
-    skill: '../assets/images/commons/gandhi-salt-march-c406ad.jpg',
-    checkpoint1: '../assets/images/commons/gandhi-salt-march-c406ad.jpg',
-    evidence: '../assets/images/commons/gamal-abd-el-nasser-1956-3dc4c4.png',
-    source: '../assets/images/commons/ho-chi-minh-1946-28121c.jpg',
-    beInTheRoom: '../assets/images/commons/kwame-nkrumah-portrait-the-national-archives-uk-cabef7.jpg',
-    checkpoint2: 'https://commons.wikimedia.org/wiki/Special:FilePath/Decolonization_of_the_Americas.png'
+    map: lesson.map.url,
+    first10: COMMONS + 'ahmed-sekou-toure-na-obisku-v-ljubljani-1961-3-56315a.jpg',
+    contentDelivery: COMMONS + 'lord-mountbatten-swears-in-jawaharlal-nehru-as-the-first-prime-ministe-2938fb.jpg',
+    beSurreal: COMMONS + 'revolucao-dos-cravos-89ca50.jpg',
+    skill: COMMONS + '1954-geneva-conference-b58d28.jpg',
+    checkpoint1: COMMONS + 'kwamenkrumahonghanianindependenceday6march1957postagestamp-4271b8.jpg',
+    evidence: COMMONS + '1958-09-28-bulletin-referendum-fc13d9.jpg',
+    source: '../assets/images/module-art/unit-8/topic-8-5/source.svg',
+    beInTheRoom: '../assets/images/module-art/unit-8/topic-8-5/beintheroom.svg',
+    checkpoint2: COMMONS + 'semaine-des-barricades-alger-1960-haute-qualite-1f5664.jpg'
   };
 
   lesson.beInTheRoom = {
-    url: '../beintheroom/unit-8/positive-action.html',
-    desc: 'Accra, Gold Coast, January 1950. You are a senior strategist in Kwame Nkrumah\'s Convention People\'s Party. The colonial government has offered limited constitutional reforms. The CPP demands "Self-Government Now." Nkrumah is weighing Positive Action, a campaign of nonviolent strikes and boycotts. But colonial officials are branding the CPP as communist-influenced, and the question of how the campaign reads in London and Washington matters as much as what happens in Accra. Choose your role, choose your path, and reason from January 1950, no hindsight about Ghana 1957 allowed.'
+    url: '../beintheroom/unit-8/yes-or-no-senegal.html',
+    desc: 'A party meeting in Senegal, September 1958. The vote is in eight days. Your leaders have come out for Yes, which means "not yet." Do you hold to that, or tell people to take independence now?'
+  };
+
+  lesson.beSurreal = {
+    "title": "BeSurreal: The Losing Song That Started a Revolution",
+    "image": {
+      "url": "../assets/images/topics/8-5/radio-studio-lisbon-1974.jpg",
+      "alt": "A historical reconstruction, AI-generated: in a small radio studio at night, a young presenter in a brown jacket lowers the needle onto a record. The clock on the wall shows five minutes to eleven"
+    },
+    "desc": "In April 1974 a pop song finished in last place in a TV contest. Eighteen days later it helped to end an empire.",
+    "intro": "Europe, 6 April 1974. Seventeen countries send a singer to the Eurovision Song Contest.",
+    "detail": "Portugal's song gets three points and ties for last place. Then somebody finds another use for it.",
+    "text": "On 6 April 1974 the Portuguese singer Paulo de Carvalho sang a sad love song, \"E depois do adeus\" (\"And After the Goodbye\"), at the Eurovision Song Contest. It got three points and tied for last place. The winner was a Swedish group called ABBA. Portugal was a dictatorship then, and it had been fighting in Angola for thirteen years, and in two other African colonies as well. A group of young army officers had decided to end both the dictatorship and the wars. They needed a secret signal that no policeman would notice. So at 10:55 on the night of 24 April a radio station in Lisbon played the losing song. For the officers it was the first signal. After midnight another station played a second song, \"Grândola, Vila Morena.\" It told them that the plan was going ahead. By the next evening the dictatorship was over. People climbed onto the tanks and put red carnations into the soldiers' guns. About a year and a half later Angola was independent.",
+    "prompt": "Why could a pop song that everybody knew carry a secret message? Then make the larger connection. In two or three sentences, explain how a change of government in Lisbon could help to end a war in Angola, about 3,600 miles away."
+  };
+
+  lesson.skillBuilder = {
+    "label": "Making connections practice",
+    "title": "Three Dates, One Empire",
+    "intro": "Two things that happened near each other are not yet connected. You have to say how. In class you saw a connection made between a shooting and an election in the Gold Coast. Now try it with three events in the French empire.",
+    "steps": [
+      {
+        "label": "Event 1",
+        "text": "7 May 1954, Vietnam. After eight weeks Vietnamese forces capture the French base at Dien Bien Phu. In July France agrees to leave. Among the soldiers who had fought for France in Vietnam were men from its colonies in Africa, thousands of Algerians included."
+      },
+      {
+        "label": "Event 2",
+        "text": "1 November 1954, Algeria. The National Liberation Front begins its war for independence, less than six months after Dien Bien Phu. Another Algerian leader, Ferhat Abbas, later wrote that the battle was \"not only a military victory\" but \"a symbol\" for colonized peoples."
+      },
+      {
+        "label": "Event 3",
+        "text": "28 September 1958, West Africa. With the war in Algeria in its fourth year, France lets its West African colonies choose. One of them, Guinea, votes for independence and gets it four days later, with no war."
+      },
+      {
+        "label": "Test the link",
+        "text": "A link can be a cause, a lesson that somebody learned, or a contrast. For a cause or a lesson, say who saw the first event, and what they did or decided because of it. For a contrast, say what was alike, what was different, and why the difference matters. \"They were both in the French empire\" is a start, but it is not a \"how.\""
+      },
+      {
+        "label": "Be fair to the evidence",
+        "text": "\"After\" does not mean \"because of.\" The Algerians who began the war had been angry for years, about land, votes and killings in 1945. A battle in Asia can be one reason among several. Which words show that you know this? Try \"helped to,\" \"one reason\" or \"showed that.\""
+      }
+    ],
+    "prompt": "Choose two of the three events. In three or four sentences, explain how one is connected to the other. Say what kind of link it is (a cause, a lesson or a contrast), show how it works, and use at least one date. Then add one sentence about something else that also mattered."
   };
 
   lesson.checkpoints = [
     {
-      title: 'Checkpoint 1: Nationalist Leaders and the Challenge of Inherited Boundaries',
-      subtitle: 'Checks Learning Targets 1 and 3.',
-      cardDesc: 'Nationalist strategies for pursuing independence, and how regional/ethnic movements challenged colonial-era boundaries.',
+      title: 'Checkpoint 1: What Did They Want?',
+      subtitle: 'Checks Learning Targets 1 and 3, and Success Criteria 1 and 2.',
+      cardDesc: 'What two leaders or parties asked for, and what one movement wanted instead.',
       learningTargets: [lesson.learningTargets[0].target, lesson.learningTargets[2].target],
-      successCriteria: [lesson.successCriteria[0].criteria, lesson.successCriteria[2].criteria],
-      prompt: 'Explain how nationalist leaders and parties in Asia and Africa sought independence after 1900. In your response, use at least two of the four CED nationalist examples, the Indian National Congress, Ho Chi Minh in French Indochina, Kwame Nkrumah in British Gold Coast, or Gamal Abdel Nasser in Egypt, and explain the specific strategies each used to challenge imperial rule. Then explain how at least one regional, religious, or ethnic movement challenged inherited imperial boundaries, using the Muslim League, the Québécois separatist movement, or the Biafra secessionist movement, and explain why colonial boundary-drawing produced this challenge.',
+      successCriteria: [lesson.successCriteria[0].criteria, lesson.successCriteria[1].criteria],
+      prompt: 'Write two short paragraphs. (1) Choose TWO: the Indian National Congress, Ho Chi Minh, Kwame Nkrumah or Gamal Abdel Nasser. For each one, explain what they asked for and how far they wanted to go. Use the ladder from the reading: a share, autonomy, independence, or independence that is real. Give a specific detail for each. (2) Choose ONE movement: the Muslim League, Biafra or the Québécois. Explain what it wanted and why, and connect it to a border or a union that an empire had made.',
       responseType: 'Checkpoint 1',
-      terms: ['Indian National Congress', 'INC', 'Gandhi', 'Nehru', 'Salt March', 'nonviolent resistance', 'Ho Chi Minh', 'Viet Minh', 'Nkrumah', 'CPP', 'Positive Action', 'Gold Coast', 'Ghana', 'Nasser', 'Suez Canal', 'Muslim League', 'Jinnah', 'Pakistan', 'Partition', 'Québécois', 'Biafra', 'Igbo', 'decolonization', 'imperial boundaries', 'nationalism'],
-      focus: ['Name at least two CED nationalist leaders/parties and explain their specific strategy, not just that they sought independence, but HOW: nonviolent resistance, mass mobilization, armed resistance, coup, canal nationalization.', 'Connect strategy to outcome: why did that strategy work (or partially work) in that specific colonial context?', 'For the boundary challenge: explain why the colonial-era border itself produced the conflict, it\'s not just ethnic tension, it\'s the mismatch between drawn borders and existing communities.']
+      skill: 'Comparison',
+      terms: ['nationalist', 'autonomy', 'independence', 'Indian National Congress', 'Ho Chi Minh', 'free state', 'Kwame Nkrumah', 'Self-Government Now', 'Gamal Abdel Nasser', 'Suez Canal', 'Muslim League', 'Pakistan', 'Biafra', 'Igbo', 'Québécois', 'border'],
+      focus: ['In part 1, a name is not a demand. What exactly did they ask the empire for?', 'Some people changed what they asked for. If yours did, say when.', 'In part 2, do not stop at "they wanted their own country." What were they worried about? Who had drawn the border?']
     },
     {
-      title: 'Checkpoint 2: Comparing Processes of Independence',
-      subtitle: 'Checks Learning Target 2 and all three Success Criteria.',
-      cardDesc: 'AP-style comparison: processes of negotiated vs. armed-struggle independence from the CED cases.',
+      title: 'Checkpoint 2: Two Roads, Side by Side',
+      subtitle: 'Checks Learning Target 2, and Success Criteria 3 and 4.',
+      cardDesc: 'Compare one colony that left by talks with one that left by war, and explain the difference.',
       learningTargets: [lesson.learningTargets[1].target],
-      successCriteria: [lesson.successCriteria[1].criteria],
-      prompt: 'Compare the processes by which various peoples pursued independence after 1900. In your response: (1) identify at least one similarity in how peoples, regardless of path, pursued independence; (2) explain at least one key difference between colonies that negotiated independence and those that achieved independence through armed struggle; and (3) explain at least one factor that accounts for the difference, using specific evidence from at least one negotiated case (India from the British Empire, the Gold Coast from the British Empire, or French West Africa) and at least one armed-struggle case (Algeria from the French empire, Angola from the Portuguese empire, or Vietnam from the French empire).',
+      successCriteria: [lesson.successCriteria[2].criteria, lesson.successCriteria[3].criteria],
+      prompt: 'Choose ONE colony that left by talks (India, the Gold Coast, or one colony of French West Africa, such as Guinea or Senegal) and ONE that left by war (Vietnam, Algeria or Angola). Write two paragraphs. (1) Compare how the two peoples went about it. Explain one thing that was alike and one that was different, with a specific detail from each place. (2) Give a reason that helps to explain why they took different roads. Say how that reason worked in both places.',
       responseType: 'Checkpoint 2',
-      terms: ['negotiated independence', 'armed struggle', 'India', 'Gold Coast', 'French West Africa', 'Algeria', 'FLN', 'Angola', 'Vietnam', 'settler colony', 'colonial dependency', 'decolonization', 'process', 'comparison', 'similarity', 'difference', 'factor', 'pied-noir', 'Labour government', 'Cold War', 'Gandhi', 'Nkrumah', 'Ho Chi Minh'],
-      focus: ['Open with a similarity: both paths required organized mass action, explain with evidence from at least one negotiated and one armed case.', 'Explain the key difference: settler presence, metropole politics, colonial classification, or Cold War stakes, pick one and explain it with specific cases.', 'Include at least one negotiated case AND one armed-struggle case from the CED examples, name them precisely.']
+      skill: 'Comparison',
+      terms: ['decolonization', 'negotiate', 'armed struggle', 'Indian National Congress', 'Gold Coast', 'Kwame Nkrumah', 'French West Africa', 'referendum', 'Ho Chi Minh', 'Dien Bien Phu', 'Algeria', 'National Liberation Front (FLN)', 'settlers', 'Angola', 'dictatorship', 'both', 'but', 'because'],
+      focus: ['Two stories, one after the other, are not a comparison. Put the two places in the same sentence.', '"Both became independent" is true of every pair. Look at how people went about it: what they asked, what they did, and what the empire answered.', 'In paragraph 2, test your reason on the other colony. If settlers mattered in one place, what about the other?']
     }
   ];
 
-
   // ── Module 07, Evidence Lab ───────────────────────────────────────────────
+  // Every card is a real photograph or object, or a source in its own words. No AI
+  // picture and no drawing.
   lesson.evidenceLab = {
     title: 'Evidence Lab: Build and Test a Claim',
-    task: 'Work this as an evidence pool, not a worksheet. Choose at least two cards that genuinely fit the claim you want to make, name a specific detail in each, explain the inference you draw from that detail, and say whether your cards corroborate or complicate one another. Reject a card that does not fit rather than forcing it in, and state one limitation of the evidence you kept. Captions identify the object and its provenance. The conclusion is yours.',
-    prompt: 'Compare the processes by which peoples pursued independence after 1900. Use at least one negotiated case and one armed-struggle case, then use a boundary or identity card to qualify a simple success-versus-failure story.'
+    task: 'Work this as an evidence pool, not a worksheet. Choose at least two cards from two different places that fit the claim you want to make. Name a specific detail in each, explain what you infer from it, and say whether the cards corroborate (support) or complicate one another. You do not have to use every card. End with one limitation of the evidence you used. Captions identify the source and where it came from. The conclusion is yours.',
+    prompt: 'Make a claim about how people asked for independence, how governments answered, or who was left out of the question. Use at least two cards from two different places, and describe or quote a detail from each. Say whether your cards corroborate or complicate one another. Then say what your cards cannot show. Remember who made each one, and why.'
   };
 
   lesson.images = [
     {
-      title: 'Mahatma Gandhi, Salt March, 1930',
-      url: '../assets/images/commons/gandhi-salt-march-c406ad.jpg',
-      sourceUrl: 'https://commons.wikimedia.org/wiki/File:Gandhi_Salt_March.jpg',
-      caption: 'Gandhi leads the Salt March in 1930, a 240-mile walk to the sea to collect salt illegally, defying British tax law. The march was a mass act of nonviolent civil disobedience that galvanized Indian independence and drew global attention.',
-      prompt: 'How does the Salt March illustrate the INC\'s strategy for pursuing independence? What does it reveal about how Gandhi sought to challenge British imperial rule without armed violence, and why that strategy was effective?'
+      "title": "A Yes Slip, 28 September 1958",
+      "label": "Ballot · French Republic",
+      "alt": "A small cream-colored printed slip. Under the words République Française and Referendum du 28 Septembre 1958, one question is printed three times: in French, in Arabic letters, and in another language in Latin letters. At the bottom are the words IH, OUI and an Arabic word.",
+      "url": "../assets/images/commons/1958-09-28-bulletin-referendum-fc13d9.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:1958-09-28-Bulletin_Referendum.jpg",
+      "caption": "The French line asks, \"Do you approve the Constitution that is proposed to you by the Government of the Republic?\" The other lines ask the same thing in Arabic and in a Berber language, which suggests that the slip was printed for Algeria. All three words at the bottom mean \"Yes.\" Collection of Cld.mtrr, CC BY-SA 4.0.",
+      "prompt": "NOTICE the three languages, and whose name stands at the top. NOTICE also what the question is about. Do you see the word \"independence\"? INFER what a voter in Algeria could change with this slip, and what they could not. How is that different from what a voter in Guinea could do on the same day?"
     },
     {
-      title: 'Gamal Abdel Nasser after Suez Canal nationalization, 1956',
-      url: '../assets/images/commons/gamal-abd-el-nasser-1956-3dc4c4.png',
-      sourceUrl: 'https://commons.wikimedia.org/wiki/File:Gamal_Abd_El-Nasser_1956.png',
-      caption: 'Nasser after announcing the nationalization of the Suez Canal in 1956. The nationalization triggered the Suez Crisis, Britain and France invaded, but U.S. pressure forced their withdrawal, demonstrating the limits of European imperial power in the postwar world.',
-      prompt: 'What does Nasser\'s nationalization of the Suez Canal reveal about how decolonization extended beyond formal political independence? How does the Suez Crisis illustrate the role of Cold War superpower pressure in accelerating European decolonization?'
+      "title": "A Telegram to the President, 1946",
+      "label": "Telegram · Hanoi to Washington",
+      "alt": "A typed page with a Vietnamese government heading. It is dated Hanoi, February 28, 1946, addressed to the President of the United States, and signed Ho Chi Minh in blue ink. A stamp says it was received on March 11. The typed message says: On behalf of Vietnam government and people I beg to inform you that in course of conversations between Vietnam government and French representatives the latter require the secession of Cochinchina and the return of French troops in Hanoi. Stop. Meanwhile French population and troops are making active preparations for a coup de main in Hanoi and for military aggression. Stop. I therefore most earnestly appeal to you personally and to the American people to interfere urgently in support of our independence and help making the negotiations more in keeping with the principles of the Atlantic and San Francisco charters.",
+      "url": "../assets/images/topics/8-5/ho-chi-minh-telegram-truman-1946.jpg",
+      "sourceUrl": "https://www.archives.gov/files/historical-docs/doc-content/images/ho-chi-minh-telegram-truman.pdf",
+      "caption": "Ho Chi Minh to President Harry Truman. In a telegram \"stop\" marks the end of a sentence. \"Cochinchina\" is the south of Vietnam, and \"secession\" means breaking away. A \"coup de main\" is a surprise attack. \"Interfere\" here means \"step in.\" The Atlantic Charter and the San Francisco Charter (the charter of the United Nations) spoke of the right of peoples to govern themselves. United States National Archives, public domain. The archives say that Truman did not reply.",
+      "prompt": "NOTICE what Ho Chi Minh says France is demanding, and the two charters that he names at the end. INFER why he reminds this reader of those papers. Would you put him, on this day, on the road of talks or the road of war? What in the telegram makes you say so?"
     },
     {
-      title: 'Biafra, Nigerian Civil War, 1967–1970',
-      url: '../assets/images/commons/food-aid-nigeria-852bc5.png',
-      sourceUrl: 'https://commons.wikimedia.org/wiki/File:Food_aid_Nigeria.png',
-      caption: 'The Biafran War (1967–1970): the secessionist movement of the Igbo-majority southeast challenged Nigeria\'s colonial-era boundaries. An estimated 1–3 million people died, many from the famine produced by the Nigerian blockade of Biafra.',
-      prompt: 'How does the Biafra secessionist movement illustrate the argument that inherited imperial boundaries became fault lines after independence? What does the Biafran War reveal about the relationship between colonial boundary-drawing and postcolonial conflict?'
+      "title": "A Stamp for a New Country, 1957",
+      "label": "Postage stamp · Ghana",
+      "alt": "A blue postage stamp. On the left is a map of Africa with one small dark country marked Ghana. A large bird flies across it. On the right is a portrait of a man in an oval. The words say Ghana Independence Commemoration 6th March 1957.",
+      "url": "../assets/images/commons/kwamenkrumahonghanianindependenceday6march1957postagestamp-4271b8.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:KwameNkrumahOnGhanianIndependenceDay6March1957PostageStamp.JPG",
+      "caption": "One of the stamps that Ghana put out for its independence. The portrait is Kwame Nkrumah. Stamp catalogs call the bird a palm-nut vulture. One historian says that the artist, Kofi Antubam, drew an eagle. The price, 1/3, is one shilling and three pence. Not everyone in the Gold Coast wanted one strong government. In 1954 a movement in the Asante region, in the center of the country, asked for strong powers for each region. Photograph by Paasikivi, CC BY-SA 4.0.",
+      "prompt": "NOTICE what is on the map and what has been left off it. Why might a new country put one leader's face beside it? INFER what the new government wanted people to feel about their country, and about the rest of Africa. A stamp is made by a government. Who inside the Gold Coast might have chosen a different picture?"
     },
     {
-      title: 'Indian Independence Act',
-      label: 'Legal record · British Parliament, 1947',
-      sourceText: [
-        'The act created the independent dominions of India and Pakistan in August 1947.',
-        'It followed decades of mass politics, negotiation, civil disobedience, and wartime pressure on Britain.'
+      "title": "Dropped From an Airplane",
+      "label": "Leaflet · Portuguese army, Mozambique",
+      "alt": "A rough black-and-white drawing on a leaflet. A very thin woman stands with a baby on her back, and a very thin man sits on the ground in tall grass. Large hand-drawn words say A FRELIMO MENTIU! above and VOCÊS SOFREM below.",
+      "url": "../assets/images/commons/propagandalancadadeaviao-cfa094.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Propagandalan%C3%A7adadeavi%C3%A3o....jpg",
+      "caption": "The words mean \"FRELIMO lied! You suffer.\" FRELIMO was the movement fighting Portugal in Mozambique, another Portuguese colony, during the same years as the war in Angola. The army dropped leaflets like this from the air. The date is not recorded. Kept by Joaquim Coelho, who shared it for free use.",
+      "prompt": "NOTICE how the people look and whom the words blame. NOTICE also what the leaflet does not mention. INFER whom the Portuguese army wanted to reach, and what it hoped they would do. What is this leaflet good evidence for? What would you never use it to prove?"
+    },
+    {
+      "title": "The Last Week of Biafra",
+      "label": "Newspaper · New Nigerian, 12 January 1970",
+      "alt": "The yellowed front page of a newspaper called New Nigerian. The biggest headline says Owerri Is Now Captured. Under it is Ojukwu Flees His Enclave. There are photographs of four officers in uniform.",
+      "url": "../assets/images/commons/asc-leiden-rietveld-collection-nigeria-1970-1973-01-093-new-nigerian-n-8199c2.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:ASC_Leiden_-_Rietveld_Collection_-_Nigeria_1970_-_1973_-_01_-_093_New_Nigerian_newspaper_page_7_January_1970._End_of_the_Nigerian_civil_war_with_Biafra.jpg",
+      "caption": "The New Nigerian had been started in 1966 by the government of northern Nigeria, on the other side of the war. Owerri was the last large town that Biafra held. Ojukwu was Biafra's leader. An \"enclave\" is a small area surrounded by others. The box at the upper left speaks of \"the rebel regime.\" This page is dated 12 January 1970. That same afternoon Biafra's radio told its soldiers to stop fighting. Aart Rietveld, African Studies Centre Leiden, CC BY-SA 4.0.",
+      "prompt": "NOTICE the words this page uses for Biafra and its leader. Whose photographs are on it? INFER what a newspaper in Biafra might have called the same people. Is there anything in the large print about the hungry? What does that tell you about the page?"
+    },
+    {
+      "title": "Two Statements About Borders",
+      "label": "Resolutions · quoted",
+      "sourceText": [
+        "Muslim League, Lahore, 1940: areas with a Muslim majority \"should be grouped to constitute 'independent states' in which the constituent units shall be autonomous and sovereign.\"",
+        "Organization of African Unity, Cairo, 1964: \"... all Member States pledge themselves to respect the borders existing on their achievement of national independence.\""
       ],
-      caption: 'Independence arriving by statute, after decades of mass politics and a war that had exhausted the imperial power.',
-      prompt: 'Why is this evidence useful for a negotiated-independence claim but insufficient by itself to explain the process that forced negotiation?'
-    },
-    {
-      title: 'Algerian war and the Evian Accords',
-      label: 'Conflict and treaty record · Algeria, 1954-1962',
-      sourceText: [
-        'The FLN fought French forces in an eight-year war for independence.',
-        'The 1962 Evian Accords ended the war and led to Algerian independence.'
-      ],
-      caption: 'Independence arriving after eight years of war, ended by treaty at Evian in 1962.',
-      prompt: 'What evidence makes Algeria an armed-struggle case rather than a negotiated case only? Which colonial condition might help explain the difference from Ghana?'
-    },
-    {
-      title: 'Muslim League and the demand for Pakistan',
-      label: 'Political-platform record · Lahore Resolution, 1940',
-      sourceText: [
-        'The Muslim League called for autonomous or independent political units in Muslim-majority areas of British India.',
-        'Partition in 1947 created Pakistan and redrew the inherited imperial map.'
-      ],
-      caption: 'The 1940 resolution whose demand shaped what independence in South Asia would look like seven years later.',
-      prompt: 'How can this evidence qualify a claim that decolonization simply restored precolonial political boundaries? What evidence would be needed to explain popular support and opposition?'
+      "caption": "\"Constitute\" means form. \"Constituent units\" are the parts that make up the whole. \"Autonomous\" means ruling yourself. \"Sovereign\" means having the final say. A \"pledge\" is a promise. The Organization of African Unity was a group of African governments.",
+      "prompt": "NOTICE who is speaking in each statement: a movement, or a group of governments. NOTICE also that the League wrote \"states,\" not \"state.\" INFER what each one was afraid of. How would the leaders of Biafra have answered the second statement?",
+      "alt": "Two quotations about borders: the Muslim League in 1940 asking for independent states, and the Organization of African Unity in 1964 promising to respect existing borders."
     }
   ];
 

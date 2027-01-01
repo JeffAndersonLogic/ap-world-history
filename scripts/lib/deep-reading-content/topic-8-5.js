@@ -3,34 +3,17 @@
 /**
  * Topic 8.5, Decolonization After 1900: the deep reading.
  *
- * Why this exists. The success criteria ask for the strategies of at least two
- * of four named leaders or parties, for a comparison of a negotiated case with
- * an armed one that names a factor accounting for the difference, and for two of
- * three movements that challenged inherited boundaries. The middle criterion is
- * the hard one and it is the reason this chapter exists: "name a factor" invites
- * a student to write that some colonizers were nicer, and the factor that
- * actually does the work is settler population plus what the metropole thought
- * it would lose.
+ * Rewritten 2026-12-31 from docs/TOPIC-8-5-STORY-DRAFT.md, for the topic rebuild. It
+ * follows one object through six places: the ballot. Who was asked, what was the
+ * question, and what happened when a vote was promised and never held?
  *
- * The organizing argument, following the Topic 8.1 chapter: decolonization and
- * the Cold War are one system. Section 03 is where that is demonstrated rather
- * than asserted, because after 1945 a European power needed American tolerance
- * to fight a colonial war, and American tolerance depended on whether the
- * nationalists could be described as communists.
- *
- * Three things carried deliberately:
- *
- *   1. A nationalist movement as machinery. Membership, provincial structure,
- *      a treasury, a newspaper and a repertoire of campaigns that can be
- *      switched on. Grievance is universal and organization is not, which is why
- *      organization is the thing to explain.
- *   2. The settler variable, stated as a mechanism rather than a correlation.
- *      Settlers are voters in the metropole with property to lose, which changes
- *      the domestic politics of withdrawal, and they are an armed constituency
- *      on the ground.
- *   3. Suez 1956 and American funding of the French war in Indochina, as the two
- *      cleanest pieces of evidence that decolonization ran through Washington.
+ * What it adds to the First & 10: the two weeks in which Guinea's party members pushed
+ * their leader to a No, the referendum promised to Vietnam in 1946, the Asante demand for
+ * a federation in the Gold Coast, the rigged Algerian election of 1948, the Indian
+ * elections of 1946, and the Cree vote inside Québec in 1995.
  */
+
+const n = (x) => `<span class="num">${x}</span>`;
 
 module.exports = {
   topicKey: 't8-5',
@@ -38,228 +21,329 @@ module.exports = {
   sourceFile: 'deep-reading-topic-8-5-decolonization.html',
   lessonFile: 'lesson-8-5-decolonization.html',
 
-  docTitle: 'BeHistorical | Deep Reading | Topic 8.5: Two Roads Out of Empire',
+  docTitle: 'BeHistorical | Deep Reading | Topic 8.5: Six Ballots',
   eyebrow: 'Topic 8.5 &nbsp;·&nbsp; Deep Reading &nbsp;·&nbsp; AP World History: Modern',
-  titleHtml: 'Two Roads Out of <em>Empire</em>',
-  deck: `Some colonies negotiated their independence in conference rooms and some fought for eight years. The difference is not that some empires were more reasonable, and a student who writes that has answered the wrong question. This chapter builds the machinery of a nationalist movement, sets out the four conditions that decided which road a colony took, and then shows how the Cold War changed the price of both.`,
-  meta: ['Four sections', 'Organization, the two roads, the Cold War, the argument', 'Read alongside the First & 10'],
-  footerNote: 'Topic 8.5 &nbsp;·&nbsp; Two Roads Out of Empire &nbsp;·&nbsp; Companion to the First &amp; 10',
+  titleHtml: 'Six <em>Ballots</em>',
+  deck: `A ballot looks fair. Everybody gets the same slip of paper. But somebody decides when there will be a vote, who may take part, and what the question says. This chapter follows six votes from the end of empire: one that a crowd pushed for, one that was promised and never held, one won from a prison cell, one that was rigged, one whose winners could not agree on what it meant, and one held by a people who had not been asked.`,
+  meta: ['Six sections', 'Guinea, Vietnam, the Gold Coast, Algeria, India, Québec', 'Read alongside the First & 10'],
+  footerNote: 'Topic 8.5 &nbsp;·&nbsp; Six Ballots &nbsp;·&nbsp; Companion to the First &amp; 10',
 
   howTo: {
     heading: 'How to Use This',
-    intro: `Section 02 is the one the success criteria are built around, and section 01 exists to make it answerable, because you cannot explain why a colonial power negotiated without first explaining who it was negotiating with. Section 04 is the historians' argument, and it is where the highest-scoring answers get their complexity.`,
+    intro: `Each section takes one part of the story further than the First & ${n(10)} could. You do not have to read all six. For each vote, ask three questions: Who wrote the question? Who could answer it? Who was left out?`,
     steps: [
-      `<b>01 The machinery:</b> what a nationalist movement is made of, in four cases the exam names.`,
-      `<b>02 Two roads:</b> the four conditions that decided negotiation or war, with the settler variable first.`,
-      `<b>03 The Cold War inside it:</b> why after 1945 a colonial war had to be affordable in Washington.`,
-      `<b>04 What caused decolonization:</b> the historians&rsquo; dispute, and how to use it.`,
-      `<b>Then the closing section</b>, which turns all of it into comparison sentences you can write.`
+      `<b>01 Two weeks in September:</b> who decided on Guinea's No, the leader or the party members?`,
+      `<b>02 The vote that never came:</b> what France promised Vietnam in ${n(1946)}.`,
+      `<b>03 The prisoner who won:</b> the Gold Coast, and people there who wanted something else.`,
+      `<b>04 The stuffed box:</b> an election in Algeria, six years before the war.`,
+      `<b>05 One country, or two?</b> India votes in ${n(1946)}.`,
+      `<b>06 A vote inside a vote:</b> Québec, and the Cree.`,
+      `<b>Then the closing section</b>, which shows how to build a comparison.`
     ]
   },
 
   empires: [
     // ── 01 ────────────────────────────────────────────────────────────────────
     {
-      id: 'machinery',
+      id: 'guinea',
       num: '01',
       accent: 'gold',
-      name: 'What a Nationalist Movement Is Made Of',
-      navLabel: 'The machinery',
-      dates: '1885 to 1957 &nbsp;·&nbsp; Congress founded to Ghanaian independence',
-      thesis: `Colonial grievance was universal and organized nationalism was not. What converts a grievance into leverage is an organization capable of imposing a cost on the colonial state at a time of its own choosing, and doing it again next month.`,
+      name: 'Two Weeks in September',
+      navLabel: 'Guinea',
+      dates: 'September 1958 &nbsp;·&nbsp; Conakry, Guinea',
+      thesis: `Leaders are remembered for the choice. One historian argues that in Guinea the people behind the leader pushed him to it.`,
       parts: [
         {
-          heading: 'The Indian National Congress, and mass organization',
+          heading: 'A leader who had not decided',
           blocks: [
-            { p: `The Congress founded in <span class="num">1885</span> was a small annual gathering of lawyers, journalists and officials petitioning for greater Indian participation in government. What Gandhi did after returning from South Africa in <span class="num">1915</span>, and especially in the reorganization of <span class="num">1920</span>, was convert it into a mass party: a nominal membership fee anyone could pay, provincial committees drawn on linguistic rather than administrative lines, a working committee that could take decisions between sessions, and a program that gave village members something to do.` },
-            { p: `That structure is what made the campaigns possible. Non-cooperation from <span class="num">1920</span> asked Indians to withdraw from British institutions: to return titles, boycott courts and schools, and refuse foreign cloth. The Salt March of <span class="num">1930</span> selected one law, the government monopoly on salt production, walked to the sea over about three weeks, and broke it in public. Quit India in <span class="num">1942</span> demanded immediate withdrawal in the middle of a war and led to the arrest of the entire leadership. The Topic 8.7 chapter analyzes why nonviolence was chosen and what makes it work; the point here is that each campaign was an organizational achievement before it was a moral one.` },
-            { p: `The colonial response, over the same decades, was a series of constitutional concessions intended to be final and never accepted as such: expanded councils, then provincial autonomy under the Government of India Act of <span class="num">1935</span>, under which Congress won most provinces in the elections of <span class="num">1937</span> and governed them. That is a mechanism worth naming, since it recurs across the empire. Each concession gave nationalists real administrative experience, real patronage and proof that they could govern, which strengthened the demand the concession had been meant to satisfy.` }
+            { p: `The best-known scene of Guinea's vote has one man in it: Ahmed Sékou Touré, giving away his unused Yes. It is a good scene. It can also mislead you, because it makes the No look like one man's idea.` },
+            { p: `Touré had been a union leader before he led Guinea's largest party. In the summer of ${n(1958)} he did not call for a No. He asked France to change its new constitution, so that a colony that said Yes could still become independent later. For weeks he kept everybody guessing.` }
           ]
         },
         {
-          heading: 'Three other models',
+          heading: 'The people who had',
           blocks: [
-            { p: `<b>Ho Chi Minh and the Viet Minh.</b> Founded in <span class="num">1941</span> as a front organization combining nationalists and communists, the Viet Minh built armed base areas during the Japanese occupation and declared Vietnamese independence in Hanoi on 2 September <span class="num">1945</span>, in a statement that opened by quoting the American Declaration of Independence. France did not accept it, and war followed from <span class="num">1946</span>. The model here is the armed political front: a movement that governs territory, collects taxes, runs schools and fights, all at once.` },
-            { p: `<b>Kwame Nkrumah and the Convention People's Party.</b> Nkrumah returned to the Gold Coast in <span class="num">1947</span> after a decade of study in the United States and Britain and the Manchester Pan-African Congress of <span class="num">1945</span>. He broke from the existing lawyer-led organization and founded the CPP in <span class="num">1949</span> on the slogan of self-government now, building support among younger, less wealthy urban constituencies. In <span class="num">1950</span> he called Positive Action, a campaign of strikes and boycotts explicitly modeled on Gandhi's methods, and was imprisoned. The CPP won the <span class="num">1951</span> election while he was in prison, the governor released him and invited him to lead the government, and the Gold Coast became independent as Ghana on 6 March <span class="num">1957</span>, the first sub-Saharan African colony to do so. That sequence, prison to prime minister in a year, is the clearest single illustration that a colonial administration will negotiate with whoever can actually deliver a population.` },
-            { p: `<b>Gamal Abdel Nasser.</b> Egypt had been nominally independent since <span class="num">1922</span> while British troops remained, especially along the Suez Canal. The Free Officers, a conspiracy inside the army, overthrew the monarchy in <span class="num">1952</span>, and Nasser emerged as leader. His model is neither mass party nor guerrilla front but the military coup followed by populist consolidation, and his instrument of confrontation was ownership: the nationalization of the Suez Canal Company in <span class="num">1956</span>, discussed in section 03.` },
-            { note: {
-              kind: 'howknow',
-              label: 'How we know: colonial police files are the richest and most slanted source',
-              html: `Independence movements are unusually well documented because colonial states surveilled them. Special branch reports, intercepted correspondence, informer statements, trial transcripts and detailed accounts of meetings survive in metropolitan archives, and they record membership numbers, internal disputes and organizational detail that the movements themselves often did not write down. The slant is obvious and manageable: these files were compiled to justify repression, they overstate conspiracy and foreign direction, and they are far better on structure than on belief. Two further cautions matter. Some colonial governments destroyed or removed sensitive files at independence, so the archive is incomplete in a non-random way. And reading the movement only through the state's eyes reproduces the state's assumption that nationalism was something done to it, which is exactly the assumption section 04 asks you to test.`
-            } }
+            { p: `Others in Guinea had already decided. Students, teachers, railway workers and union members had been asking for independence, and not only for more self-rule, for about two years. Officials wrote it down in their reports. In early September ${n(1958)} students went to see Touré and pressed him to choose.` },
+            { p: `On ${n(10)} and ${n(11)} September the women's wing and the youth wing of his own party came out for No. On ${n(14)} September about ${n(680)} party members from towns, neighborhoods and villages met in Conakry. Leaders from the other French colonies had sent important people to talk them out of it. The members voted No anyway. The vote of the whole country was two weeks away.` },
+            { p: `The historian Elizabeth Schmidt, who studied the French police files and talked with people who had been there, says that Guinea's leaders were pushed from below. That gives us a different picture from the one with a single man at a voting booth.` },
+            { p: `Not every source agrees about the order. Mamadou Dia, a leader from Senegal, went to see Touré on ${n(6)} September (some papers say ${n(9)} September). He remembered Touré saying that it was too late, and that he had already taken his position in public. If Dia remembered it correctly, Touré had chosen before the women's and youth wings spoke.` },
+            { note: { kind: 'misconception', label: 'Common mistake to avoid', html: `Do not write that Sékou Touré gave Guinea its independence. He led the party, and he spoke for the No with great skill. The members had voted for it before the country did.` } }
+          ]
+        },
+        {
+          heading: 'What the No cost, and what came after',
+          blocks: [
+            { p: `France kept its word about independence. It also kept its word about "consequences." Aid stopped. French officials were called home, most of them within two months.` },
+            { p: `Then there is the harder part of the story. Touré ruled Guinea until his death in ${n(1984)}. He allowed no other party. His government put thousands of people in prison camps, and many of them died there. Some of those people had voted No with him. Being free of an empire and being free at home are two different things.` }
           ]
         }
       ],
       useThis: {
-        tool: `Organization as leverage. <em>The mechanism is that a mass party with paid membership, provincial structure and a repeatable campaign can impose a scheduled, renewable cost on the colonial state, which converts a moral claim into a bargaining position. Grievance alone does not, because a colonial administration can ignore anger it cannot be made to pay for.</em>`,
-        limit: `Organization is necessary and not sufficient. The Viet Minh was superbly organized and still had to fight for nine years, because the other conditions in section 02 pointed the other way.`,
-        comparison: `Against <em>Topic 5.10</em> and the nineteenth-century nationalisms: those movements largely sought to build a state where an empire or a patchwork had been, while these sought to remove a foreign administration from a territory whose borders the foreigner had drawn. That difference is why the boundary problem in Topic 8.6 follows decolonization and did not follow Italian or German unification in the same way.`
+        tool: `Whose decision? When a source names one leader, put everyone's choice in order by date. Here you have ${n(6)}, ${n(10)} and ${n(11)}, ${n(14)} and ${n(28)} September. Then ask how we know each date.`,
+        limit: `Much of what we know about the students and unions comes from French police reports. Ask what a police officer would notice, and what he would miss.`,
+        comparison: `Compare the Gold Coast in section ${n('03')}. There, too, a party had many members who wanted to move faster than older leaders did.`
       },
       terms: [
-        ['Mass party', 'A political organization with dues-paying membership, local branches and a permanent structure, capable of mobilizing a population repeatedly.'],
-        ['Non-cooperation', 'The Congress strategy of withdrawing participation from colonial institutions: courts, schools, titles and imported cloth.'],
-        ['Positive Action', 'Nkrumah’s 1950 campaign of strikes and boycotts in the Gold Coast, modeled on Gandhi’s methods, which led to his imprisonment and then to office.'],
-        ['Viet Minh', 'The armed nationalist and communist front founded in 1941 that declared Vietnamese independence in September 1945.'],
-        ['Free Officers', 'The conspiracy within the Egyptian army that overthrew the monarchy in 1952 and brought Nasser to power.']
+        ['Referendum', 'A vote by the people on one question.'],
+        ['Constitution', 'The basic law that says how a country is governed.'],
+        ['Autonomy', 'Ruling yourself in most things while still belonging to something larger.']
       ]
     },
 
     // ── 02 ────────────────────────────────────────────────────────────────────
     {
-      id: 'tworoads',
+      id: 'vietnam',
       num: '02',
       accent: 'rust',
-      name: 'Why Some Negotiated and Some Fought',
-      navLabel: 'The two roads',
-      dates: '1947 to 1975 &nbsp;·&nbsp; Indian independence to Angolan independence',
-      thesis: `Four conditions decided the road a colony took, and the strongest of them is settler population, because settlers are voters in the metropole with property to lose and an armed constituency on the ground at the same time.`,
+      name: 'The Vote That Never Came',
+      navLabel: 'Vietnam',
+      dates: '1946 &nbsp;·&nbsp; Hanoi, Paris and Haiphong',
+      thesis: `A promise to ask the people can calm a quarrel for a while. When the asking never happens, the quarrel comes back.`,
       parts: [
         {
-          heading: 'The four conditions',
+          heading: 'A paper with a ballot in it',
           blocks: [
-            { p: `<b>1. Settlers.</b> Where a large European population had settled permanently, withdrawal meant dispossessing citizens of the metropole, who had votes, relatives and lawyers at home. Algeria is the extreme case: it was administered not as a colony but as departments of France, and roughly a million Europeans lived there. The war from <span class="num">1954</span> to <span class="num">1962</span> brought down the French Fourth Republic in <span class="num">1958</span>, and after independence almost the entire European population left within months. Contrast the Gold Coast, where the European population was a few thousand administrators and traders with no land to lose and nowhere to make a stand.` },
-            { p: `<b>2. What the metropole thought it would lose.</b> A colony seen as a strategic necessity or a fiscal asset is defended longer. Portugal, ruled by an authoritarian government whose legitimacy rested substantially on its empire and whose economy was the poorest in Western Europe, fought in Angola, Mozambique and Guinea-Bissau from the early <span class="num">1960</span>s until the army overthrew the government at home in <span class="num">1974</span>, which is the only case in this section where a colonial war ended by revolution in the imperial capital.` },
-            { p: `<b>3. Who could be handed power.</b> A colonial government negotiates when there is a leadership it can transfer authority to that is preferable to the alternative, and when refusing to negotiate would strengthen a worse alternative. This is the condition that explains the release of Nkrumah in <span class="num">1951</span>, and, in reverse, the French refusal to deal with the Viet Minh, which was communist and therefore, by <span class="num">1950</span>, unacceptable to Washington as well as to Paris.` },
-            { p: `<b>4. Metropolitan politics.</b> A war has to be sustainable at home. Conscription in particular changes the arithmetic, because it distributes the cost of a colonial war across families with no stake in the colony. France's use of conscripts in Algeria is a large part of why the war became politically unbearable there and why the Indochina war, fought by professionals and colonial troops, had lasted longer with less domestic crisis.` }
+            { p: `On ${n(6)} March ${n(1946)}, in Hanoi, Ho Chi Minh signed a short agreement with a French official, Jean Sainteny. You have met its first promise: France recognized Vietnam as "a free state, having its own government, parliament, army and treasury," inside the French Union.` },
+            { p: `The second promise gets less attention. France had split Vietnam into three parts. Ho Chi Minh wanted one country. So the paper said that the people themselves would settle it, "through a referendum," and that France would accept what they decided. In return French soldiers could come back to the north, for a limited time.` },
+            { p: `Many Vietnamese were angry. Why let French soldiers in at all? Ho Chi Minh had a large Chinese army in the north of his country and a French army on its way. He had no strong friend. He had written to the president of the United States for help several times since the fall, and he had heard nothing.` }
           ]
         },
         {
-          heading: 'Reading two cases against each other',
+          heading: 'How a promise dies',
           blocks: [
-            { p: `India and Algeria make the comparison cleanly. India had an organized mass party, a nationalist leadership the British had already worked with in provincial government, no significant settler population, an imperial power that was financially exhausted in the way the Topic 8.1 chapter describes, and an army whose Indian troops could no longer be relied on for internal repression after the mutinies of <span class="num">1946</span>. Independence came in August <span class="num">1947</span> by negotiation, and by an act of the British Parliament.` },
-            { p: `Algeria had an organized movement in the FLN from <span class="num">1954</span>, and every other condition pointed the other way. France was not exhausted in <span class="num">1954</span> in the way Britain had been in <span class="num">1947</span>, the settler population was enormous and politically mobilized, Algeria was legally part of France, and no leadership existed that Paris was willing to hand power to. The war ran eight years, involved systematic torture by French forces, was documented and argued about in France at the time, and ended in the Evian Accords of March <span class="num">1962</span> and independence that July. Death toll estimates are sharply contested, with French figures generally in the range of several hundred thousand and the Algerian state's official figure of one and a half million standing well above most academic estimates. Cite the dispute rather than a number.` },
-            { note: {
-              kind: 'misconception',
-              label: 'Common mistake to avoid',
-              html: `Do not write that Britain decolonized peacefully and France did not. Britain fought a twelve-year campaign in Malaya from <span class="num">1948</span> and suppressed the Mau Mau rebellion in Kenya from <span class="num">1952</span> with mass detention, and Kenya, notably, is the British colony with the largest settler population, which is the variable this section is about. France, meanwhile, negotiated the independence of most of its West African territories in <span class="num">1960</span> with no war at all. The pattern is not national character, it is the four conditions, and Kenya against the Gold Coast inside the same empire is the strongest way to show it, because the imperial power is held constant and the settler variable is not.`
-            } }
+            { p: `The richest part of Vietnam was the south, with its rice and its rubber. In June, while Ho Chi Minh was on his way to France for more talks, the French high official in Saigon announced a separate government for the south. Nobody there had voted for it. The referendum had been answered before it was asked.` },
+            { p: `The talks in France went on all summer and failed. In September Ho Chi Minh signed one more small agreement, so that he would not go home with nothing. In November a quarrel broke out in the port of Haiphong over who had the right to collect taxes on goods coming in. French ships and guns shelled the city. Thousands of people may have died. Estimates run from a few hundred to more than ${n('6,000')}, and nobody made a careful count.` },
+            { p: `There had been fighting in the south since September ${n(1945)}. Now it spread. In December the Vietnamese army attacked the French in Hanoi, and the whole country was at war. It lasted until ${n(1954)}. The vote on one Vietnam was never held.` },
+            { note: { kind: 'misconception', label: 'Common mistake to avoid', html: `Do not write that Vietnam chose war instead of talks. In ${n(1946)} there were talks for nine months. There was also fighting in the south. Ask why the talks failed, and who gave up what.` } }
+          ]
+        },
+        {
+          heading: 'A second promise',
+          blocks: [
+            { p: `It happened again. When the war with France ended in ${n(1954)}, the agreements made at Geneva split the country for a time and promised elections in ${n(1956)} to join it together. Those elections were not held either. The government in the south refused, and the United States backed it. You met the war that followed in Topic ${n('8.3')}.` }
           ]
         }
       ],
       useThis: {
-        tool: `The settler variable. <em>The mechanism is double: a settled European population is a bloc of metropolitan citizens with property, votes and relatives at home, which makes withdrawal domestically costly, and it is also an armed constituency in the colony able to resist a settlement its own government has agreed to. Both effects push a colonial power toward fighting rather than negotiating.</em>`,
-        limit: `It is one condition of four, and it does not decide cases on its own. Portugal fought in Angola with a settler population far smaller than Algeria's because of what its own regime thought it would lose by conceding, and India was conceded partly because a war there would have had to be fought with troops Britain could no longer rely on.`,
-        comparison: `Against <em>Kenya and the Gold Coast</em>, the same empire in the same decade: one had a settler community holding the best farmland and got a decade of emergency, detention and armed suppression, and the other had almost none and got a negotiated handover in ten years. Holding the imperial power constant is what makes this comparison persuasive.`
+        tool: `Follow the promise. Write down what each side was promised in March, and what had happened to each promise by December.`,
+        limit: `The agreement is a page long and leaves big words, such as "free," without a meaning. That may be why both sides could sign it.`,
+        comparison: `Compare Guinea in ${n(1958)}. It took France twelve more years, and a lost war, to put independence on a ballot.`
       },
       terms: [
-        ['Settler colony', 'A colony with a substantial permanent European population holding land, whose presence made withdrawal politically and militarily harder.'],
-        ['FLN', 'The National Liberation Front that began the Algerian war in 1954 and negotiated the Evian Accords in 1962.'],
-        ['Evian Accords', 'The March 1962 agreement ending the Algerian war, followed by independence in July and by the departure of almost the entire European population.'],
-        ['Mau Mau', 'The Kenyan rebellion from 1952, suppressed by mass detention and emergency powers in the British colony with the largest settler population.'],
-        ['Negotiated independence', 'Transfer of sovereignty by agreement and legislation, chosen where a colonial power judged a handover cheaper and safer than a war.']
+        ['French Union', 'The name France gave its empire in 1946. It promised its members more say, with France still in charge.'],
+        ['Free state', 'The words used for Vietnam in the agreement of March 1946. The two sides never agreed on what they meant.'],
+        ['Haiphong', 'The main port of northern Vietnam.']
       ]
     },
 
     // ── 03 ────────────────────────────────────────────────────────────────────
     {
-      id: 'coldwar',
+      id: 'goldcoast',
       num: '03',
-      accent: 'iron',
-      name: 'The Cold War Inside the Independence Struggle',
-      navLabel: 'The Cold War inside it',
-      dates: '1950 to 1962 &nbsp;·&nbsp; American funding of the French war to Algerian independence',
-      thesis: `After <span class="num">1945</span> a European power could not fight a colonial war without American tolerance, and American tolerance depended on whether the nationalists could plausibly be described as communists. That single condition changed the price of independence in opposite directions in Indochina and at Suez.`,
+      accent: 'slate',
+      name: 'The Prisoner Who Won',
+      navLabel: 'The Gold Coast',
+      dates: '1948 to 1957 &nbsp;·&nbsp; The Gold Coast, now Ghana',
+      thesis: `An election can make a government talk to a man whom it has locked up. It cannot make everyone in the country agree with him.`,
       parts: [
         {
-          heading: 'Indochina: how a colonial war was reclassified',
+          heading: 'Not in the plan',
           blocks: [
-            { p: `France returned to Indochina in <span class="num">1945</span> to a country where the Viet Minh had already declared independence, and war began in <span class="num">1946</span>. For the first years Washington was unenthusiastic: American opinion had been broadly anti-colonial, and this was plainly a war to restore a European empire.` },
-            { p: `Two events in <span class="num">1949</span> and <span class="num">1950</span> changed that. The Chinese Communist Party won its civil war, and both China and the Soviet Union recognized Ho Chi Minh's government in <span class="num">1950</span>. From that point the French could argue, and did, that they were not defending an empire but holding a line against the expansion described in the Topic 8.2 chapter. American funding followed and grew steadily; by the final years of the war the United States was covering a very large share of French costs, commonly estimated at around three quarters or more by <span class="num">1954</span>. The French position collapsed at Dien Bien Phu that year, and the Geneva conference divided Vietnam at the 17th parallel pending elections that were never held.` },
-            { p: `The mechanism is worth stating flatly because it recurs. Once a nationalist movement was aligned with the communist powers, or could be presented as such, the colonial power gained a subsidy and the nationalists gained an arms supplier, and both sides could sustain a war neither could have paid for alone. That is the resource-ceiling mechanism from the Topic 8.3 chapter arriving inside a decolonization struggle, which is exactly the argument this volume runs on.` }
+            { p: `After the shootings and riots of ${n(1948)}, Britain decided to offer the Gold Coast a larger share in its own government. A committee of well-known African lawyers and chiefs helped to write a new constitution. There would be an election. A British governor would keep the last word.` },
+            { p: `Kwame Nkrumah called the plan a fraud. He had broken with the older leaders in ${n(1949)}, because they said "self-government within the shortest possible time" and he said "<i>now</i>." His party drew market women, young clerks, drivers and farmers. In January ${n(1950)} it called people to stop work and stop buying British goods. The governor, Charles Arden-Clarke, had Nkrumah arrested. He was sentenced to three years.` },
+            { p: `The election went ahead in February ${n(1951)}. Nkrumah's party ran it from outside the prison walls while he ran for a seat from inside. It won ${n(34)} of the ${n(38)} seats that were open to election by the people. (In the towns voters chose their member. In the countryside they chose electors, and the electors chose the member.) In Accra, where ${n('23,122')} people voted and two members were chosen, he came first of six with ${n('20,780')} votes. That is about nine voters in ten.` }
           ]
         },
         {
-          heading: 'Suez: the same condition running the other way',
+          heading: 'The governor\'s choice',
           blocks: [
-            { p: `In July <span class="num">1956</span>, after the United States and Britain withdrew financing for the Aswan High Dam, Nasser nationalized the Suez Canal Company, an enterprise in which the British government held a large shareholding and which was the route for a major share of Western Europe's oil imports. Britain and France, in secret coordination with Israel, invaded that autumn.` },
-            { p: `The operation was militarily successful and politically finished within days. The United States opposed it, declining to support the pound as sterling came under pressure and pushing for a ceasefire at the United Nations, where the Soviet Union also denounced the invasion, in the same weeks it was suppressing the Hungarian uprising. Britain and France withdrew. Nasser, defeated in the field, emerged as the most prestigious leader in the Arab world, and Suez is generally treated as the moment at which it became clear that the old imperial powers could not act independently of Washington.` },
-            { p: `Hold the two cases together and the mechanism is visible from both sides. In Indochina an anti-communist framing bought a European power an American subsidy for a colonial war. At Suez, without that framing, a European power lost American backing and had to abandon an operation within a week. What decided the outcome in both was less the balance of forces in the colony than the calculation in Washington.` },
-            { note: {
-              kind: 'howknow',
-              label: 'How we know: the Suez collusion was denied for years, and then documented',
-              html: `The coordination between Britain, France and Israel before the invasion was denied by the British government at the time. It was established later from French and Israeli accounts and from British documents released under the thirty-year rule, and it is now uncontroversial among historians. Two lessons. First, government denial is not evidence of absence, and the release schedule of official archives means that the historical account of a recent event is provisional in ways the account of a distant one usually is not. Second, be careful about the reverse error: an absence of documents is not evidence of a conspiracy either. What settles it here is a positive documentary record from three governments, not inference from silence.`
-            } }
+            { p: `Now look at it from the governor's side. He could keep the winner in prison. Then the new constitution would be finished, and there might be riots again. Or he could let him out. He let him out, and the next day he asked him to lead the government.` },
+            { p: `The two men worked together for six years. That was not friendship at first. Each had something the other needed. Nkrumah needed Britain to agree to a date. Britain needed a leader whom people would follow.` }
+          ]
+        },
+        {
+          heading: 'People who wanted something else',
+          blocks: [
+            { p: `Not everybody in the Gold Coast was cheering. The Asante, in the center of the country, had once had a powerful kingdom of their own. Their farmers grew much of the cocoa, and the government kept a large part of the price. In ${n(1954)} a new movement started in the Asante capital, Kumasi. It wanted a <b>federation</b>: a country in which each region would keep strong powers of its own.` },
+            { p: `There were fights and bombs in Kumasi. Britain said that it would not set a date until there had been one more election. In ${n(1956)} Nkrumah's party won ${n(71)} of ${n(104)} seats, though it did not win most of the seats in the Asante region. Britain named the day. On ${n(6)} March ${n(1957)} the Gold Coast became Ghana, as one country with one strong government. The regions got much less than the Asante movement had wanted, and the new government soon took even that away.` },
+            { note: { kind: 'misconception', label: 'Common mistake to avoid', html: `Do not write that people in a colony wanted one thing. Inside the Gold Coast there were people who asked for freedom from Britain and, at the same time, for protection from their own new government.` } }
           ]
         }
       ],
       useThis: {
-        tool: `The American veto on colonial war. <em>The mechanism is that after 1945 European powers depended on American finance and American diplomatic cover, so a colonial war was sustainable only if Washington would fund or tolerate it, and the deciding question was whether the nationalists could be described as part of the communist advance. Indochina got the subsidy and Suez did not.</em>`,
-        limit: `It is a condition on colonial wars rather than the cause of decolonization. The United States also accepted or funded European colonial wars where the strategic argument was strong enough, including French Algeria and Portuguese Africa, and it did not press its NATO allies consistently.`,
-        comparison: `Against <em>Topic 8.2</em> on non-alignment: leaders like Nasser and Nehru had understood this mechanism precisely and built a strategy on it, since a movement or government that could not be classified as belonging to either bloc was harder to fund against and harder to suppress with the other bloc's approval.`
+        tool: `Two demands at once. Put Nkrumah's demand and the Asante demand side by side. Which one is about Britain, and which one is about the inside of the new country?`,
+        limit: `A result such as ${n('20,780')} votes from ${n('23,122')} voters shows how strong a party was in one city. It does not show what cocoa farmers inland were thinking.`,
+        comparison: `Compare Biafra, in the First & ${n(10)}. Both the Asante movement and the leaders of eastern Nigeria asked for stronger regions. Only one of them came to a war. Ask what was different.`
       },
       terms: [
-        ['Dien Bien Phu', 'The 1954 French defeat that ended the first Indochina war and led to the Geneva conference.'],
-        ['Geneva Accords', 'The 1954 settlement dividing Vietnam at the 17th parallel pending elections that were never held.'],
-        ['Suez Crisis', 'The 1956 nationalization of the canal company and the Anglo-French-Israeli invasion, abandoned within days under American pressure.'],
-        ['Aswan High Dam', 'The Egyptian development project whose withdrawn Western financing prompted the canal nationalization and brought in Soviet funding.'],
-        ['Anti-communist framing', 'The presentation of a colonial war as a Cold War front, which determined whether the metropole could obtain American money and diplomatic cover.']
+        ['Federation', 'One country in which the regions keep strong powers of their own.'],
+        ['Constitution', 'The basic law that says how a country is governed.'],
+        ['Asante', 'A people of central Ghana who had a powerful kingdom before British rule.']
       ]
     },
 
     // ── 04 ────────────────────────────────────────────────────────────────────
     {
-      id: 'whatcaused',
+      id: 'algeria',
       num: '04',
-      accent: 'oxide',
-      name: 'What Actually Caused Decolonization',
-      navLabel: 'The historians&rsquo; argument',
-      dates: '1945 to 1975 &nbsp;·&nbsp; The dispute, and how to use it',
-      thesis: `Historians disagree about whether empires were pushed out or walked out, and the disagreement is real, evidenced on both sides, and useful. An answer that holds both and says which mattered more in a named case is stronger than one that picks a side.`,
+      accent: 'rust',
+      name: 'The Stuffed Box',
+      navLabel: 'Algeria',
+      dates: '1947 to 1962 &nbsp;·&nbsp; Algeria',
+      thesis: `The people who started Algeria's war had seen what happened when Algerians voted.`,
       parts: [
         {
-          heading: 'Three explanations, and what each is good at',
+          heading: 'Two boxes',
           blocks: [
-            { p: `<b>Metropolitan exhaustion.</b> Empires ended because the imperial powers could no longer pay for them and no longer believed in them: war debt, the sterling balances, American pressure, and a domestic politics of reconstruction and welfare that competed for the same money. Its evidence is the budget papers of the Topic 8.1 chapter, and it explains the timing well, since the great wave follows the war within two decades.` },
-            { p: `<b>Colonial nationalist pressure.</b> Empires ended because organized movements made them ungovernable at an acceptable cost: mass parties, strikes, boycotts, mutinies and insurgencies. Its evidence is the machinery in section 01 and the wars in section 02, and it explains variation well, since the colonies that pressed hardest generally went first, and it corrects an account that would otherwise make Africans and Asians spectators at their own independence.` },
-            { p: `<b>The international system.</b> Empires ended because the terms of legitimacy changed: two superpowers formally opposed to European colonialism, a United Nations whose membership was increasingly ex-colonial, and the Atlantic Charter's language in general circulation. Its evidence is Suez, the pressure on the Netherlands over Indonesia, and the speed with which the remaining African colonies went once the first ones had.` },
-            { p: `These are not exclusive, and the strongest version of the argument is a sequencing claim rather than a choice: nationalist pressure raised the cost, exhaustion lowered the tolerance for cost, and the international environment removed the diplomatic protection that would once have covered a reconquest. Where historians genuinely differ is on the weight, and on the direction of the arrow. Some accounts written from metropolitan archives read decolonization as a policy decision, essentially something the colonizer did; accounts written from the colonial side read it as something achieved against the colonizer. Both are supported by their own sources, which is a warning about how much an archive shapes an argument.` },
-            { note: {
-              kind: 'misconception',
-              label: 'Common mistake to avoid',
-              html: `Do not write that the empires granted independence. The verb does the whole argument, and it does it invisibly. Granting implies a decision taken freely by a power that could have chosen otherwise at no cost, which is not what the record shows in India after the naval mutinies of <span class="num">1946</span>, in the Gold Coast after Positive Action, or anywhere a war was being fought. Nor should you write that the empires were simply defeated, since most transfers of power happened without a war. Use verbs that name the actual process: conceded, negotiated, withdrew, was forced out. Which verb fits which case is the analysis, and choosing it is a claim you can defend with evidence.`
-            } }
+            { p: `In ${n(1947)} France gave Algeria a new assembly with ${n(120)} seats. It had some say over money and local laws. That sounds like the second step of the ladder. Look at how the seats were filled.` },
+            { p: `There were two groups of voters. The first was nearly all European. It chose ${n(60)} members. The second was Muslim, and it stood for a population about eight times as large. It also chose ${n(60)}. So about one million people had as many seats as about eight million. In the second group only men could vote. A change to the law needed two votes in three if enough members asked for that, so the Europeans could block almost anything.` }
+          ]
+        },
+        {
+          heading: 'April 1948',
+          blocks: [
+            { p: `Even with these rules, French officials were worried. A few months earlier nationalists had done very well in town elections. They might win most of the Muslim seats.` },
+            { p: `So officials made sure that they did not. Before the vote in April ${n(1948)}, dozens of nationalist candidates were arrested. In many villages there was no private place to mark a ballot, and soldiers stood by. Some boxes were full before the voting began. When it was over, candidates backed by the government had won ${n(41)} of the ${n(60)} Muslim seats. The two nationalist parties had ${n(17)}. In France, "an Algerian election" became a joke that meant a fixed one.` },
+            { note: { kind: 'context', label: 'How we know', html: `The FLN's leaflet of November ${n(1954)} said that colonial rule "has always refused to grant the least freedom by peaceful means." Historians count this election among the reasons that many Algerians stopped believing in ballots.` } }
+          ]
+        },
+        {
+          heading: 'What the war put on the paper',
+          blocks: [
+            { p: `The war began on ${n(1)} November ${n(1954)}. By ${n(1958)} it had brought down the French government, and Charles de Gaulle came to power. In September ${n(1959)} he said in public that Algerians should decide their own future. Settlers in Algiers built barricades in the streets. In January ${n(1961)}, with the war still going on, voters in France and Algeria were asked if Algerians should be allowed to decide. Most said Yes. In April four retired generals tried to take over Algeria by force to stop him. They failed.` },
+            { p: `Talks ended in March ${n(1962)} with an agreement signed at Évian, a French town on a lake. First French voters were asked, in April, and nine in ten of them said Yes to it. Then Algerians were asked, on ${n(1)} July. This time the question was independence itself, and unlike in ${n(1948)}, everyone's vote counted the same.` },
+            { p: `The end was not clean. A group of settlers and soldiers set off bombs to wreck the agreement. About ${n('800,000')} Europeans left in one year. Algerians who had served with the French army, called <i>harkis</i>, were left behind in large numbers, and many thousands of them were killed.` }
           ]
         }
       ],
       useThis: {
-        tool: `Combination reasoning about a wave. <em>The mechanism is a sequence rather than a single cause: organized nationalism raised the cost of holding a colony, fiscal exhaustion and postwar domestic priorities lowered the metropole's tolerance for that cost, and a changed international system removed the diplomatic cover that would previously have permitted reconquest. Any one alone leaves large parts of the record unexplained.</em>`,
-        limit: `A wave-level explanation cannot decide an individual case. The right method is the one the Topic 5.3 chapter uses for industrialization: state the combination, then test it against a case that had one factor and not the others, such as Portugal, which was exhausted and fought anyway.`,
-        comparison: `Against <em>Unit 4 and Unit 6</em> on why empires were built: those units explain acquisition through extraction and strategic competition, and this one explains abandonment through cost and resistance. An empire held for what it yields is given up when the yield stops covering the bill, which is the same calculation running in the other direction.`
+        tool: `Go back before the war. A war's causes often sit in an ordinary-looking event some years earlier. Here it is an election.`,
+        limit: `An unfair vote helps to explain why some Algerians gave up on voting. It does not explain by itself why the FLN also killed Algerians who disagreed with it.`,
+        comparison: `Compare the Gold Coast in ${n(1951)}. A governor there watched a nationalist win and let the result stand. That was three years after Algeria's election.`
       },
       terms: [
-        ['Metropole', 'The imperial home country, whose finances, electorate and politics form one half of any explanation of decolonization.'],
-        ['Metropolitan exhaustion', 'The argument that empires ended because the imperial powers could no longer afford or justify them after 1945.'],
-        ['Anti-colonial nationalism', 'Organized movements in the colonies that raised the cost of continued rule, the explanation that keeps colonized people as actors.'],
-        ['Wave of decolonization', 'The concentrated period from 1945 to about 1975 in which most European colonies became sovereign states.'],
-        ['Transfer of power', 'The formal handover of sovereignty, a phrase from the colonial archive that quietly frames independence as something granted.']
+        ['Assembly', 'A group of elected people who make decisions or laws.'],
+        ['Rigged', 'Unfairly arranged in advance, so that one side is sure to win.'],
+        ['Harkis', 'Algerians who served with the French army during the war.']
+      ]
+    },
+
+    // ── 05 ────────────────────────────────────────────────────────────────────
+    {
+      id: 'india',
+      num: '05',
+      accent: 'gold',
+      name: 'One Country, or Two?',
+      navLabel: 'India',
+      dates: 'The winter of 1945 to 1946 &nbsp;·&nbsp; British India',
+      thesis: `An election can count votes for a party. It is harder to count votes for a map.`,
+      parts: [
+        {
+          heading: 'Separate lists',
+          blocks: [
+            { p: `Since ${n(1909)} Muslims in British India had voted on a separate list, for seats kept for Muslims. The Muslim League had asked for this, because it feared that a Hindu majority would win every seat. The Indian National Congress came to dislike it. It said that voting apart would teach people to think apart.` },
+            { p: `In the winter of ${n(1945)} to ${n(1946)} Britain held elections all over India. The war was over, and everyone knew that the next government would talk about leaving. The Congress asked for votes for one free India. The League, led by Muhammad Ali Jinnah, asked Muslims to vote for one idea: Pakistan.` }
+          ]
+        },
+        {
+          heading: 'What the result said, and what it did not',
+          blocks: [
+            { p: `Both of them won. The Congress took about nine in ten of the general seats. The League took nearly nine in ten of the Muslim seats. In ${n(1937)} it had won fewer than one in four of them. Jinnah could now say that he spoke for India's Muslims.` },
+            { p: `Two things should make you careful. First, most people could not vote. You needed property or schooling, and by most counts that let in far fewer than half of all adults. Second, nobody had said exactly what Pakistan was. Would it be a separate country? Would it be a group of regions inside one India? Where would the border run? Voters had different ideas, and the League did not hurry to clear it up.` },
+            { note: { kind: 'misconception', label: 'Common mistake to avoid', html: `Do not write that all Indian Muslims wanted Pakistan. Some Muslim leaders and voters stayed with the Congress. Tens of millions of Muslims lived in regions that would never be part of it.` } }
+          ]
+        },
+        {
+          heading: 'The plan that nearly held it together',
+          blocks: [
+            { p: `In May ${n(1946)} three British ministers offered a plan. India would be one country with a small central government, which would look after defense, foreign affairs and communications. The regions would form three groups, two of them with a Muslim majority. Each group could run most of its own life.` },
+            { p: `In June the League said yes. That surprises many people. The party that wanted Pakistan was ready to accept autonomy inside one India, at least for a time. The same decision said that a fully independent Pakistan was still its goal. Historians disagree about which one Jinnah really expected. The Congress wanted a stronger center and would not be tied to the groups. In July its new president, Jawaharlal Nehru, said so in public. The League took back its yes. In August there were terrible killings in Calcutta, and after that it became harder for anyone to step back.` },
+            { p: `A year later there were two countries. Topic ${n('8.6')} follows the border that was drawn between them.` }
+          ]
+        }
+      ],
+      useThis: {
+        tool: `Find the turn. In June ${n(1946)} the League accepted a plan for one India. By August it had taken back its yes. List what happened in between.`,
+        limit: `The election shows whom Muslim voters trusted to speak for them. It cannot tell us how many of them pictured a border.`,
+        comparison: `Compare Québec in the next section. There too voters argued over what a Yes would really mean.`
+      },
+      terms: [
+        ['Muslim League', 'A party, founded in 1906, that said it spoke for the Muslims of British India.'],
+        ['Majority', 'The larger part of a group: more than half.'],
+        ['Partition', 'Dividing one land into separate countries.']
+      ]
+    },
+
+    // ── 06 ────────────────────────────────────────────────────────────────────
+    {
+      id: 'quebec',
+      num: '06',
+      accent: 'slate',
+      name: 'A Vote Inside a Vote',
+      navLabel: 'Québec and the Cree',
+      dates: 'October 1995 &nbsp;·&nbsp; Québec, Canada',
+      thesis: `A people asks to decide its own future. Then a smaller people, inside the same borders, asks the same thing.`,
+      parts: [
+        {
+          heading: 'Masters in our own house',
+          blocks: [
+            { p: `Québec had been a French colony until Britain took it in ${n(1763)}. Two hundred years later most of its people still spoke French. In the big companies of Montréal the managers usually spoke English, and French speakers earned less on average. In ${n(1962)} the party that governed Québec won an election with the slogan <i>Maîtres chez nous</i>, "masters in our own house."` },
+            { p: `Some people wanted to go further. A small group used bombs and kidnapping, and in ${n(1970)} it murdered a government minister. Most voters turned away from that. The road that lasted was a party, the Parti Québécois, founded in ${n(1968)} and led by a former television reporter, René Lévesque. It won power in ${n(1976)} and passed a law that made French the language of work and government.` }
+          ]
+        },
+        {
+          heading: 'What exactly is the question?',
+          blocks: [
+            { p: `In ${n(1980)} it asked the voters. The question on the ballot ran to more than a hundred words. It asked for "the mandate to negotiate" an agreement with Canada in which Québec would make its own laws and collect its own taxes, "in other words, sovereignty," and still keep "an economic association including a common currency." It promised another vote before anything changed. Was that independence, or not? People who wanted No said that the wording hid the answer. People who wanted Yes said that it was honest: Québec wanted to be a partner, not a stranger. About ${n(60)} in ${n(100)} voted No.` },
+            { p: `The second vote came on ${n(30)} October ${n(1995)}, and its question was more direct. Should Québec "become sovereign," after making Canada an offer of partnership? The vote was as close as a big vote can get. More than nine voters in ten took part. No won with ${n('50.58')} percent.` }
+          ]
+        },
+        {
+          heading: 'The people of the north',
+          blocks: [
+            { p: `Most of Québec's voters live in the south, along one river. The north is huge, and much of it is the land of the Cree, who were there long before the French or the British. In the ${n('1970s')} the government of Québec had begun to build giant dams there without asking them. The Cree and their Inuit neighbors went to court. In ${n(1973)} a judge ordered the work to stop. A week later a higher court let it start again. But Québec still had to settle with them, and in ${n(1975)} they signed an agreement that gave them land, money and some control of their own affairs. They gave up other claims to the land in return.` },
+            { p: `So in ${n(1995)} the Cree asked a question of their own. If Québec could vote to leave Canada, could the Cree vote not to go with it? They held their own vote on ${n(24)} October, six days before the big one. Did they agree that Québec could separate them and their land from Canada? About three in four of the voters took part, and ${n(96)} in ${n(100)} of them said no. The Inuit, another people of the north, held a vote as well, with nearly the same result.` },
+            { p: `Nobody had to decide whose vote would count more, because the No side won. The question did not go away. Whenever a people says "we," it is worth asking who else lives there.` }
+          ]
+        }
+      ],
+      useThis: {
+        tool: `Read the question before the result. Take one of Québec's two votes, and find the words from its question that are quoted here. Then say what a Yes would have changed the next morning.`,
+        limit: `Canada was not a colony in ${n(1980)}, so this is not decolonization in the same way that Ghana is. It belongs here because the movement challenged a union that Britain had made.`,
+        comparison: `Compare the Muslim League and Biafra. All of them asked who "we" are. Québec asked with a ballot, twice.`
+      },
+      terms: [
+        ['Québécois', 'People of Québec, most of whom speak French.'],
+        ['Mandate', 'Permission that voters give a government to do something.'],
+        ['Cree', 'An Indigenous people of Canada. Some of them live in northern Québec.']
       ]
     }
   ],
 
   closing: {
-    heading: 'Building an Answer That Scores',
-    navLabel: 'Building a comparison',
-    intro: `The middle two cards are the comparison the success criteria ask for. Learn the structure, which is claim, evidence from both cases, and the reason the difference existed.`,
+    heading: 'Building a Comparison',
+    navLabel: 'Compare',
+    intro: 'Four short cards on the parts of a good comparison. Each one tells you what to look for and leaves the last step to you.',
     pairs: [
       {
-        category: 'Organization',
-        title: 'Nkrumah went from prison to prime minister in a year, and that is a fact about leverage',
-        body: `The Convention People's Party, founded in 1949 on the demand for self-government now, built support among younger and less wealthy urban Ghanaians whom the older lawyer-led organization had not reached. Positive Action in 1950, a campaign of strikes and boycotts modeled on Gandhi's methods, put Nkrumah in prison; the CPP won the 1951 election while he was in it; the governor released him and invited him to form a government; and the Gold Coast became independent as Ghana in March 1957. Read the sequence as mechanism rather than drama: a colonial administration negotiates with whoever can actually deliver a population, and the campaign that got him imprisoned is what demonstrated he could.`
+        category: 'Same question',
+        title: 'What will you hold still?',
+        body: `Two stories told one after the other are not a comparison. Choose one question and ask it of both places. "What did people ask for first?" is a good one. So is "What did the empire do with the leader?"`
       },
       {
-        category: 'Comparison',
-        title: 'Settlers explain the difference between India and Algeria better than anything else does',
-        body: `India in 1947 had an organized mass party, a leadership the British had already worked with in provincial governments since 1937, no significant settler population, an exhausted imperial treasury, and Indian troops whose reliability for internal repression had been shaken by the mutinies of 1946. Independence came by negotiation and by act of Parliament. Algeria had an organized movement in the FLN from 1954 and every other condition reversed: legally part of France rather than a colony, roughly a million European residents with votes and property, a metropole not yet exhausted, and no leadership Paris was prepared to hand power to. The war ran eight years, brought down the Fourth Republic in 1958, and its death toll is genuinely contested, with the Algerian official figure of 1.5 million well above most academic estimates.`
+        category: 'Alike',
+        title: 'What did both of them do?',
+        body: `Look at how people went about it, not at who won. Search both cases for a strike, a petition, a boycott, an arrest, an election, a meeting at a table. Then write one sentence with the word <i>both</i>.`
       },
       {
-        category: 'Comparison',
-        title: 'Test the settler variable inside one empire: Kenya against the Gold Coast',
-        body: `The strongest form of this comparison holds the imperial power constant. Britain in the 1950s conceded the Gold Coast by negotiation, where the European presence was a few thousand administrators and traders with no land at stake, and simultaneously fought an emergency in Kenya from 1952 involving mass detention and armed suppression, in the colony with its largest settler community holding the best farmland. Same government, same decade, same fiscal position, opposite methods. That is why the answer to "why did some negotiate and some fight" is not national character. And note the reverse test: Portugal had a smaller settler population than Algeria and fought anyway, because its own regime's legitimacy rested on the empire, so settlers are one condition of four rather than a law.`
+        category: 'Different',
+        title: 'Where do they part?',
+        body: `Find the moment when one empire did something that the other did not. Give it a date. Then write one sentence with the word <i>but</i>.`
       },
       {
-        category: 'Causation',
-        title: 'Decolonization ran through Washington, and Indochina and Suez show it from both sides',
-        body: `After China and the Soviet Union recognized Ho Chi Minh's government in 1950, France could present its colonial war as a Cold War front, and American funding grew until it covered a very large share of French costs, commonly estimated at around three quarters or more by 1954. In 1956, with no such framing available, Britain and France invaded Egypt over the canal and abandoned the operation within days when the United States declined to support the pound and pressed for a ceasefire at the UN. Same decade, same kind of European claim, opposite outcomes, and what differed was the calculation in Washington. Use this whenever a question asks how the Cold War shaped decolonization, and pair it with the reverse effect: newly independent states then reshaped the UN General Assembly that Suez was argued in.`
+        category: 'Because',
+        title: 'Why did they part there?',
+        body: `This is the step that people leave out. Ask who lived in the colony, what the empire's law called it, and what was going on at home that year. Try your reason on a third place. If it fails there, say so. That makes your answer stronger.`
       }
     ]
   }

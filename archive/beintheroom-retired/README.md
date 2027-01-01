@@ -8,3 +8,7 @@ Nothing in the site links them and no generator writes them.
   gives to Topic 4.4 (conflict 7). Replaced by The Manila Silver Council,
   written by `scripts/build-unit4-rooms.js`. Its source was the 4.5 entry in that
   generator, which is in git history before the 4.5 build.
+- `positive-action.html` (Topic 8.5, retired 2026-12-31). It put students in Accra in
+  January 1950, in the older room format, and its choices retold the reading. Replaced by
+  Yes or No (`beintheroom/unit-8/yes-or-no-senegal.html`), a party meeting in Senegal eight
+  days before the vote of 28 September 1958, written for the rebuilt topic.

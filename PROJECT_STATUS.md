@@ -115,7 +115,7 @@ Full report: [`docs/beintheroom-theme-audit.md`](docs/beintheroom-theme-audit.md
 | Renderer config | `assets/data/lesson-8-5-renderer-config.js` | DONE |
 | First & 10 reading | `unit-8/first-and-10-topic-8-5-decolonization.html` | DONE |
 | First & 10 capture wrapper | `unit-8/first-and-10-topic-8-5-decolonization-capture.html` | DONE |
-| BeInTheRoom scenario | `beintheroom/unit-8/positive-action.html` | DONE |
+| BeInTheRoom scenario | `beintheroom/unit-8/yes-or-no-senegal.html` | DONE |
 | Unit 8 index link | `unit-8/index.html` (Topic 8.5 card href updated) | DONE |
 
 **BeInTheRoom scenario frame:** "Positive Action", Accra, Gold Coast, January 1950, as a senior strategist in Nkrumah's Convention People's Party. The CPP is deciding whether to launch Positive Action (nonviolent strikes and boycotts) against the British colonial government, which has offered limited constitutional reforms through the Coussey Committee. Three decisions: (a) method, launch full Positive Action, limited strike with safety valves, accept Coussey reforms, or threaten escalation to armed resistance; (b) response to Nkrumah's certain arrest; (c) Cold War positioning to prevent the communist-subversion label. Four roles: CPP Political Strategist, UGCC Moderate, Gold Coast Market Woman, British Colonial Secretary's Advisor. 12 evidence chips: Accra riots 1948, Indian precedent (INC/Gandhi/1947), CPP mass organizational base, Coussey Report, Indochina cost (armed struggle), Cold War framing risk, cocoa economy leverage, 1945 Manchester Pan-African Congress, British post-war politics (Labour/war-weariness), Nkrumah's certain arrest, Gold Coast electorate, CPP-UGCC split.

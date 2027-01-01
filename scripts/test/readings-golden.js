@@ -509,7 +509,15 @@ const approvedUnit7Rewrite = !fromDisk && fs.existsSync(unit7SourcePath)
 // met with safer wording) and one fresh reviewer's pass over the changed passages (8 small findings,
 // all fixed; docs/TOPIC-8-4-CLAIM-LEDGER.md); approved under Jeff's standing rule of 2026-10-12.
 // Against 97b92029 only the 8.4 entry changed.
-const APPROVED_UNIT8_REWRITE_BLOB = 'f3307fdbea67793fc858131a207aae40fe5485f2';
+// 2026-12-31: moved for 8.5, "Who Gets Asked?", after three independent review passes and one
+// targeted fourth history pass (docs/TOPIC-8-5-CLAIM-LEDGER.md, "Review findings"); approved under
+// Jeff's standing rule of 2026-10-12, the loop stopping at its safety valve. Against f3307fdb only
+// the 8.5 entry changed.
+// 2027-01-01: moved after ChatGPT's outside review of 8.5 (28 findings, all leading to a change, two
+// in part) and one fresh reviewer's pass over the changed passages (5 findings, all fixed;
+// docs/TOPIC-8-5-CLAIM-LEDGER.md); approved under Jeff's standing rule of 2026-10-12. Against
+// 75545a8b only the 8.5 entry changed.
+const APPROVED_UNIT8_REWRITE_BLOB = '74b0ea88ad00ee75c1903357854317a15a510a57';
 const unit8SourcePath = path.join(ROOT, 'scripts', 'lib', 'reading-content', 'unit-8.js');
 const approvedUnit8Rewrite = !fromDisk && fs.existsSync(unit8SourcePath)
   && gitBlobSha(fs.readFileSync(unit8SourcePath, 'utf8')) === APPROVED_UNIT8_REWRITE_BLOB;
@@ -785,6 +793,10 @@ for (const topic of allTopics()) {
   }
   if (approvedUnit8Rewrite && topic.topicKey === '8.4') {
     if (all.length) accepted.add('Topic 8.4 (2026-12-31, after three review passes and a targeted fourth) First & 10 story-first rewrite approved under the standing rule; guarded by the exact authored Unit 8 source Git blob hash.');
+    continue;
+  }
+  if (approvedUnit8Rewrite && topic.topicKey === '8.5') {
+    if (all.length) accepted.add('Topic 8.5 (2026-12-31, after three review passes and a targeted fourth) First & 10 story-first rewrite approved under the standing rule; guarded by the exact authored Unit 8 source Git blob hash.');
     continue;
   }
   const diffs = [];
