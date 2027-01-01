@@ -1,0 +1,52 @@
+# Topic 8.7 Claim Ledger: Global Resistance to Established Power Structures After 1900
+
+Started 2027-01-01 with the story draft. One row per material claim, wherever it appears. Status is VERIFIED,
+NARROWED, REMOVED or NEEDS JEFF.
+"All" means the story, the First & 10, the deck and the deep reading.
+
+| # | Claim | Where | Source and what it actually says | Status |
+|---|---|---|---|---|
+| 1 | 11 September 1906, Empire Theatre, Johannesburg, "packed from floor to ceiling"; Haji Habib proposed an oath with God as witness; Gandhi warned them; "all present, standing with upraised hands," swore not to obey the law | All | Gandhi, *Satyagraha in South Africa*, ch. 12 (mkgandhi.org), written years later. South African History Online gives the same date, place and purpose | VERIFIED |
+| 2 | The law made Indians over eight register, give fingerprints and carry a certificate that police could demand | All | South African History Online, "Gandhi and burning passes." It also covered Chinese people, and some were at the meeting | VERIFIED |
+| 3 | 16 August 1908: more than 2,000 certificates burned outside the Hamidia Mosque in Johannesburg | All | South African History Online: "more than 2 000 certificates were burnt" | VERIFIED |
+| 4 | 1913: women joined, then thousands of Indian coal miners and plantation workers went on strike | All | South African History Online, "1913 Satyagraha Campaign resumes": 4,000 to 5,000 miners within two weeks | VERIFIED |
+| 5 | 1914: the government ended the £3 tax on former contract workers and recognized Hindu and Muslim marriages; other unfair laws stayed | All | The same page: "even though it did not mean an end to all the oppressive laws against them"; Indians' Relief Act, 26 June 1914 | VERIFIED |
+| 6 | Gandhi's campaign there was for Indians; some of what he wrote about Black South Africans was racist | Deep reading, notes | Desai and Vahed, *The South African Gandhi*; Guha argues that his views changed by his mid-thirties. Both sides are named | VERIFIED |
+| 7 | Rosa Parks arrested 1 December 1955; boycott to December 1956, more than a year; King, 26, led it; his house was bombed; Supreme Court ruling | All | King Institute, Stanford; US National Archives ("26-year-old minister," 381 days) | VERIFIED |
+| 8 | Black riders were most of the bus riders | All | Standard accounts: about 40,000 riders, the majority. "Three in four" is not used | NARROWED |
+| 9 | King: "Christ showed us the way, and Gandhi in India showed it could work" | All | King Institute, quoting Rowland, "2,500 Here Hail Boycott Leader" | VERIFIED |
+| 10 | 1952: Mandela was volunteer-in-chief of the Defiance Campaign; more than 8,000 went to jail; harsher laws followed | All | Nelson Mandela Foundation; South African History Online (8,057); Mandela's 1964 statement says more than 8,500 | VERIFIED |
+| 11 | Sharpeville, 21 March 1960: police killed at least 69 people at a protest against passes; the ANC was then banned | All | Police count 69. Newer research (Clark and Worger) finds at least 91, so the pages say "at least" | NARROWED |
+| 12 | 1961: Mandela helped to start an armed group, Umkhonto we Sizwe, that chose sabotage and at first tried not to kill | All | Mandela's statement in court, 20 April 1964 (un.org): sabotage "did not involve loss of life." Later attacks by the group did kill civilians; the notes say so | NARROWED |
+| 13 | Mandela: "fifty years of non-violence had brought the African people nothing but more and more repressive legislation" | Evidence, deck, deep reading | The same statement | VERIFIED |
+| 14 | Prison for 27 years (1962 to 1990), then talks | All | Nelson Mandela Foundation | VERIFIED |
+| 15 | King at Riverside Church, 4 April 1967; the "eight thousand miles" sentence; newspapers and allies attacked him | All | Text at americanrhetoric.com; King Institute (*Washington Post*, *New York Times*, NAACP, Ralph Bunche) | VERIFIED |
+| 16 | King was murdered exactly one year later | All | 4 April 1968 | VERIFIED |
+| 17 | Greenham Common: marched there in 1981; about 30,000 women joined hands around nine miles of fence on 12 December 1982; missiles came in 1983; treaty 1987; gone by 1991; historians disagree about the protesters' effect | All | Imperial War Museums | VERIFIED |
+| 18 | José Figueres struck the wall of the Bellavista barracks with a sledgehammer, 1 December 1948; army abolished in the constitution of 1949; now the National Museum | All | Harvard *ReVista*; UNESCO Memory of the World; *Tico Times*. The stone had been loosened first | VERIFIED |
+| 19 | One reason was to remove a rival that could overthrow him | All | *Americas Quarterly*: "politics, not pacifism" | VERIFIED |
+| 20 | Armed men crossed from Nicaragua on 10 December 1948, and the Organization of American States acted | All | Costa Rica's note to the UN Security Council (S/1116); *American Journal of International Law* on the Rio treaty | VERIFIED |
+| 21 | Allende elected in 1970 with a little over a third of the vote | All | 36.6 percent; US Office of the Historian | VERIFIED |
+| 22 | The US spent millions of dollars in secret against Allende; the Senate found no evidence of direct US involvement in the 1973 coup | All | Senate staff report, *Covert Action in Chile*: "Eight million dollars was spent, covertly," 1970 to the coup | VERIFIED |
+| 23 | 11 September 1973: air force bombed the palace; Allende died there | All | Standard accounts. Most accept suicide; the page says "died in the palace" | VERIFIED |
+| 24 | Pinochet ruled until March 1990; more than 3,000 killed or disappeared, tens of thousands jailed or tortured | All | Chilean commissions (3,065 within 40,018); Amnesty International gives 40,175 | VERIFIED |
+| 25 | November 1975: Chile and its neighbors agreed to hunt one another's enemies (Operation Condor); 21 September 1976: car bomb in Washington | All | National Security Archive | VERIFIED |
+| 26 | Armed groups formed in the 1980s; an attack nearly killed Pinochet in 1986 | All | Accounts of the attack of 7 September 1986 | VERIFIED |
+| 27 | 5 October 1988: 56 in 100 voted No | All | 55.99 percent of valid votes | VERIFIED |
+| 28 | Franco had tens of thousands executed | All | Estimates differ widely; Ruiz, *Franco's Justice*; the low official count is over 22,000 | NARROWED |
+| 29 | Basque kept out of schools and public life; ETA founded 1959, killed more than 800, most after Franco's death in 1975 | All | ETA accounts: 829 killed between 1968 and 2010 | VERIFIED |
+| 30 | Amin took power in 1971; deaths estimated at 80,000 to 500,000; at least 50,000 Asians ordered out in 90 days in 1972; invaded Tanzania in 1978; driven out in 1979 | All | International Commission of Jurists (80,000 to 300,000); exile groups with Amnesty (500,000) | VERIFIED |
+| 31 | Eisenhower, 17 January 1961: "military-industrial complex," "unwarranted influence" | All | US National Archives transcript | VERIFIED |
+| 32 | About 70,000 nuclear weapons in 1986 | All | Federation of American Scientists: about 70,300 | VERIFIED |
+| 33 | Chuschi, 17 May 1980: five masked men burned eleven ballot boxes the night before the election; a few lines in a Lima newspaper | All | Peru's truth commission, final report, vol. II, ch. 1: "cinco encapuchados ... quemaron once de ellas." Other counts exist | VERIFIED |
+| 34 | 69,280 deaths estimated; Shining Path responsible for 54 percent of deaths reported; 75 percent of the dead spoke Quechua or another native language | All | The same commission, General Conclusions 2, 6 and 13 | VERIFIED |
+| 35 | Shining Path killed mayors and other local leaders, and meant to provoke the army | All | The same, conclusions 18 and 27 | VERIFIED |
+| 36 | Villages formed self-defense committees; Guzmán caught 12 September 1992 | All | The same, conclusion 64; *El Comercio* | VERIFIED |
+| 37 | Al-Qaeda formed about 1988; aims; the February 1998 statement, "civilians and military" | All | 9/11 Commission Report, ch. 2; text at fas.org | VERIFIED |
+| 38 | 7 August 1998: more than 220 killed in Nairobi and Dar es Salaam, twelve of them Americans | All | US Accountability Review Board: "over 220 persons ... Twelve American" | VERIFIED |
+| 39 | 11 September 2001: 2,977 killed, people from about 90 countries; dozens were Muslims | All | 9/11 Memorial and Museum; lists of Muslim victims run from about 31 to more than 60 | VERIFIED |
+| 40 | Muslim leaders, 14 September 2001: "We condemn, in the strongest terms, the incidents, which are against all human and Islamic norms" | All | Kurzman, University of North Carolina, "Islamic Statements Against Terrorism," with the Arabic original cited | VERIFIED |
+| 41 | The US-led war in Afghanistan, October 2001 to August 2021 | All | Standard chronology | VERIFIED |
+| 42 | Gandhi to the Viceroy, 2 March 1930: "my ambition is no less than to convert the British people through non-violence, and thus to make them see the wrong they have done to India" | Deck | mkgandhi.org, *Selected Letters*, no. 62 | VERIFIED |
+| 43 | Kissinger to Pinochet, 8 June 1976: "we are sympathetic with what you are trying to do here"; "You did a great service to the West in overthrowing Allende" | Deck, deep reading | *Foreign Relations of the United States*, 1969 to 1976, vol. E-11, part 2, doc. 228 | VERIFIED |
+| 44 | The US Congress named the ANC a terrorist group in 1988 | Old BeSurreal | Not so | REMOVED |
