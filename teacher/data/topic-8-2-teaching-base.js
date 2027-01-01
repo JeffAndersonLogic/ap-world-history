@@ -751,7 +751,7 @@ window.BEHISTORICAL_TEACHING = {
         keys: ['KC-6.2.V.B, word by word', 'Economic, political, social orders', 'Opposed AND promoted', 'Checkpoint 2 needs both halves', 'Pairs fill the right side from the clues'],
         land: [
           'The Key Concept has two verbs: opposed, and promoted alternatives. Students usually give the first half and stop.',
-          'The right-hand column holds clues, not answers, because Checkpoint 2 asks for this. Pairs say what goes there. Listen for: new states that decide for themselves; trade with one another, and help from both sides; the equality of all races.',
+          'The right-hand column holds clues, not answers, because Checkpoint 2 asks for this. Pairs say what goes there. Specific answers: AndersonLogic-OS (private), Assessments/Units-1-2-5-8-Teacher-Answer-Notes.md.',
           'Sukarno at Bandung named "economic control" as one form of colonialism in "modern dress."',
           'How new governments ran their economies at home is Topic 8.6.'
         ],

@@ -74,7 +74,8 @@ stale without someone noticing the files moved.
 data file, but most of what is in it is curriculum, not plumbing: the Topic 1.1
 pacing guide, the three learning objectives with their key concepts, the
 illustrative example list, five misconceptions with corrections, three sample
-strong SAQ responses, three copy-ready AI analysis prompts, and the Canvas
+strong SAQ responses (moved to the private AndersonLogic-OS repository on
+2027-01-01, because this one is public), three copy-ready AI analysis prompts, and the Canvas
 workflow language. None of that depended on the Google Form or the Sheet, and
 none of it is recoverable by regenerating anything. Deleting a dead pipeline is
 not the same act as deleting a teacher's written pedagogy.

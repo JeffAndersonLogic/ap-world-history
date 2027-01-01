@@ -45,11 +45,11 @@ runOfShow:{
           apMove:'Don’t accept “Islam spread to Africa.” Push toward: trade contact → selective adoption → each state converting religious connection into its own governance tool.'}
       ]},
     {id:'checkpoint1',label:'Checkpoint 1',range:'44–53 min',minutes:9,
-      listenFor:{weak:'Great Zimbabwe traded gold.',strong:'Great Zimbabwe’s control of interior gold connected it to Swahili and Indian Ocean trade, producing wealth that supported political authority and large-scale construction.'},
+      listenFor:{weak:'Great Zimbabwe traded gold.',strong:'A fact, how it worked, and the power it gave the state. Example: AndersonLogic-OS (private), Assessments/Units-1-2-5-8-Teacher-Answer-Notes.md.'},
       lookFor:'fact → mechanism → state power'},
     {id:'apApplication',label:'AP Skill Builder: Causation',range:'53–68 min',minutes:15,module:'skill',
       why:'The existing Skill Builder is unusually well aligned to the learning objective: identify a cause → connect evidence → explain the effect.',
-      target:'Access to Indian Ocean trade contributed to Great Zimbabwe’s growth because gold exports created wealth. That wealth increased rulers’ ability to organize labor and reinforce political authority. Not “Trade caused Great Zimbabwe.”'},
+      target:'A cause, the evidence for it, and how it led to the effect. Not “Trade caused Great Zimbabwe.” Example: AndersonLogic-OS (private), Assessments/Units-1-2-5-8-Teacher-Answer-Notes.md.'},
     {id:'synthesis',label:'Cross-Regional Synthesis',range:'68–77 min',minutes:9,
       table:[{state:'Great Zimbabwe',source:'Gold + Indian Ocean trade'},{state:'Ethiopia',source:'Christian legitimacy + strategic geography'},{state:'Hausa kingdoms',source:'Trans-Saharan trade + Islam'}],
       teacherPrompt:'Which factor seems most important across all three — geography, trade, or religion?',

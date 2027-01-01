@@ -120,7 +120,7 @@ window.BEHISTORICAL_TEACHING = {
     },
     {
       id:'check1',phase:'check1',kind:'action',eyebrow:'Checkpoint 1 · 6 Minutes',title:'Explain the mechanism.',subtitle:'How did technology and monsoon knowledge enable Indian Ocean trade?',big:'06',
-      notes:{minutes:6,land:['Require at least two specific examples and an explanation of how each changed the mechanics of trade.','Do not accept a list such as “dhow, compass, monsoon.”'],story:'The checkpoint is about mechanism: evidence must connect to what merchants could now do more reliably or at greater scale.',ask:'What changed because merchants understood the winds or improved navigation?',listenFor:'Predictable voyages, longer routes, larger cargoes, open-water travel, regular return trips.',ap:'Evidence + reasoning: specific example → mechanism → effect on exchange.'}
+      notes:{minutes:6,land:['Require at least two specific examples and an explanation of how each changed the mechanics of trade.','Do not accept a list such as “dhow, compass, monsoon.”'],story:'The checkpoint is about mechanism: evidence must connect to what merchants could now do more reliably or at greater scale.',ask:'What changed because merchants understood the winds or improved navigation?',listenFor:'What merchants could now do that they could not do before. Specific answers: AndersonLogic-OS (private), Assessments/Units-1-2-5-8-Teacher-Answer-Notes.md.',ap:'Evidence + reasoning: specific example → mechanism → effect on exchange.'}
     },
     {
       id:'markets',kc: 'KC-3.1.I.A.ii', phase:'goods',kind:'map',eyebrow:'Commercial Exchange',title:'Markets made distance profitable.',subtitle:'Spices · Textiles · Gold · Ivory · Porcelain moved through cosmopolitan port cities.',
@@ -154,7 +154,7 @@ window.BEHISTORICAL_TEACHING = {
     },
     {
       id:'contextualization',phase:'skill',kind:'action',eyebrow:'AP Skill Builder · Contextualization',title:'Start before 1200. Then explain what intensified.',subtitle:'Do not write as if the Indian Ocean appeared from nowhere.',big:'AP',
-      notes:{minutes:7,land:['Have students write a two-sentence context bridge: one sentence before c. 1200; one sentence after c. 1200.','This prevents the common mistake that technology “created” Indian Ocean trade from nothing.'],story:'Contextualization shows continuity and change. The routes were older; the AP task is to explain why they expanded and intensified after 1200.',ask:'What existed before 1200, and what grew more intense after 1200?',listenFor:'Older maritime routes and seafaring; later growth due to monsoons knowledge, technologies, commercial practices, states, diasporas.',ap:'Contextualization: broader background first, then the change over time.'}
+      notes:{minutes:7,land:['Have students write a two-sentence context bridge: one sentence before c. 1200; one sentence after c. 1200.','This prevents the common mistake that technology “created” Indian Ocean trade from nothing.'],story:'Contextualization shows continuity and change. The routes were older; the AP task is to explain why they expanded and intensified after 1200.',ask:'What existed before 1200, and what grew more intense after 1200?',listenFor:'What came first, then what grew and why. Specific answers: AndersonLogic-OS (private), Assessments/Units-1-2-5-8-Teacher-Answer-Notes.md.',ap:'Contextualization: broader background first, then the change over time.'}
     },
     {
       id:'causal-chain',retelling:true,phase:'synthesis',kind:'process',eyebrow:'Causal Chain',title:'Build the explanation, not the list.',subtitle:'Environment + technology + commercial practice -> trade growth -> state and cultural effects',
@@ -163,7 +163,7 @@ window.BEHISTORICAL_TEACHING = {
     },
     {
       id:'check2',phase:'check2',kind:'action',eyebrow:'Final Checkpoint · 3 Minutes',title:'One cause. One effect. Specific evidence.',subtitle:'Use monsoons or technology for the cause. Use states, diasporas, or Zheng He for the effect.',big:'03',
-      notes:{minutes:3,land:['Collect or cold-call a few responses.','Insist on specific evidence and causal language.'],story:'The final checkpoint should show whether students can turn the story into an AP-ready explanation.',ask:'What is your strongest cause/effect sentence?',listenFor:'Because merchants understood monsoons and used improved ships/navigation, trade intensified; as a result, port states such as the Swahili Coast/Malacca grew or diasporic communities formed.',ap:'Assessment: specific evidence plus reasoning.'}
+      notes:{minutes:3,land:['Collect or cold-call a few responses.','Insist on specific evidence and causal language.'],story:'The final checkpoint should show whether students can turn the story into an AP-ready explanation.',ask:'What is your strongest cause/effect sentence?',listenFor:'Because, therefore, as a result, each with a named example. Specific answers: AndersonLogic-OS (private), Assessments/Units-1-2-5-8-Teacher-Answer-Notes.md.',ap:'Assessment: specific evidence plus reasoning.'}
     },
     {
       id:'landing',phase:'close',kind:'hero',eyebrow:'Landing Sentence',title:'The ocean ran on a schedule. That made it a system.',subtitle:'Winds made movement predictable. Ships made cargo scalable. Ports and diasporas made exchange durable.',

@@ -757,7 +757,7 @@ window.BEHISTORICAL_TEACHING = {
           'Early finishers, optional: the Skill Builder (Module 05), 4.B on Riis\'s Bayard Street room and his 1890 words, with a short model on an everyday example first; or the Evidence Lab (Module 07).'
         ],
         ask: 'Does your answer say what changed, what kept going, and why?',
-        listenFor: 'Housing Commission: a bigger story such as cities growing faster than they could house people. Checkpoint 1: the middle class and 1832, Salisbury, and money as the reason for the split. Checkpoint 2: three challenges tied to speed, life expectancy, and a change and a continuity.'
+        listenFor: 'Housing Commission: a bigger story. Checkpoint 1: a change, a continuity and a reason for the split. Checkpoint 2: three challenges tied to growth, one effect, and a change and a continuity. Specific answers: AndersonLogic-OS (private), Assessments/Units-1-2-5-8-Teacher-Answer-Notes.md.'
       }
     },
     {

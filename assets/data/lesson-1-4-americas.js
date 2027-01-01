@@ -47,7 +47,7 @@ runOfShow:{
       ]},
     {id:'checkpoint1',label:'Checkpoint 1',range:'44–52 min',minutes:8,
       teacherRole:'Circulate and diagnose.',
-      listenFor:{weak:'The Inca had roads.',developing:'The Inca built roads to connect the empire.',strong:'The Inca road network allowed officials, armies, and resources to move across the Andes, helping the central government control distant territory.'},
+      listenFor:{weak:'The Inca had roads.',developing:'The Inca built roads to connect the empire.',strong:'Evidence, how it worked, and the power it gave the state. Example: AndersonLogic-OS (private), Assessments/Units-1-2-5-8-Teacher-Answer-Notes.md.'},
       lookFor:'evidence → mechanism → power'},
     {id:'apApplication',label:'Evidence Lab',range:'52–68 min',minutes:16,module:'evidence',
       why:'CP1 and the lesson’s skill work already emphasize identifying evidence used to support historical claims.',

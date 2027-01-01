@@ -931,7 +931,7 @@ window.BEHISTORICAL_TEACHING = {
           'Students revise their own Checkpoint 1 in Work Time if the class review showed them a gap; the revised answer is what goes to Canvas.'
         ],
         ask: 'Which criterion did the class find hardest, and what would fix it?',
-        listenFor: 'Usually criterion 3, the link: France\'s debt from the American war; the 1789 declaration claimed in Saint-Domingue; Napoleon taking Spain\'s king; Haiti arming Bolívar.'
+        listenFor: 'Usually criterion 3, the link between two revolutions. Specific answers: AndersonLogic-OS (private), Assessments/Units-1-2-5-8-Teacher-Answer-Notes.md.'
       }
     },
     {

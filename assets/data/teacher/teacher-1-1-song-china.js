@@ -6,7 +6,7 @@
 //
 // It was kept because most of what is in it is curriculum rather than plumbing:
 // pacing, learning objectives and key concepts, illustrative examples,
-// misconceptions with corrections, sample strong SAQ responses, AI analysis
+// misconceptions with corrections, AI analysis
 // prompts, and the Canvas workflow language. None of that depended on the form
 // or the response sheet, and none of it can be regenerated from disk.
 //
@@ -61,11 +61,8 @@ window.BEHISTORICAL_TEACHER_TOPICS['1.1'] = {
     { misconception: 'Students use Confucianism and Neo-Confucianism interchangeably.', correction: 'Neo-Confucianism built on Confucian ethics while adding Buddhist and Daoist-influenced metaphysical dimensions.' },
     { misconception: 'Students think Champa rice was invented in China.', correction: 'Champa rice came from the Champa Kingdom in present-day Vietnam and spread through regional exchange.' }
   ],
-  answerKeys: [
-    { part: 'SAQ Part A', prompt: 'Describe ONE way the Song Dynasty used the civil service examination system to maintain or expand its political power.', answer: 'The Song Dynasty used the civil service examination system to select government officials based on knowledge of Confucian texts rather than aristocratic birth. This helped create a loyal, educated bureaucracy that depended on the emperor and reduced the power of hereditary elites.' },
-    { part: 'SAQ Part B', prompt: 'Explain ONE way Chinese cultural traditions affected a society outside of China in the period c. 1200–1450.', answer: 'Neo-Confucianism spread from China to Korea, where the Joseon Dynasty adopted Confucian values such as filial piety, hierarchy, and merit-based education. These ideas shaped Korean governance and social structure.' },
-    { part: 'SAQ Part C', prompt: 'Explain ONE way technological or agricultural innovation affected the economy of Song China.', answer: 'The adoption of Champa rice increased agricultural productivity, supported population growth and urbanization, and helped commercialize the Song economy by creating larger markets and more surplus production.' }
-  ],
+  // The three SAQ answers moved on 2027-01-01 to the private AndersonLogic-OS
+  // repository, Assessments/Units-1-2-5-8-Teacher-Answer-Notes.md: this file is public.
   // Written before the lesson runs, not measured after it. These are the
   // patterns to watch for and the moves to make when they show up.
   reteachPlan: {

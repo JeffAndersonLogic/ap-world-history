@@ -299,7 +299,7 @@ window.BEHISTORICAL_TEACHING = {
           'Push students who finish to add a because that names geography, technology, commercial systems, state support or demand.'
         ],
         ask: 'Is your evidence in the same category on both sides?',
-        listenFor: 'A matched pair, such as caravanserai against port cities as places that lowered merchant risk.'
+        listenFor: 'A matched pair in one category. Specific answers: AndersonLogic-OS (private), Assessments/Units-1-2-5-8-Teacher-Answer-Notes.md.'
       }
     },
     {
@@ -314,7 +314,7 @@ window.BEHISTORICAL_TEACHING = {
           'Give feedback in the room: on an alternating block nothing carries over.'
         ],
         ask: 'Where is the similarity, and where is the reason for it?',
-        listenFor: 'Both networks grew trading cities because goods had to pass through them.'
+        listenFor: 'Both, one shared feature, and because. Specific answers: AndersonLogic-OS (private), Assessments/Units-1-2-5-8-Teacher-Answer-Notes.md.'
       }
     },
     {

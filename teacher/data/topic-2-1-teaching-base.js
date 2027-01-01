@@ -294,7 +294,7 @@ window.BEHISTORICAL_TEACHING = {
           'Strong answer pattern: Evidence -> function -> reduced risk/cost -> expanded trade.'
         ],
         ask: 'Where is your “because” sentence?',
-        listenFor: 'Because caravanserai/credit/banking/paper money made trade safer, easier, or more profitable.'
+        listenFor: 'Because, then what each piece of evidence did for merchants. Specific answers: AndersonLogic-OS (private), Assessments/Units-1-2-5-8-Teacher-Answer-Notes.md.'
       }
     },
     {

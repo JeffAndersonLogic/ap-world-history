@@ -352,7 +352,7 @@ window.BEHISTORICAL_TEACHING = {
         minutes: 5,
         land: ['A strong response contains one accurate piece of evidence for all three CED dimensions.'],
         ask: 'Did you explain transfer, or only conquest and trade?',
-        listenFor: 'Khanates + Yam/protection + one named transfer example.'
+        listenFor: 'One named piece of evidence for each of the three moves. Specific answers: AndersonLogic-OS (private), Assessments/Units-1-2-5-8-Teacher-Answer-Notes.md.'
       }
     },
     {
