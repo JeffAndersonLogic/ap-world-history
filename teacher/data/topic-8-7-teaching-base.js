@@ -643,7 +643,7 @@ window.BEHISTORICAL_TEACHING = {
           { label: 'Attack', text: 'Kill civilians where everyone will see it.' },
           { label: 'The state hits back', text: 'Peru sends its army. The US and its allies go to war in Afghanistan.', key: true },
           { label: 'More people die', text: 'Villagers in Peru. Tens of thousands of Afghan civilians.' },
-          { label: 'The group hopes', text: 'Angry people will join. Some do. Far more turn away.' }
+          { label: 'The group hopes', text: 'Angry people will join. Some do.' }
         ],
         links: ['so', 'and', 'then']
       },

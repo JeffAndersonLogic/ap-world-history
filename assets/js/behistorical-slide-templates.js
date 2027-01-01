@@ -2200,11 +2200,12 @@ function noGoodChoice(s){
 
 /* Conflict grew: up to three places read left to right, a dispute, then the
    force used, then the larger dispute, with the circle growing in each row so
-   the claim can be seen before it is read. */
+   the claim can be seen before it is read. A row whose last cell is '?' shows the
+   question mark inside its big circle, for students to fill in. */
 function conflictGrew(s){
   const t=s.template||{},H=arr(t.heads),R=arr(t.rows).slice(0,3);
-  const dot=r=>`<svg viewBox="0 0 60 60" aria-hidden="true"><circle cx="30" cy="30" r="${r}"></circle></svg>`;
-  return board('conflict-grew','dark',pad(head(s)+grow(`<div class="bht-cg"><div class="rw hd"><span></span><span>${esc(H[0]||'First, a dispute')}</span><span>${esc(H[1]||'Then, force')}</span><span>${esc(H[2]||'Then, a bigger dispute')}</span></div>${R.map(r=>`<div class="rw"><div class="nm"><b>${esc(r.place)}</b><span>${esc(r.who)}</span></div><div class="c1">${dot(9)}<p>${rich(r.dispute)}</p></div><div class="c2">${dot(17)}<p>${rich(r.force)}</p></div><div class="c3">${dot(28)}<p>${rich(r.grew)}</p></div></div>`).join('')}</div>`)+foot(s.footer),'tight'));
+  const dot=(r,q)=>`<svg viewBox="0 0 60 60" aria-hidden="true"><circle cx="30" cy="30" r="${r}"></circle>${q?'<text x="30" y="43" text-anchor="middle" style="font:800 36px Montserrat,Helvetica,sans-serif;fill:#1f1a14">?</text>':''}</svg>`;
+  return board('conflict-grew','dark',pad(head(s)+grow(`<div class="bht-cg"><div class="rw hd"><span></span><span>${esc(H[0]||'First, a dispute')}</span><span>${esc(H[1]||'Then, force')}</span><span>${esc(H[2]||'Then, a bigger dispute')}</span></div>${R.map(r=>`<div class="rw"><div class="nm"><b>${esc(r.place)}</b><span>${esc(r.who)}</span></div><div class="c1">${dot(9)}<p>${rich(r.dispute)}</p></div><div class="c2">${dot(17)}<p>${rich(r.force)}</p></div><div class="c3">${dot(28,r.grew==='?')}<p>${r.grew==='?'?rich('**You finish it.** Who joined in? Where did it go?'):rich(r.grew)}</p></div></div>`).join('')}</div>`)+foot(s.footer),'tight'));
 }
 
 /* Out of every hundred: one or two shares drawn as a hundred small squares,

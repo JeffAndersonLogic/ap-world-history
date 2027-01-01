@@ -617,7 +617,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           },
           {
             "label": "The group hopes",
-            "text": "Angry people will join. Some do. Far more turn away."
+            "text": "Angry people will join. Some do."
           }
         ],
         "links": [
