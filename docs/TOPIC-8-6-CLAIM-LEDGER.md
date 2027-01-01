@@ -1,0 +1,54 @@
+# Topic 8.6 Claim Ledger: Newly Independent States
+
+Started 2027-01-01 with the story draft. One row per material claim, wherever it appears. Status is VERIFIED,
+NARROWED, REMOVED or NEEDS JEFF.
+"All" means the story, the First & 10, the deck and the deep reading.
+
+| # | Claim | Where | Source and what it actually says | Status |
+|---|---|---|---|---|
+| 1 | In August 1947 Ritu Menon's grandmother, in Lahore, was sure the city would be in India; she "locked up her house, tucked her keys into her waist and walked out"; "She figured she'd soon be back"; "She never returned" | All | Ritu Menon, *The Daily Star* (Dhaka), 24 August 2017, read in full. The article does not say what became of the keys, so no page says | VERIFIED |
+| 2 | Cyril Radcliffe had never been to India, reached Delhi on 8 July 1947 and had about five weeks | All | Standard accounts of the Radcliffe Line; Sengupta, *Refugee Watch* 39-40 (2012) | VERIFIED |
+| 3 | The line was ready by 12 August and announced on 17 August, two days after independence | All | The Punjab award is dated 12 August 1947; published 17 August | VERIFIED |
+| 4 | Lahore went to Pakistan | All | Punjab award | VERIFIED |
+| 5 | Pakistan was in two parts with about a thousand miles of India between them | All | Standard accounts: about 1,000 miles (1,600 km) | VERIFIED |
+| 6 | Palestine: about two thirds Arab and one third Jewish | All | UN figures for 1945: 1,237,000 Arab and other (67 percent), 608,000 Jewish (33 percent) | VERIFIED |
+| 7 | UN vote of 29 November 1947, 33 to 13 with 10 abstentions; about 56 percent of the land to the Jewish state; Jewish leaders accepted, Arab leaders rejected | All | General Assembly Resolution 181 (II) and its tables; US Office of the Historian | VERIFIED |
+| 8 | 14 May 1948: "And to whom do you intend to give the keys to your office?" "I shall leave them under the mat." | Deck, First & 10, deep reading | Avi Shlaim, *Journal of Palestine Studies* 16:4 (1987), pp. 51 and 52, citing Khalidi. Secondhand, so pages say "the story goes" or "is said to have" | NARROWED |
+| 9 | Israel declared 14 May 1948; armies of five Arab states entered the war; armistices in 1949 | All | US Office of the Historian: Egypt, Syria, Iraq, Lebanon and Transjordan | VERIFIED |
+| 10 | After the armistices Israel held about 78 percent of Palestine; Jordan held the West Bank and Egypt held Gaza; no Arab state was set up | All | Israel's Foreign Ministry and standard accounts | VERIFIED |
+| 11 | 1949: France joined Cochinchina, the lands around the mouth of the Mekong, to Vietnam; Cambodia claimed them; many Khmer lived there | All | French law of 4 June 1949; accounts on both sides agree on the law and on the Cambodian protest, and disagree on who had the better claim. Pages say "claimed" | NARROWED |
+| 12 | Cambodia independent in November 1953, after Sihanouk's campaign of that year | All | UQAM, *Guerre d'Indochine* dictionary, "Royal Crusade for Independence"; independence day is 9 November 1953 | VERIFIED |
+| 13 | There was no mass flight across Cambodia's new border in 1953 | All | No account of independence reports one. The page limits it to that year, because later wars did drive people out | NARROWED |
+| 14 | About 14.5 million people moved by 1951 | All | Bharadwaj, Khwaja and Mian, from the censuses; other estimates run to about 18 million | VERIFIED |
+| 15 | Partition deaths: from 200,000 to 2 million, often given as about one million | All | Range across published estimates. Nobody counted at the time | NARROWED |
+| 16 | Refugee families were often given houses that others had fled | All | *Journal of Migration Affairs* (2021), on evacuee property in Pakistan; G. D. Khosla on Delhi | VERIFIED |
+| 17 | Ghada Karmi, age eight, left Jerusalem by taxi in late April 1948; "Mind you look after the house until I come back," her father said to Fatima | All | Karmi, *In Search of Fatima*, excerpt read at jerusalemstory.com. Her family could not agree on the exact day, so no day is given | VERIFIED |
+| 18 | Her mother left the house key with Fatima | All | Karmi, "The 1948 Exodus: A Family Story," *Journal of Palestine Studies* (1994): "my mother giving her the key to the house and asking her to look after our affairs until we returned." Seen in a search extract only, because the journal's page would not open | VERIFIED |
+| 19 | About 700,000 Palestinian Arabs fled or were driven out in 1948 and 1949 | All | UN Conciliation Commission, 711,000; UN Economic Survey Mission, 726,000 | VERIFIED |
+| 20 | Fighting, fear and expulsion all played a part, and historians argue over how much was planned | All | Morris; Pappé; Khalidi | NARROWED |
+| 21 | Israel did not let most of them return | All | Israeli decisions from June 1948 on; UN Resolution 194 (December 1948) called for return | VERIFIED |
+| 22 | Almost 700,000 Jews came to Israel from May 1948 to the end of 1951; many were Holocaust survivors and others came from Arab countries | All | 687,000 to 690,000 in standard counts (Sicron and others) | VERIFIED |
+| 23 | Iraq: a law of March 1950 let Jews leave if they gave up citizenship; a law of March 1951 froze their property; about 120,000 left | All | Shiblak; *Times of Israel* history of the airlift (119,788 from January 1950 to December 1951). Who set off the bombs in Baghdad is disputed, and no page mentions them | VERIFIED |
+| 24 | Many newcomers first lived in tents and huts | All | Accounts of the *ma'abarot*, the transit camps | VERIFIED |
+| 25 | The United States and Britain withdrew their offer for the Aswan dam on 19 and 20 July 1956; Nasser took over the canal company on 26 July | All | US Office of the Historian | VERIFIED |
+| 26 | The company belonged mostly to French investors and the British government | All | Standard accounts; the British share was 44 percent | VERIFIED |
+| 27 | The Soviet Union lent money and sent engineers; the dam was finished in 1970 and made about half of Egypt's electricity at first | All | Standard accounts; about 15 percent by 1998 | VERIFIED |
+| 28 | The lake behind it drowned the home of about 100,000 Nubians, in Egypt and Sudan | All | About 50,000 in Egypt; estimates for Sudan run from 40,000 to 70,000 | NARROWED |
+| 29 | Some Nubian families in Sudan took the wooden keys of their front doors with them | All | Rogia al-Shafee, *Sudanow*, 7 January 2018, read in full: families "were keen to dislodge the wooden keys of their outer doors and take them as souvenirs and also to remember the life they had left behind" | VERIFIED |
+| 30 | India nationalized its 14 largest private banks on 19 July 1969 | All | Standard accounts; "private" and "largest" by deposits. The owners were Indian | VERIFIED |
+| 31 | Rural bank branches: about 1,800 in 1969, about 35,000 in 1991 | All | Reserve Bank of India figures: 1,833 and 35,206; Burgess and Pande, *American Economic Review* (2005), on the rule that pushed banks to open them and on rural poverty | VERIFIED |
+| 32 | Sirimavo Bandaranaike, July 1960, first woman in the world elected prime minister | All | Standard accounts; Guinness | VERIFIED |
+| 33 | Ceylon set up a state oil company in 1961 and took over property of American and British companies; the United States cut off aid in 1963; a later government paid compensation | All | US Office of the Historian; accounts of the Hickenlooper amendment | VERIFIED |
+| 34 | The big tea estates, many of them British-owned, were taken over in 1975 | All | Land reform law of 1975 | VERIFIED |
+| 35 | Tea was still 44 percent of Sri Lanka's export earnings in 1976 | All | World Bank report on the tea sector | VERIFIED |
+| 36 | Arusha Declaration, 5 February 1967, with its quoted lines | All | English text at marxists.org, read in full | VERIFIED |
+| 37 | Tanzania: the government made people move into villages from 1973; millions moved, some by force | All | Standard accounts; estimates run from 5 million to more than 9 million, so no number is given | NARROWED |
+| 38 | By the early 1980s Tanzania had one of the highest literacy rates in Africa, and villages commonly had a primary school; its output grew more slowly than Kenya's | All | Ibhawoh and Dibua, *African Journal of Political Science* 8:1 (2003), pp. 71 and 72, citing Samoff and Nnoli | VERIFIED |
+| 39 | A British law of 1948 let people from the Commonwealth live and work in Britain; a law of 1962 narrowed this | All | British Nationality Act 1948; Commonwealth Immigrants Act 1962 | VERIFIED |
+| 40 | South Asian men worked night shifts in northern textile mills and sent money home | All | Kalra, *From Textile Mills to Taxi Ranks* (2000) | VERIFIED |
+| 41 | In 1971 about 450,000 people born in India or Pakistan lived in England and Wales | All | Office for National Statistics: 313,000 and 136,000. Some of those born in India were from British families | VERIFIED |
+| 42 | Algerians in France: 211,000 in 1954, 350,000 in 1962, about 710,000 in 1975 | All | Musée de l'histoire de l'immigration, Paris | VERIFIED |
+| 43 | The United States ruled the Philippines until 1946 and opened nursing schools there that taught in English; more than 25,000 Filipino nurses came from 1966 to 1985 | All | Catherine Choy, *Empire of Care* (2003) | VERIFIED |
+| 44 | Nkrumah, 1965: "In reality its economic system and thus its political policy is directed from outside" | All | *Neo-Colonialism*, introduction, text read at marxists.org | VERIFIED |
+
+## Review findings
