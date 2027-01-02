@@ -431,7 +431,7 @@ window.BEHISTORICAL_TEACHING = {
           'The BeSurreal module tells the hammer story. The National Museum shows a hammer; a museum on Figueres\'s farm says that it has the real one.'
         ],
         ask: 'What did each of them risk?',
-        listenFor: 'King: friends, support, his safety. The women: jail, cold, being laughed at. Costa Rica: being invaded.',
+        listenFor: 'Something each one could really lose, not only what they did. Specific answers: AndersonLogic-OS (private), Assessments/Units-1-2-5-8-Teacher-Answer-Notes.md.',
         ap: 'KC-6.2.V: "individuals and groups—including states—opposed this trend."'
       }
     },
@@ -500,12 +500,11 @@ window.BEHISTORICAL_TEACHING = {
       },
       notes: {
         minutes: 3,
-        keys: ['Students fill the last column', 'Chile: killings abroad, armed groups', 'Spain: ETA, from 1959', 'Uganda: war with Tanzania, 1978', 'They must explain the "so"'],
+        keys: ['Students fill the last column', 'Do Chile together', 'Pairs take Spain or Uganda', 'One sentence with "so" in it', '"It came after" is not enough'],
         land: [
-          'The last column is blank on purpose. Students fill it from the First & 10. Do Chile together: Pinochet\'s police killed opponents in other countries, and armed groups formed at home. Then pairs take Spain or Uganda and say the row as one sentence with "so" in it.',
-          'Spain: in 1959 young Basques started ETA, which later killed more than 800 people. Most of them died after Franco was dead. A conflict can outlive the person who fed it.',
+          'The last column is blank on purpose. Students fill it from the First & 10. Do Chile together. Then pairs take Spain or Uganda and say the row as one sentence with "so" in it. Specific answers: AndersonLogic-OS (private), Assessments/Units-1-2-5-8-Teacher-Answer-Notes.md.',
           'Uganda: estimates of the dead run from 80,000 to 500,000. Nobody ever made a full count. At least 50,000 Asians were ordered out in 1972. Many had been born in Uganda or had lived there for generations.',
-          'Uganda, first column: in 1966 Milton Obote, who had just made himself president, sent the army under Amin against the king of Buganda. Amin overthrew Obote in 1971. Last column: Obote had taken refuge in Tanzania, and thousands of Ugandans had fled there. In 1978 Amin\'s army invaded Tanzania, and in April 1979 Tanzanian soldiers and Ugandan exiles took his capital. Say "ee-dee ah-meen."'
+          'Uganda, first column: in 1966 Milton Obote, who had just made himself president, sent the army under Amin against the king of Buganda. Amin overthrew Obote in 1971. Say "ee-dee ah-meen."'
         ],
         ask: 'Pick a row. What would you have to show to prove that force caused the bigger dispute?',
         listenFor: 'That the people who fought back gave the force as their reason, or that it happened because of what the ruler did. "It came after" is not enough.',
@@ -675,12 +674,10 @@ window.BEHISTORICAL_TEACHING = {
       },
       notes: {
         minutes: 2,
-        keys: ['Talk first, then the next slide', '1906: themselves; the government', '1973: their own people; anyone else', '2001: people outside the fight; the world'],
+        keys: ['Talk first, then the next slide', 'One calendar page for each group', 'Hurt first, then watching', 'They are not the same'],
         land: [
           'Six empty boxes. Give each group one calendar page.',
-          '1906: the protesters were hurt, and they had agreed to it. The government was watching, and everyone who might tell it to stop.',
-          '1973: a country\'s own people were hurt. Anyone who might think of speaking up was watching.',
-          '2001: people who had no part in the fight were hurt. Governments were watching, and people who might join.',
+          'Specific answers: AndersonLogic-OS (private), Assessments/Units-1-2-5-8-Teacher-Answer-Notes.md.',
           'A good line to end on: the first asks you to change your mind, the second tells you to be quiet, the third tries to make you afraid.'
         ],
         ask: 'In which of the three had the people who were hurt agreed to the risk?',
