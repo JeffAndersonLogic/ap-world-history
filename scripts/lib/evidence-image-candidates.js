@@ -119,6 +119,11 @@
 
 // 2026-12-31, Topic 8.4: twenty candidates were checked on a GitHub runner (run 52904986274).
 // Thirteen were verified; they are used in the lesson and the deck from copies kept on this site.
+// 2027-01-01, Topic 8.7: staged only as searches, on a GitHub runner (runs 53108516557 to 53109014230), then
+// 32 pictures were fetched by the mirror workflow (run 53109194336) and looked at one by one. 20 were kept, each
+// read against its own Commons page. The first runs printed "no results" for searches that Commons had refused to
+// answer; scripts/lib/commons-api.js now waits, tries again and says which one it was.
+//
 // 2026-12-31, Topic 8.5: forty-two candidates were checked on a GitHub runner (run 52999507952, stopped by its
 // time limit after the checks were done). Thirty-five were verified; the ones used are served from this site.
 // Cleared 2027-01-01: the Topic 8.6 searches ran. The pictures chosen are on the

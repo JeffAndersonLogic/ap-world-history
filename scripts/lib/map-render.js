@@ -508,7 +508,7 @@ function renderMap(spec) {
     <text class="subtitle" x="48" y="97">${esc(spec.subtitle || `${spec.code} · AP World History`)}</text>
   </g>
 
-  <g id="legend" transform="translate(46,${HEIGHT - legendHeight - 68})">
+  <g id="legend" transform="translate(${spec.legendX ?? 46},${HEIGHT - legendHeight - 68})">
     <rect x="0" y="0" width="${legendWidth}" height="${legendHeight}" rx="14" fill="url(#paper)" stroke="${SLATE}" stroke-width="2" opacity=".97"/>
     <text class="small" x="18" y="28" font-weight="700">Map Key</text>
       ${legendRows}

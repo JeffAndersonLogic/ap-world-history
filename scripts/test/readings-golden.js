@@ -521,7 +521,13 @@ const approvedUnit7Rewrite = !fromDisk && fs.existsSync(unit7SourcePath)
 // one targeted fourth history pass (docs/TOPIC-8-6-CLAIM-LEDGER.md, "Review findings"); approved under
 // Jeff's standing rule of 2026-10-12, the loop stopping at its safety valve. Against 20d701e1 only the
 // 8.6 entry changed.
-const APPROVED_UNIT8_REWRITE_BLOB = 'd98ee09c5ff4608c69ab4bffb874e50a1963a57d';
+// 2027-01-01, later: moved for 8.7, "One Date, Three Answers", after three independent review passes
+// and one targeted fourth history pass (docs/TOPIC-8-7-CLAIM-LEDGER.md, "Review findings"); approved
+// under Jeff's standing rule of 2026-10-12, the loop stopping at its safety valve. Against 20d701e1
+// only the 8.7 entry changed.
+// 2027-01-01, merge: 8.6 and 8.7 were built on separate branches from the same 8.5 commit. This is the
+// fingerprint of the file holding both approved readings; neither entry's wording changed in the merge.
+const APPROVED_UNIT8_REWRITE_BLOB = '26cd34bc981eb1b5574ae9566af8af3ca632618a';
 const unit8SourcePath = path.join(ROOT, 'scripts', 'lib', 'reading-content', 'unit-8.js');
 const approvedUnit8Rewrite = !fromDisk && fs.existsSync(unit8SourcePath)
   && gitBlobSha(fs.readFileSync(unit8SourcePath, 'utf8')) === APPROVED_UNIT8_REWRITE_BLOB;
@@ -805,6 +811,10 @@ for (const topic of allTopics()) {
   }
   if (approvedUnit8Rewrite && topic.topicKey === '8.6') {
     if (all.length) accepted.add('Topic 8.6 (2027-01-01, after three review passes and a targeted fourth) First & 10 story-first rewrite approved under the standing rule; guarded by the exact authored Unit 8 source Git blob hash.');
+    continue;
+  }
+  if (approvedUnit8Rewrite && topic.topicKey === '8.7') {
+    if (all.length) accepted.add('Topic 8.7 (2027-01-01, after three review passes and a targeted fourth) First & 10 story-first rewrite approved under the standing rule; guarded by the exact authored Unit 8 source Git blob hash.');
     continue;
   }
   const diffs = [];

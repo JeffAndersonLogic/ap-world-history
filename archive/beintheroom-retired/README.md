@@ -16,3 +16,7 @@ Nothing in the site links them and no generator writes them.
   1947, in the older room format, and its choices retold the reading. Replaced by Before the Water
   (`beintheroom/unit-8/before-the-water.html`), a farm family in Mirpur, Pakistan, whose valley will be
   covered by the lake of the Mangla Dam, written for the rebuilt topic.
+- `after-sharpeville.html` (Topic 8.7, retired 2027-01-01). Written in the older room format.
+  Its choices retold the turn from nonviolence to sabotage that the rebuilt lesson now teaches
+  directly. Replaced by Who Goes to Jail? (`beintheroom/unit-8/who-goes-to-jail.html`), a meeting
+  in Birmingham, Alabama, on 29 April 1963, written for the rebuilt topic.

@@ -11,7 +11,7 @@ requires a unit map before a unit's first story and Unit 8 had none.** Under Jef
 2026-10-12, the parts the 8.1 build depends on (the unit spine, the 8.1 section, the splits between 8.1
 and 8.2, 8.3, 8.5 and 8.6, and the hand-off) go through the 8.1 independent reviewer loop. The 8.2 section goes through
 the 8.2 loop, the 8.3 section through the 8.3 loop, the 8.4 section through the 8.4 loop, the 8.5 section
-through the 8.5 loop, and the 8.6 section through the 8.6 loop. **The 8.7 to 8.9 sections are proposals for Jeff.** Each topic build starts from this page; if Jeff changes a topic
+through the 8.5 loop, the 8.6 section through the 8.6 loop, and the 8.7 section through the 8.7 loop. **The 8.8 and 8.9 sections are proposals for Jeff.** Each topic build starts from this page; if Jeff changes a topic
 section, that build follows his change.
 
 Drafted from the CED source file, `docs/UNIT-8-DEEP-AUDIT.md` (kept where it agrees with the CED), the
@@ -152,10 +152,21 @@ origins to have profound effects on economic, political, social, and cultural as
 
 ### 8.7 Global Resistance to Established Power Structures After 1900
 
-- **Story spine (proposal):** some people answered a violent century with nonviolence, some governments with
-  more force, and some movements by attacking civilians.
-- **Reasoning move:** Causation (pp. 141 and 142), answering LO I. Suggested skill 2.B.
-- **This topic owns:** KC-6.2.V, KC-6.2.V.A, KC-6.2.V.C and KC-6.2.V.D.
+- **Story spine (built 2027-01-01, `docs/TOPIC-8-7-STORY-DRAFT.md`):** in a century of war, people and states answered
+  power and conflict in different ways. Some refused, without violence. Some states crushed, and the conflict grew. Some
+  movements attacked civilians. Each answer had causes, and each one caused something, often not what it wanted.
+- **The thread:** one date, 11 September, in 1906 (Johannesburg), 1973 (Santiago) and 2001 (New York and Washington). The
+  lesson says that the shared date is a coincidence.
+- **Reasoning move:** Causation (pp. 141 and 142), answering LO I. Suggested skill 2.B, Sourcing and Situation (p. 151).
+- **This topic owns:** KC-6.2.V, KC-6.2.V.A, KC-6.2.V.C and KC-6.2.V.D. Gandhi, King and Mandela are in the Key Concept
+  itself. All six of the CED's optional examples appear; Chile, Shining Path and Al-Qaeda carry the most.
+- **Bridge only:** the Salt March (7.5) and India's independence (8.5); the Non-Aligned Movement (8.2); the superpowers'
+  arms race and proxy wars (8.3); the Soviet war in Afghanistan (8.8); Pinochet's economics (9.4); the end of apartheid
+  and the US civil rights laws (9.5).
+- **Takes from 8.6:** 8.6 was not built when 8.7 was. Its build should end on governments that want control and people who
+  push back, which is where 8.7 begins.
+- **Hands to 8.8:** "The Soviet Union had one of the largest armies on earth, and it was losing a war in Afghanistan. How
+  does a superpower with all those weapons fall apart?"
 
 ### 8.8 End of the Cold War
 
