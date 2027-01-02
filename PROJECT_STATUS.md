@@ -135,7 +135,7 @@ Full report: [`docs/beintheroom-theme-audit.md`](docs/beintheroom-theme-audit.md
 | Renderer config | `assets/data/lesson-8-6-renderer-config.js` | DONE |
 | First & 10 reading | `unit-8/first-and-10-topic-8-6-newly-independent-states.html` | DONE |
 | First & 10 capture wrapper | `unit-8/first-and-10-topic-8-6-newly-independent-states-capture.html` | DONE |
-| BeInTheRoom scenario | `beintheroom/unit-8/line-through-punjab.html` | DONE |
+| BeInTheRoom scenario | `beintheroom/unit-8/before-the-water.html` | DONE |
 | Unit 8 index link | `unit-8/index.html` (Topic 8.6 card href updated) | DONE |
 
 **Dual-LO topic structure:** Topic 8.6 carries two thematic focus / LO pairs, GOV / LO G (boundary redrawing → new states + conflict/displacement: KC-6.2.III.A.i and KC-6.2.III.A.ii) and ECN / LO H (economic changes and continuities from decolonization: KC-6.3.I.C with all four illustrative examples verbatim, and KC-6.2.III.B with all three illustrative examples verbatim). Both pairs are represented in `lesson-8-6-newly-independent-states.js` `collegeBoardKeyConcepts` array (8 entries) and reproduced verbatim in `lesson-8-6-renderer-config.js` (RUNTIME-AUTHORITATIVE). Renderer constraint finding: `normalizedKeyConcepts()` iterates the full array with no entry-count limit; both pairs and all examples render via standard `cb-card` elements with no renderer modification required.

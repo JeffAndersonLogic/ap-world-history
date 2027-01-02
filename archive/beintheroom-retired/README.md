@@ -12,3 +12,7 @@ Nothing in the site links them and no generator writes them.
   January 1950, in the older room format, and its choices retold the reading. Replaced by
   Yes or No (`beintheroom/unit-8/yes-or-no-senegal.html`), a party meeting in Senegal eight
   days before the vote of 28 September 1958, written for the rebuilt topic.
+- `line-through-punjab.html` (Topic 8.6, retired 2027-01-01). It put students beside Cyril Radcliffe in
+  1947, in the older room format, and its choices retold the reading. Replaced by Before the Water
+  (`beintheroom/unit-8/before-the-water.html`), a farm family in Mirpur, Pakistan, whose valley will be
+  covered by the lake of the Mangla Dam, written for the rebuilt topic.

@@ -41,7 +41,8 @@ jobs:
   source:
     name: Verify staged image candidates
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    # Commons rate-limits a runner; the search waits and asks again, which takes time.
+    timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
 

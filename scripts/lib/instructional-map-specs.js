@@ -2055,18 +2055,43 @@ module.exports = [
   {
     id: 'topic-8-6',
     code: 'Topic 8.6',
-    title: 'Newly Independent States, 1947-1965',
-    subtitle: 'Topic 8.6 \u00b7 The problems independence did not solve',
+    title: 'Who Holds the Keys?',
+    subtitle: 'New borders, new owners and old ties, 1947 to 1975',
+    outlines: 'countries',
     highlights: [
-      { zone: 'southAsia', label: 'PARTITION', tone: 'plum', legend: 'Partition of India, 1947: mass displacement and violence' },
-      { zone: 'swAsia', label: 'ISRAEL & PALESTINE', tone: 'slate', legend: '1948: the state of Israel and Palestinian displacement' },
-      { zone: 'egypt', label: 'ASWAN & SUEZ', tone: 'gold', legend: 'Egypt: Suez nationalized 1956, Aswan High Dam built' },
-      { zone: 'eastAfrica', label: 'AFRICAN SOCIALISM', tone: 'sage', legend: 'Tanzania: the Arusha Declaration, 1967' },
-      { zone: 'westAfrica', label: 'BORDERS INHERITED', tone: 'sand', legend: 'Colonial borders kept, cutting across communities' },
-      { zone: 'britain', label: 'MIGRATION', tone: 'bronze', legend: 'Migration from former colonies to the metropole' }
+      // Drawn one by one, so that the lines of 1947 show between them.
+      { zone: [79, 22, 8, 10], countries: ['India'], label: '', tone: 'gold' },
+      { zone: [69, 30, 6, 6], countries: ['Pakistan'], label: '', tone: 'sky' },
+      { zone: [90, 24, 2, 2], countries: ['Bangladesh'], label: '', tone: 'sky' },
+      { zone: [35, 31.5, 1, 1], countries: ['Israel'], label: '', tone: 'gold' },
+      { zone: [105, 12.5, 3, 3], countries: ['Cambodia'], label: '', tone: 'gold' },
+      { zone: [30, 27, 4, 4], countries: ['Egypt'], label: '', tone: 'sage' },
+      { zone: [80.7, 7.5, 1, 1], countries: ['Sri Lanka'], label: '', tone: 'sage' },
+      { zone: [35, -6, 4, 4], countries: ['Tanzania'], label: '', tone: 'sage' }
+    ],
+    points: [
+      { at: [74.3, 31.5], label: 'Lahore', note: 'Partition, 1947', side: 'right', labelAt: [88, 44] },
+      { at: [35.2, 31.8], label: 'Jerusalem', note: 'war, 1948', side: 'right', labelAt: [44, 40], dot: 0 },
+      { at: [105, 12.5], label: 'Cambodia', note: 'independent, 1953', side: 'right', labelAt: [108, 27], dot: 0 },
+      { at: [32.9, 24], label: 'Aswan', note: 'the High Dam, 1970', side: 'left', labelAt: [14, 12] },
+      { at: [80.7, 7.5], label: 'Sri Lanka', note: 'tea estates, 1975', side: 'right', labelAt: [86, -6], dot: 0 },
+      { at: [35, -6], label: 'Tanzania', note: 'the Arusha Declaration, 1967', side: 'right', labelAt: [46, -16], dot: 0 }
     ],
     flows: [
-      { from: 'southAsia', to: 'britain', label: 'migration to the former metropole', bow: 0.22 }
-    ]
+      { from: [72, 30], to: [-0.1, 52.5], via: [[50, 57]], tone: 'plum', label: 'South Asians to Britain' },
+      { from: [3, 36.5], to: [2.4, 47.5], tone: 'plum', label: 'Algerians to France' },
+      { from: [122, 14], to: [176, 27], tone: 'plum', label: 'Filipinos to the United States' },
+      // Arrow 3 again, coming in from the left edge (no label, so no second badge).
+      { from: [-180, 28.5], to: [-121.5, 36.5], tone: 'plum', bow: -0.06 }
+    ],
+    legend: [
+      { kind: 'area', tone: 'gold', text: 'New states: India, Israel and Cambodia' },
+      { kind: 'area', tone: 'sky', text: 'A new state in two parts, cut out of British India: Pakistan' },
+      { kind: 'area', tone: 'sage', text: 'The government took charge of the economy' },
+      { kind: 'flow', step: 1, tone: 'plum', text: 'South Asians to Britain' },
+      { kind: 'flow', step: 2, tone: 'plum', text: 'Algerians to France' },
+      { kind: 'flow', step: 3, tone: 'plum', text: 'Filipinos to the United States' }
+    ],
+    note: 'Drawn from modern outlines. Pakistan had two parts until 1971; the eastern one is now Bangladesh. Arrows are not routes; arrow 3 runs off the right edge and in from the left. India\'s government also took charge of banks, in 1969.'
   }
 ];

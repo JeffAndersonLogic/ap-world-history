@@ -3,36 +3,16 @@
 /**
  * Topic 8.6, Newly Independent States: the deep reading.
  *
- * Why this exists. The success criteria ask how boundary redrawing created new
- * states, how it produced conflict and displacement in the Partition of India
- * and in the creation of Israel, and for two examples of governments guiding
- * economic life plus one migration pattern. The First & 10 names all of it. What
- * a survey cannot do is explain why a border produces a mass movement of people,
- * which is a question about administration and fear rather than about ancient
- * hatred, and why almost every new government chose state-led development, which
- * is a question about what a colonial economy left behind.
+ * Rewritten 2027-01-01 from docs/TOPIC-8-6-STORY-DRAFT.md, for the topic rebuild. It follows
+ * three real keys and one journey without a return: Lahore 1947, Jerusalem 1948, Baghdad 1951
+ * and Nubia 1964. Each section rests on one person's account, and says whose it is.
  *
- * The organizing argument: independence transferred sovereignty much faster than
- * it transferred capacity, and both halves of this chapter are consequences of
- * that gap. A border drawn in five weeks by a commission with no enforcement, and
- * an economy built to export two commodities to one buyer, are the same problem
- * in two forms.
- *
- * Three things carried deliberately:
- *
- *   1. Partition violence explained mechanically: an uncertain line, a five-week
- *      timetable, an army being divided at the same moment, and the resulting
- *      rational fear of being on the wrong side when the announcement came. That
- *      is a far better answer than religious antagonism, and it is supported by
- *      the timing of the violence relative to the award's publication.
- *   2. Israel and Palestine handled as the politically live subject it is:
- *      the sequence of documented events, both national claims stated as their
- *      holders stated them, contested figures given as ranges, and the Israeli
- *      new historians' debate named as a live scholarly argument.
- *   3. State-led development explained by inheritance rather than ideology, which
- *      is why Nasser, Nyerere, Indira Gandhi and Bandaranaike, who agreed on very
- *      little else, all did versions of the same thing.
+ * What it adds to the First & 10: the two tellings of the grandmother's keys, and the empty
+ * house in Delhi that her daughter's family moved into; the second set of keys in Jerusalem;
+ * one boy's road from Baghdad to a tent in Israel; and a last walk through a Nubian village.
  */
+
+const n = (x) => `<span class="num">${x}</span>`;
 
 module.exports = {
   topicKey: 't8-6',
@@ -40,226 +20,207 @@ module.exports = {
   sourceFile: 'deep-reading-topic-8-6-newly-independent-states.html',
   lessonFile: 'lesson-8-6-newly-independent-states.html',
 
-  docTitle: 'BeHistorical | Deep Reading | Topic 8.6: The Line, and the People on It',
+  docTitle: 'BeHistorical | Deep Reading | Topic 8.6: Three Keys and a One-Way Ticket',
   eyebrow: 'Topic 8.6 &nbsp;·&nbsp; Deep Reading &nbsp;·&nbsp; AP World History: Modern',
-  titleHtml: 'The Line, and the People <em>on It</em>',
-  deck: `Independence transferred sovereignty far faster than it transferred capacity. This chapter takes the two places that gap shows most clearly: a border drawn in five weeks with no plan for the people it cut through, and an economy built to sell two commodities to one buyer, now expected to fund a nation.`,
-  meta: ['Four sections', 'Two partitions, then the economics', 'Read alongside the First & 10'],
-  footerNote: 'Topic 8.6 &nbsp;·&nbsp; The Line, and the People on It &nbsp;·&nbsp; Companion to the First &amp; 10',
+  titleHtml: 'Three Keys and a <em>One-Way Ticket</em>',
+  deck: `Big numbers are hard to picture. Fourteen and a half million people. Seven hundred thousand people. This chapter goes the other way. It follows four families, one at a time, out of four front doors. Each of them left because a government, a border or a war had changed the country around the house. Ask the same things of each one: who decided, what did they take, and who had the house afterward?`,
+  meta: ['Four sections', 'Lahore, Jerusalem, Baghdad, Nubia', 'Read alongside the First & 10'],
+  footerNote: 'Topic 8.6 &nbsp;·&nbsp; Three Keys and a One-Way Ticket &nbsp;·&nbsp; Companion to the First &amp; 10',
 
   howTo: {
     heading: 'How to Use This',
-    intro: `Sections 01 and 02 are the two displacement cases the success criteria name, and they are built to be compared rather than narrated. Sections 03 and 04 are the economic half, which most students underweight and which the third criterion asks for directly.`,
+    intro: `Each section rests on one person's memory, and tells you whose. One memory cannot prove what happened to millions of people. It can show you what to ask about them. You do not have to read all four.`,
     steps: [
-      `<b>01 Partition:</b> why an uncertain line on a five-week timetable produces mass movement.`,
-      `<b>02 Palestine and Israel:</b> the sequence, both national claims, the contested figures, and the live scholarly argument.`,
-      `<b>03 State-led development:</b> why almost every new government chose it, and what it did.`,
-      `<b>04 Migration to the metropole:</b> how empire continued as a set of routes after it ended as a territory.`,
-      `<b>Then the closing section</b>, which turns all of it into comparison sentences you can write.`
+      `<b>01 The key that was told twice:</b> Lahore, ${n(1947)}, and a house in Delhi.`,
+      `<b>02 Two sets of keys:</b> Jerusalem, ${n(1948)}.`,
+      `<b>03 The one-way ticket:</b> Baghdad, ${n(1950)}.`,
+      `<b>04 The last look:</b> Nubia, ${n(1964)}.`,
+      `<b>Then the closing section</b>, which shows how to put a change and a continuity in one argument.`
     ]
   },
 
   empires: [
-    // ── 01 ────────────────────────────────────────────────────────────────────
     {
-      id: 'partition',
+      id: 'lahore',
       num: '01',
       accent: 'gold',
-      name: 'Partition: A Border Nobody Could See',
-      navLabel: 'Partition of India',
-      dates: '1940 to 1948 &nbsp;·&nbsp; The Lahore Resolution to the end of the first Kashmir war',
-      thesis: `The violence of <span class="num">1947</span> is usually explained by religious antagonism, which had existed for centuries without producing anything on this scale. The mechanism that produced the scale was administrative: a line drawn in secret, published two days after independence, with no agreed population transfer and with the army that might have protected people being divided at the same moment.`,
+      name: 'The Key That Was Told Twice',
+      navLabel: 'Lahore',
+      dates: 'August 1947 &nbsp;·&nbsp; Lahore and Delhi',
+      thesis: `A family story can change each time it is told and still tell you something true.`,
       parts: [
         {
-          heading: 'How the decision was reached',
+          heading: 'Two tellings',
           blocks: [
-            { p: `The <span class="kt">Muslim League</span>, founded in <span class="num">1906</span>, argued through the <span class="num">1930</span>s that Muslims would be a permanent minority in an independent India governed by majority rule, and its Lahore Resolution of <span class="num">1940</span> called for independent states in the Muslim-majority areas of the northwest and northeast. Under Muhammad Ali Jinnah the League's electoral position strengthened sharply during and after the war, and by <span class="num">1946</span> it was able to claim, on the basis of that year's elections, to speak for most Muslim voters.` },
-            { p: `Congress, and Nehru in particular, wanted a single strong federal state and rejected the constitutional arrangements that might have held one together with substantial provincial autonomy. Communal violence in Calcutta in August <span class="num">1946</span> and in Bihar and elsewhere afterward killed thousands and convinced many on all sides that a unitary settlement had become impossible. Lord Mountbatten, arriving as viceroy in March <span class="num">1947</span>, moved the date of British withdrawal forward from June <span class="num">1948</span> to August <span class="num">1947</span>, which compressed everything that follows.` }
+            { p: `The writer Ritu Menon has told the story of her grandmother more than once. In ${n(2017)}, in a newspaper, she wrote that her grandmother had been told to leave Lahore and had refused. The city, she believed, would surely go to India. Only after the rioting began, and it became clear that it might not, did she go. She "locked up her house, tucked her keys into her waist and walked out."` },
+            { p: `In another essay the keys do not go with her. She leaves behind a year's supply of grain, jars of pickles, all her clothes, and, with a neighbor, "her house keys." She says that she will "return soon."` },
+            { p: `Which is right? Perhaps both are. She may have had the keys at her waist as she walked out, and handed them over at a neighbor's door. We cannot tell. Menon was not there. She is telling what her family told her. But look at what stays the same in both. She left a year's supply of food in the house, and she thought that she would be back.` },
+            { note: { kind: 'howknow', label: 'How we know', html: `When two tellings of one story differ, do not throw both away. List what changes and what does not. The part that does not change is often the part that mattered most to the family.` } }
           ]
         },
         {
-          heading: 'The mechanism of the violence',
+          heading: 'The other empty house',
           blocks: [
-            { p: `Cyril Radcliffe, a British lawyer who had never been to India, chaired the two boundary commissions and arrived in July <span class="num">1947</span>. He had about five weeks, outdated census and land records, and deadlocked commissions in which the Congress and League nominees could not agree, which left the decisions to him. His awards, dividing Punjab and Bengal, were completed before independence and published on 17 August <span class="num">1947</span>, two days after it.` },
-            { p: `Now state the mechanism precisely, because this is what a checkpoint rewards. If you live in a district and do not know which country it will be in, and you know that being on the wrong side may leave you a minority in a new state with no protection, then leaving before the announcement is a rational decision, and so is attacking the neighbors you expect to be protected by the other side. Uncertainty about the line, not certainty about it, is what produced the movement, and the withholding of the award until after independence maximized that uncertainty at the exact moment the state was weakest.` },
-            { p: `Three further conditions turned movement into massacre. The Indian Army, the only force capable of protecting refugee columns across the whole area, was itself being divided between the two new states, and its units were being reassigned by religion at the same time. The princely states had to choose which country to join, which left Kashmir's status unresolved and produced war between India and Pakistan within months. And the new governments were days old, with divided civil services, split treasuries and no administrative capacity to manage a migration of this size.` },
-            { p: `The scale is very large and genuinely uncertain. Estimates of the number of people displaced run from roughly ten to twenty million, and estimates of deaths from several hundred thousand to around two million. Both ranges reflect the absence of reliable registration during the movement itself and the political stakes attached to the numbers in both countries. Use a range and say why it is one.` },
-            { note: {
-              kind: 'howknow',
-              label: 'How we know: the boundary papers, and the silence around them',
-              html: `The formal record of Partition is unusually good and unusually narrow. Commission proceedings, the Radcliffe awards themselves, viceregal correspondence and Cabinet papers survive, and they document the timetable, the disagreements and the decision to withhold publication. What they do not document is the experience, because the violence happened where the state was absent, which is the point. Much of what historians know about that comes from oral history projects collected decades later, from refugee registration records and from contemporary press reporting, all of which have known problems: memory recorded fifty years on is shaped by everything that happened since, and the press on both sides was partisan. Radcliffe himself destroyed his working papers. The honest position is that the administrative history is firm and the human history is reconstructed from imperfect sources, which is exactly why the casualty figures are a range.`
-            } }
+            { p: `After Lahore she had no home of her own. She lived with one son and then with the other, and moved when they moved. She had run a large house as she chose. Now, her granddaughter wrote, "she no longer had control of her life." Her advice to the girl was always the same: "earn your own money."` },
+            { p: `There is another house in this story. One of the grandmother's daughters came to live in Delhi, in a <i>haveli</i>, a large old house built around a courtyard. Menon calls it "abandoned." She does not say who had left it. In those months many thousands of Muslim families were leaving Delhi for Pakistan, and refugees from Pakistan were moving into the houses that they left.` },
+            { p: `So one family lost a house in one city and found a roof in another, and the roof had belonged to somebody else. The government of each new country made rules about such houses. In the end, for most families, the move was for good, and the keys no longer mattered.` }
           ]
         }
       ],
       useThis: {
-        tool: `Uncertainty about a border as a cause of flight. <em>The mechanism is that a population which does not know which state it will wake up in, and expects no protection if it guesses wrong, has a rational reason to leave pre-emptively and a rational fear of the neighbors it expects to be protected by the other side. Withholding the Radcliffe award until two days after independence maximized that uncertainty at the moment state capacity was lowest.</em>`,
-        limit: `It is an explanation of scale and timing, not of the existence of communal conflict, which had a long prior history including the killings in Calcutta in August 1946. The mechanism explains why 1947 was catastrophic rather than merely violent.`,
-        comparison: `Against <em>Palestine</em> in section 02: both are British-administered territories partitioned on a compressed timetable with no enforcement mechanism, and both produced mass displacement and a war within a year. The difference is that in India two successor states existed and accepted the line as a line, while in Palestine the partition plan was rejected by the Arab states and by the Palestinian leadership and no agreed boundary ever came into effect.`
+        tool: `Two houses, one line. For any family that moved in ${n(1947)}, ask about two houses: the one that they left, and the one that they came to. Who was in each of them a year later?`,
+        limit: `This was a family with a large house, servants and relatives in Delhi. Millions of people had none of these. Hundreds of thousands lived in camps, some of them for years.`,
+        comparison: `Compare section ${n('02')}. There, too, somebody was asked to look after the keys.`
       },
       terms: [
-        ['Muslim League', 'Founded 1906, its 1940 Lahore Resolution called for independent states in Muslim-majority regions, and it claimed a mandate from the 1946 elections.'],
-        ['Radcliffe Line', 'The boundary awards dividing Punjab and Bengal, drawn in about five weeks and published on 17 August 1947, two days after independence.'],
-        ['Partition', 'The division of British India into India and Pakistan in August 1947, accompanied by mass displacement estimated at ten to twenty million people.'],
-        ['Princely states', 'The territories under Indian rulers who had to choose a successor state at independence, leaving Kashmir’s status unresolved and producing immediate war.'],
-        ['Communal violence', 'Organized attacks between religious communities, present before 1947 and multiplied by the uncertainty and administrative collapse of that year.']
+        ['Partition', 'Dividing one land into separate states.'],
+        ['Haveli', 'A large old house in South Asia, built around a courtyard.'],
+        ['Refugee', 'A person who has been forced to leave their home or country.']
       ]
     },
 
-    // ── 02 ────────────────────────────────────────────────────────────────────
     {
-      id: 'palestine',
+      id: 'jerusalem',
       num: '02',
       accent: 'rust',
-      name: 'Palestine: A Mandate That Ended Without a Settlement',
-      navLabel: 'Palestine and Israel',
-      dates: '1917 to 1949 &nbsp;·&nbsp; The Balfour Declaration to the armistice agreements',
-      thesis: `Britain held Palestine under a League mandate and had made commitments that could not all be kept. When it withdrew in <span class="num">1948</span> with no agreed settlement, the result was a war whose outcome created one state and displaced most of the Arab population of the territory that became it.`,
+      name: 'Two Sets of Keys',
+      navLabel: 'Jerusalem',
+      dates: 'January to April 1948 &nbsp;·&nbsp; Qatamon, Jerusalem',
+      thesis: `A neighborhood does not empty in a day. It empties one family at a time, and each one that goes makes it harder for the next to stay.`,
       parts: [
         {
-          heading: 'The sequence',
+          heading: 'The first set of keys',
           blocks: [
-            { p: `In <span class="num">1917</span> the British government issued the Balfour Declaration, stating support for the establishment in Palestine of a national home for the Jewish people, with the proviso that nothing should prejudice the civil and religious rights of the existing non-Jewish communities. Britain had also made commitments during the war to Arab leaders about postwar Arab independence, and had separately agreed with France on a division of the region. Palestine became a British mandate under Article 22, of the class described as provisionally close to independence, and the mandate text incorporated the national home commitment.` },
-            { p: `Jewish immigration grew through the interwar decades, rising sharply in the <span class="num">1930</span>s as persecution in Europe intensified, and land purchase and settlement grew with it. Arab opposition grew in parallel, reaching a general revolt from <span class="num">1936</span> to <span class="num">1939</span> that Britain suppressed with considerable force and that ended with a policy restricting Jewish immigration at precisely the moment escape from Europe became most urgent. After <span class="num">1945</span>, with the scale of the Holocaust known, pressure for admission of Jewish survivors was intense, Jewish paramilitary organizations attacked British forces and installations, and the British government referred the question to the United Nations.` },
-            { p: `In November <span class="num">1947</span> the UN General Assembly recommended partition into a Jewish state, an Arab state and an international zone for Jerusalem. The Jewish Agency accepted the plan; the Arab Higher Committee and the Arab states rejected it, on the argument that a majority-Arab territory was being divided without the consent of its majority. Fighting between the communities began immediately. Britain ended the mandate on 14 May <span class="num">1948</span>, Israel declared independence the same day, and armies from Egypt, Transjordan, Syria, Iraq and Lebanon entered the conflict. By the armistice agreements of <span class="num">1949</span> Israel held substantially more territory than the partition plan had allotted, Egypt held Gaza and Transjordan held the West Bank, and no Arab state of Palestine came into existence.` }
+            { p: `Qatamon was a neighborhood of stone houses and gardens in the west of Jerusalem. Most of the people there were Palestinian Arabs, many of them Christians. Ghada Karmi, who was eight, lived there with her parents, her sister, her brother and a dog called Rex.` },
+            { p: `In the winter of ${n(1948)} the fighting between Jews and Arabs came into their streets. In early January Jewish fighters blew up a hotel close by. Families began to go. One of them belonged to Emily, a good friend of Ghada's mother. Before she left, she gave the Karmis the keys to her house, which was in a safer street, in case they needed it. "It will be over," Emily told her friend. "It must end soon, and we'll be back."` },
+            { p: `By the end of March the Karmis were sleeping on the floor most nights. Shells and bullets kept them awake.` }
           ]
         },
         {
-          heading: 'The displacement, and the argument about it',
+          heading: 'The second set',
           blocks: [
-            { p: `Roughly 700,000 Palestinian Arabs left or were driven from the territory that became Israel, out of a total Arab population of the mandate somewhat over a million. They were not permitted to return, and the event is known in Arabic as the Nakba, the catastrophe. For the Jewish national movement the same year is the achievement of a state after decades of effort and three years after the Holocaust, and the survival of that state against invading armies. Both of those are accurate descriptions of what happened, held by people with reasons, and a student writing about <span class="num">1948</span> should be able to state each one as its holders state it.` },
-            { p: `What historians argue about is the mechanism of the displacement, and it is a live argument rather than a settled one. From the <span class="num">1980</span>s, as Israeli state archives from the period were opened, a group of scholars often called the new historians re-examined the standard account that the Arab population had left voluntarily or at the instruction of Arab leaders. Their work documented expulsions by Israeli forces in a number of localities, alongside flight caused by fear, by the collapse of local administration and by the fighting itself. The debate since has been about proportion, intent and whether a coordinated plan existed, and the participants disagree with each other as much as with the earlier account. Cite it as an open scholarly question with an evidentiary basis, which is what it is.` },
-            { note: {
-              kind: 'misconception',
-              label: 'Common mistake to avoid',
-              html: `Two errors, in opposite directions, and both are common. The first is treating the conflict as ancient and religious, so that <span class="num">1948</span> becomes the latest round of something eternal. The documented dispute is about a specific territory and dates from the late nineteenth and early twentieth centuries, and the mandate period is where its terms were set. The second is writing as though one national claim is self-evidently the only real one. In an AP essay, describe what was done and by whom, use the dates and the documents, give contested figures as ranges, and represent each national movement's aims as its own participants stated them. That is not neutrality for its own sake, it is the same evidentiary standard this chapter applies to Partition, and it produces a better answer than advocacy in either direction.`
-            } }
+            { p: `On ${n(9)} April Jewish fighters attacked Deir Yassin, a village on the edge of the city, and killed about a hundred people, women and children among them. The news went from house to house. "It's not safe here any more," Ghada's father told the family, "not after Deir Yassin."` },
+            { p: `Late that month a taxi came. Ghada's mother had packed a few summer clothes. "We won't be gone for long," she kept saying. She gave her own house key to Fatima, who had worked for the family for years. Ghada's father planned to take them to Damascus, in Syria, and be back at work in two or three days. "Mind you look after the house until I come back," he told Fatima. Ghada wanted to run in for her teddy bear. There was no time. The dog stayed, too.` },
+            { p: `They never saw Fatima again. Her village fell that summer, and she became a refugee herself. Israel held the west of the city, and the families who had left it could not come home. Years later, as an adult, Ghada Karmi found the house. Other people were living in it. When somebody asked her how that had felt, she said: "The people who we were at that time were dead."` },
+            { note: { kind: 'misconception', label: 'Common mistake to avoid', html: `Do not write that Palestinians "sold" or "gave up" these houses in ${n(1948)}, and do not write that every family was marched out by soldiers. Some were driven out. Others, like this one, fled from the fighting and from what they had heard, and were then not allowed back. A strong answer can hold both.` } }
           ]
         }
       ],
       useThis: {
-        tool: `Withdrawal without a settlement. <em>The mechanism is that a departing power can transfer sovereignty or it can leave a contested territory with no agreed successor, and the second produces war, because two organized national movements with incompatible claims are left to determine the outcome by force. Britain ended the mandate on a fixed date with the UN plan rejected by one side and no enforcement provided by anyone.</em>`,
-        limit: `The framework does not settle the causal questions inside 1948, above all the mechanism of the Palestinian displacement, which remains an active scholarly dispute drawing on archives that continue to be opened and reassessed.`,
-        comparison: `Against <em>Partition</em> in section 01: both are British withdrawals from a mandate or a colony on a fixed date, both produce mass displacement within months, and the instructive difference is that India and Pakistan both accepted the boundary as a boundary and organized states around it, while in Palestine the plan was rejected and the eventual lines were armistice lines rather than agreed borders, which is why one dispute produced a permanent frontier and the other did not.`
+        tool: `Order the reasons by date. January: a bomb, and the first neighbors go. February and March: more go. April: news of a massacre. Late April: a taxi. Which one was the last straw, and would it have been enough alone?`,
+        limit: `Karmi wrote this as an adult, more than fifty years later, and she speaks for the Palestinian cause. Her family could not even agree on the day that they left. Use it as good evidence of how leaving felt, and look to other sources for dates and numbers.`,
+        comparison: `Compare section ${n('03')}. In the same years Jewish families were leaving an Arab city. What is alike about the two, and what is not?`
       },
       terms: [
-        ['Balfour Declaration', 'The 1917 British statement of support for a Jewish national home in Palestine, with a proviso about the rights of existing communities.'],
-        ['UN partition plan', 'The November 1947 General Assembly recommendation to divide the mandate, accepted by the Jewish Agency and rejected by the Arab states and leadership.'],
-        ['Nakba', 'The Arabic term, meaning catastrophe, for the displacement of roughly 700,000 Palestinian Arabs during the 1948 war and their inability to return.'],
-        ['Armistice lines', 'The 1949 ceasefire boundaries, which were not agreed international borders and left no Arab state of Palestine in existence.'],
-        ['New historians', 'The Israeli scholars who from the 1980s reassessed 1948 using newly opened state archives, opening a debate about the causes of the displacement that remains active.']
+        ['Nakba', 'Arabic for "catastrophe." What Palestinians call the loss of their homes and their country in 1948.'],
+        ['Displacement', 'Being forced out of your home.']
       ]
     },
 
-    // ── 03 ────────────────────────────────────────────────────────────────────
     {
-      id: 'development',
+      id: 'baghdad',
       num: '03',
-      accent: 'iron',
-      name: 'Why Almost Every New Government Ran the Economy',
-      navLabel: 'State-led development',
-      dates: '1956 to 1977 &nbsp;·&nbsp; Suez nationalization to the end of the Indian Emergency',
-      thesis: `State-led development was not primarily an ideological preference. It was the response to a specific inheritance: an economy organized to export one or two raw materials to the former colonial power, with almost no domestic industry, very little private capital and a tiny trained professional class.`,
+      accent: 'sage',
+      name: 'The One-Way Ticket',
+      navLabel: 'Baghdad',
+      dates: '1950 &nbsp;·&nbsp; Baghdad and Israel',
+      thesis: `One government said, "You may go, but you may not come back." Another said, "Welcome," and had only a tent to offer.`,
       parts: [
         {
-          heading: 'The inheritance and the logic',
+          heading: 'A very old community',
           blocks: [
-            { p: `A colonial economy was built to serve the metropole, which meant railways running from a mine or a plantation to a port rather than between the country's own cities, banks and shipping owned abroad, processing and manufacturing done in the imperial country, and education systems that had trained clerks rather than engineers. A government inheriting that in <span class="num">1957</span> or <span class="num">1960</span> faced a specific problem: the world price of its export commodity was set elsewhere and moved without warning, and the manufactured goods it needed had to be bought in hard currency it earned only by selling that commodity.` },
-            { p: `The strategy almost everyone adopted is <span class="kt">import substitution industrialization</span>. Put tariffs on imported manufactures, use the protected market to build domestic industry, and use state investment to do it because no domestic private sector had the capital. Attach to that the nationalization of foreign-owned assets, which brings the revenue stream home and is politically popular for the obvious reason that foreign ownership was the visible face of the old arrangement. That is the logic, and it explains why governments of very different politics did versions of the same thing.` },
-            { p: `<b>Nasser in Egypt</b> nationalized the Suez Canal Company in <span class="num">1956</span> to fund the Aswan High Dam, then nationalized banks, insurance and large industry in the early <span class="num">1960</span>s, alongside land reform capping holdings. <b>Nyerere in Tanzania</b> set out ujamaa, a distinctively African socialism built on the idea of the extended family, in the Arusha Declaration of <span class="num">1967</span>, nationalizing banks and major firms and, from the early <span class="num">1970</span>s, moving scattered rural households into planned villages. <b>Indira Gandhi in India</b> nationalized the major commercial banks in <span class="num">1969</span> and deepened the planning and licensing system her father's governments had built. <b>Sirimavo Bandaranaike in Ceylon</b>, who in <span class="num">1960</span> became the first woman to head a government anywhere in the modern world, continued a program of nationalization and import substitution.` }
+            { p: `Jews had lived in Iraq for more than ${n('2,000')} years. In the early ${n('1900s')} many did well there, as traders, doctors, musicians and officials. Then it got worse. In June ${n(1941)} a mob in Baghdad killed more than a hundred Jews in two days. One of those who lived through it was a baby, Farouk Sayig, whose parents hid with their neighbors.` },
+            { p: `After ${n(1948)}, when Iraq's army fought in the war against Israel, many Iraqis treated their Jewish neighbors as enemies. Jews were arrested. Many lost their jobs. In March ${n(1950)} the government passed a law: a Jew could leave Iraq, if he or she gave up being an Iraqi citizen, and could never return.` },
+            { p: `At first only a few signed up. The first planes left that May. Within a year more than ${n('100,000')} people had signed.` }
           ]
         },
         {
-          heading: 'What it achieved, and what it did not',
+          heading: 'The line at the airport',
           blocks: [
-            { p: `Judgments here should be specific, because the record is mixed in ways that a single verdict flattens. Tanzania's villagization moved millions of people, in many cases under compulsion, and agricultural output and export earnings fell; over the same period literacy and access to basic health care and clean water rose substantially, and Nyerere kept the country from the ethnic fragmentation that afflicted several neighbors. India's planning system built heavy industry, a large scientific and technical establishment, and food self-sufficiency after the agricultural changes of the late <span class="num">1960</span>s, and it also produced a licensing regime that constrained growth for decades, which was substantially dismantled after <span class="num">1991</span>. Egypt's public sector delivered rapid early industrial growth and became a heavy fiscal burden.` },
-            { p: `Two structural problems recur and are worth naming. Import substitution builds industries behind tariffs that protect them from the competition that would have made them efficient, so the protected sector often stays uncompetitive and stays protected. And a state that owns the economy owns the patronage in it, which in several countries strengthened one-party rule: Nkrumah's Ghana, Nyerere's Tanzania and Indira Gandhi's Emergency of <span class="num">1975</span> to <span class="num">1977</span> are all cases where economic direction and political concentration grew together, though the severity varied enormously and the Emergency ended when its author called an election and lost it.` },
-            { note: {
-              kind: 'howknow',
-              label: 'How we know: development statistics are real evidence and need handling',
-              html: `National accounts, five-year plan documents, World Bank and UN data series and census records make this the best-quantified section of Unit 8. Three cautions apply. Early postcolonial statistical services were often thin, so figures for the <span class="num">1960</span>s carry wide error margins that later publication tidies away. Governments reported their own performance, and the Topic 8.4 chapter shows what that incentive can do. And the choice of indicator carries an argument: measuring by output growth and measuring by literacy, infant mortality and life expectancy can rank the same countries in opposite orders, which is why Tanzania looks like a failure on one set of numbers and a partial success on another. Say which measure you are using.`
-            } }
+            { p: `Farouk was ten when his family left. "We took a taxi to the airport and I remember that there was a very long line at the entrance," he said. "We barely had anything on us, no money or gold, because we didn't have anything." The family was poor. The plane broke down on the way, and they waited in Cyprus for two days.` },
+            { p: `In Israel they were given new names. Farouk Sayig became Baruch Meiri. They were also given a tent, in a transit camp with too little clean water. His father, a jeweler in Baghdad, was sent to do farm work. Then came a winter of storms. "The tent, which was our house, drifted into the Ayalon River," Baruch said, "and we were left with nothing."` },
+            { p: `Families who were still waiting in Baghdad lost more. In March ${n(1951)} a second law froze the property of everyone who had signed up to leave. People with shops and houses found that they could not sell them.` },
+            { p: `The Sayigs got a real house a few years later. The boy grew up, delivered newspapers and became a journalist. He told this story when he was eighty.` },
+            { p: `Not everyone tells it in the same way. Some Iraqi Jews remember that they longed to go to Israel. Others remember a country that they had loved and that had turned on them. Some were angry for years about the camps. Historians still argue about how much was fear, how much was hope, and how much was the work of governments and of Zionist groups who wanted the Jews of Iraq to come.` }
           ]
         }
       ],
       useThis: {
-        tool: `Import substitution as an answer to a colonial inheritance. <em>The mechanism is that an economy built to export one or two commodities and import all manufactures is exposed to price swings it cannot control, so a government raises tariffs to create a protected domestic market and invests state capital in industry because no private sector has enough, and nationalizes foreign-owned assets to capture the revenue and the political credit at once.</em>`,
-        limit: `Protection from competition often meant permanent inefficiency, and a state that owns the economy also owns its patronage, which in several countries reinforced single-party rule. Assess by naming the measure, since output growth and human development indicators rank these programs differently.`,
-        comparison: `Against <em>Topic 9.4</em> on the later turn to liberalization: the debt crises and structural adjustment programs of the 1980s were, in large part, the unwinding of this model under pressure from creditors. Knowing why states chose it in 1960 is what makes the reversal after 1980 legible as something other than a correction of an error.`
+        tool: `Push and pull. A push drives people out of a place, and a pull draws them to another. Sort what you have just read into the two. Then ask which ones a government made.`,
+        limit: `He told this at eighty, to a news agency, for an anniversary of the airlift. Use it for how leaving felt, and look elsewhere for numbers. Be careful with one more thing. It is tempting to add up two groups of refugees and call it even. They were different people, and neither had chosen the other's loss. Explain each movement by its own causes.`,
+        comparison: `Compare section ${n('01')}. India and Pakistan also had to house people who arrived with very little. Where did they put them?`
       },
       terms: [
-        ['Import substitution industrialization', 'Building domestic industry behind tariff protection to replace imported manufactures, the dominant postcolonial development strategy.'],
-        ['Nationalization', 'State takeover of foreign or private assets, which captures the revenue and answers the visible foreign ownership inherited from empire.'],
-        ['Ujamaa', 'Nyerere’s African socialism set out in the 1967 Arusha Declaration, including villagization that was widely coercive and reduced agricultural output.'],
-        ['Five-year plan', 'The state instrument for directing investment across sectors, used in India from 1951 and widely copied.'],
-        ['Commodity dependence', 'Reliance on one or two raw material exports whose world prices are set elsewhere, the structural problem state-led development was meant to solve.']
+        ['Resettlement', 'Being settled in a new home.'],
+        ['Citizen', 'A person who belongs to a country by law, with rights there.'],
+        ['Transit camp', 'A camp meant for a short stay. In Hebrew, <i>ma\'abara</i>.']
       ]
     },
 
-    // ── 04 ────────────────────────────────────────────────────────────────────
     {
-      id: 'migration',
+      id: 'nubia',
       num: '04',
-      accent: 'oxide',
-      name: 'Empire Ended as a Territory and Continued as a Route',
-      navLabel: 'Migration to the metropole',
-      dates: '1948 to 1975 &nbsp;·&nbsp; The Windrush arrival to the postwar migration settlements',
-      thesis: `The largest movement of people caused by decolonization was not out of the empires but into them, and it happened for three reasons operating together: labor shortage in the metropole, citizenship categories inherited from empire, and the language, qualifications and transport links that colonial rule had already built.`,
+      accent: 'gold',
+      name: 'The Last Look',
+      navLabel: 'Nubia',
+      dates: '1964 &nbsp;·&nbsp; Near Wadi Halfa, Sudan',
+      thesis: `No border moved here, and no war came. A new government wanted a dam, and the dam needed a valley.`,
       parts: [
         {
-          heading: 'The mechanism, in three parts',
+          heading: 'A dog called Lion',
           blocks: [
-            { p: `<b>Demand.</b> Western Europe after <span class="num">1945</span> was rebuilding with a shortage of workers, in construction, transport, textiles, foundries and the new public health services. Britain's National Health Service, founded in <span class="num">1948</span>, recruited nurses and doctors directly in the Caribbean and later in South Asia. Employers were not accepting migrants reluctantly; in several sectors they were advertising overseas.` },
-            { p: `<b>Legal category.</b> The British Nationality Act of <span class="num">1948</span> gave the status of citizen of the United Kingdom and Colonies to people across the empire and Commonwealth, with a right of entry. That is the specific legal fact that makes the postwar movement to Britain different from ordinary immigration: people arriving from Jamaica or from India in the <span class="num">1950</span>s were exercising a right they already held. The ship <em>Empire Windrush</em>, arriving in <span class="num">1948</span> with several hundred Caribbean passengers, became the symbol of the beginning. Algerians had a comparable position in relation to France, since Algeria had been administered as part of France itself. Filipino migration to the United States ran through a different route, shaped first by American colonial rule from <span class="num">1898</span>, then by military and nursing recruitment, and greatly enlarged by the American immigration reform of <span class="num">1965</span>.` },
-            { p: `<b>Prior connection.</b> Colonial education had taught the metropole's language, colonial qualifications were recognized there, shipping and later air routes already ran, and family and church networks formed quickly and then pulled others. Migration follows established channels, which is why the flows track the old imperial map so exactly: Caribbeans and South Asians to Britain, Algerians and West Africans to France, Indonesians to the Netherlands, and not the reverse combinations.` },
-            { p: `And then the political reaction, which is part of the history rather than an appendix to it. Britain restricted entry from the Commonwealth in stages from <span class="num">1962</span>, and public argument about immigration became a permanent feature of politics in Britain and France. The Topic 9.6 chapter follows what these communities did to the culture of the metropoles.` },
-            { note: {
-              kind: 'misconception',
-              label: 'Common mistake to avoid',
-              html: `Do not describe this migration as people fleeing poor countries for rich ones, which imports an explanation that does not fit the evidence and misses the causal point. The flows were channelled by empire, not by income gaps alone: there were poorer places than Jamaica whose people did not move to Britain in the <span class="num">1950</span>s, because they had no citizenship claim, no recruiter, no language in common and no shipping line. The accurate formulation is that colonial rule had built the legal categories, the qualifications, the language and the routes, so when postwar labor demand appeared, the movement ran along channels the empire had already cut. That is why this belongs under continuity in a continuity-and-change question.`
-            } }
+            { p: `Nubia lies along the Nile, across the border between Egypt and Sudan. Egypt's High Dam would turn it into the bottom of a lake. Egypt and Sudan agreed on that in ${n(1959)}, and nobody asked the people who lived there. In October ${n(1960)} Nubians in the town of Wadi Halfa marched against the plan. Sudan was ruled by generals then, and they put the town under martial law, which means that soldiers were in charge. Early in ${n(1964)} trains came to take them hundreds of miles away, to a dry plain in the east called Khashm el-Girba.` },
+            { p: `Abdallah al-Hassan was thirteen, at a boarding school. The boys were told to wait there until their own train came. He slipped out anyway, to see his village once more. Most of it was empty. A pack of dogs barked at him from far off. One came running. It was Asad, his uncle's dog, whose name means "lion." He had been left behind.` },
+            { p: `The two of them walked home together and looked into one house after another. There were clothes on the floors, and toys, and shoes, and things from the kitchens. When he had to go back, the dog would not leave him. He had to drive it away. He could still see that, he said, more than fifty years later.` }
+          ]
+        },
+        {
+          heading: 'What you take out of a door',
+          blocks: [
+            { p: `When a train was ready, many people got off again for a last look at home. Some took out the wooden keys of their front doors and carried them away. Then they went to the graves, to pray. People who would leave on a later train stood beside the track and called to the ones who were going: "Have a peaceful journey."` },
+            { p: `In the new place the villages kept their old names. A number was added to each one.` },
+            { p: `For some years afterward the tops of the minarets and the palm trees stood out above the water. Then they fell.` },
+            { p: `The dam did a great deal of good. It held back floods, carried Egypt through dry years and brought electric light to villages that had never had it. Both things are true, and the people who got the light were mostly not the people who lost the houses.` },
+            { p: `One question to carry with you. When an empire moved people to make room for its plans, we call it colonial rule. What should we call it when a new country does the same thing to its own citizens?` }
           ]
         }
       ],
       useThis: {
-        tool: `Migration along imperial channels. <em>The mechanism is that labor demand in the metropole meets a population that already holds a legal right of entry, speaks the language, holds recognized qualifications and can reach the country on an existing route, so the postwar flows track the old imperial map rather than the map of global poverty.</em>`,
-        limit: `The legal category was withdrawn once the movement was politically contested, in Britain by restrictions from 1962 onward, which shows that the right of entry was a policy choice rather than a permanent feature of the imperial relationship.`,
-        comparison: `Against <em>Unit 6</em> on nineteenth-century migration: those flows were driven largely by industrial labor demand, indenture systems and famine, and moved people mostly toward plantations, mines and settler societies. These flows move toward the imperial core itself, which is the reversal worth stating, and both are cases of migration following an existing economic and legal architecture rather than simply following wages.`
+        tool: `Who gains, who pays? Draw two columns for any big plan: a dam, a bank, a village plan. Write names of groups in each one, not just "the country."`,
+        limit: `This is one man's memory of being thirteen, told to a magazine in Sudan. It tells us little about how the decision was made, or about the Nubians of Egypt.`,
+        comparison: `Compare Tanzania in the First & ${n(10)}. There, too, a government moved its own people for the sake of a better future.`
       },
       terms: [
-        ['British Nationality Act 1948', 'The law giving people across the empire and Commonwealth citizenship of the United Kingdom and Colonies with a right of entry.'],
-        ['Windrush', 'The 1948 ship arrival that became the symbol of postwar Caribbean migration to Britain under that right.'],
-        ['Metropole', 'The former imperial home country, which after 1945 became the destination for migration from its own former colonies.'],
-        ['Chain migration', 'The process by which early migrants create family and community networks that channel later arrivals to the same places.'],
-        ['Continuity', 'The historical pattern that persists through a change, here the imperial routes and legal ties that outlived the empires themselves.']
+        ['Aswan High Dam', 'The giant dam on the Nile that Egypt finished in 1970.'],
+        ['Minaret', 'The tower of a mosque, from which people are called to prayer.']
       ]
     }
   ],
 
   closing: {
-    heading: 'Building an Answer That Scores',
-    navLabel: 'Building a comparison',
-    intro: `The first two cards are the displacement comparison the success criteria ask for. Note that both explain the violence through administration and uncertainty rather than through antagonism, which is the analytical move to copy.`,
+    heading: 'Building a Change and a Continuity',
+    navLabel: 'Change and continuity',
+    intro: 'Four short cards on the parts of a good answer. Each one tells you what to look for and leaves the last step to you.',
     pairs: [
       {
-        category: 'Mechanism',
-        title: 'Partition violence was produced by an uncertain line on a compressed timetable',
-        body: `Mountbatten moved British withdrawal forward from June 1948 to August 1947. Cyril Radcliffe, a lawyer who had never been to India, chaired deadlocked boundary commissions with about five weeks and outdated records, and his awards were published on 17 August 1947, two days after independence. A population that does not know which state it will be in, and expects no protection if it guesses wrong, has a rational reason to leave pre-emptively and to fear the neighbors it expects the other side to protect. Add an Indian Army being divided by religion at the same moment, princely states choosing sides, and two governments days old, and displacement estimated at ten to twenty million with deaths estimated from several hundred thousand to around two million follows. Religious antagonism was old; the administrative conditions of 1947 were new, and they explain the scale.`
+        category: 'Before',
+        title: 'Who held the key?',
+        body: `You cannot show a change without a starting point. Name who was in charge of the thing before: a border, a house, a canal, a price. A date helps.`
       },
       {
-        category: 'Comparison',
-        title: 'Two British withdrawals, and the difference is whether a boundary was accepted',
-        body: `In India, partition produced two states that each accepted the Radcliffe Line as a border and organized themselves around it, leaving one unresolved case, Kashmir, which produced war within months and a dispute that continues. In Palestine, the UN plan of November 1947 was accepted by the Jewish Agency and rejected by the Arab Higher Committee and the Arab states, Britain ended the mandate on 14 May 1948 with no agreed successor, Israel declared independence the same day, and five Arab armies entered the fighting. The 1949 outcome was armistice lines rather than agreed borders, no Arab state of Palestine, and roughly 700,000 Palestinian Arabs displaced and not permitted to return. Same imperial power, same instrument, and the presence or absence of an accepted boundary is what separates the outcomes.`
+        category: 'After',
+        title: 'Who holds it now?',
+        body: `Name the new holder, and say how it changed hands: by a vote, a war, a law, a sale. "It changed" is not enough.`
       },
       {
-        category: 'Economy',
-        title: 'State-led development was an answer to an inheritance, not a preference for socialism',
-        body: `A colonial economy came with railways running to a port rather than between cities, foreign-owned banks and shipping, processing done in the metropole, and an education system that had trained clerks. That leaves a government exposed to a commodity price it does not set and needing hard currency for every manufactured import. Hence import substitution: tariffs to create a protected market, state capital because no private sector had enough, and nationalization to capture both the revenue and the political credit. It explains why Nasser after 1956, Nyerere from the 1967 Arusha Declaration, Indira Gandhi's bank nationalization in 1969 and Bandaranaike in Ceylon all did versions of the same thing while agreeing on little else. Assess by naming your measure: Tanzania's output fell while its literacy and health indicators rose.`
+        category: 'Still',
+        title: 'What kept going?',
+        body: `Look for the thing that nobody announced: the same crop, the same road, the same people with little say. Then write one sentence with the word <i>still</i>.`
       },
       {
-        category: 'Continuity',
-        title: 'Empire ended as a territory and continued as a route',
-        body: `The British Nationality Act of 1948 made people across the empire and Commonwealth citizens of the United Kingdom and Colonies with a right of entry, at the moment postwar Britain was short of workers and the new National Health Service was recruiting nurses in the Caribbean. Algerians held a comparable position in relation to France, since Algeria was administered as part of France. Colonial schooling had already taught the language, colonial qualifications were recognized, and the shipping lines already ran. That is why the flows track the imperial map rather than the map of world poverty, and why Britain's later restrictions from 1962 are part of the same story. In a continuity-and-change question, formal empire is the change and these routes are the continuity.`
+        category: 'Because',
+        title: 'Why did that part not change?',
+        body: `This is the step that people leave out. Was it too costly, too useful to somebody, or too hard to undo? Give the fact that makes you think so.`
       }
     ]
   }

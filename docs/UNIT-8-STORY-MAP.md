@@ -10,8 +10,8 @@ Concept sentences.
 requires a unit map before a unit's first story and Unit 8 had none.** Under Jeff's standing rule of
 2026-10-12, the parts the 8.1 build depends on (the unit spine, the 8.1 section, the splits between 8.1
 and 8.2, 8.3, 8.5 and 8.6, and the hand-off) go through the 8.1 independent reviewer loop. The 8.2 section goes through
-the 8.2 loop, the 8.3 section through the 8.3 loop, the 8.4 section through the 8.4 loop, and the 8.5 section
-through the 8.5 loop. **The 8.6 to 8.9 sections are proposals for Jeff.** Each topic build starts from this page; if Jeff changes a topic
+the 8.2 loop, the 8.3 section through the 8.3 loop, the 8.4 section through the 8.4 loop, the 8.5 section
+through the 8.5 loop, and the 8.6 section through the 8.6 loop. **The 8.7 to 8.9 sections are proposals for Jeff.** Each topic build starts from this page; if Jeff changes a topic
 section, that build follows his change.
 
 Drafted from the CED source file, `docs/UNIT-8-DEEP-AUDIT.md` (kept where it agrees with the CED), the
@@ -137,11 +137,18 @@ origins to have profound effects on economic, political, social, and cultural as
 
 ### 8.6 Newly Independent States
 
-- **Story spine (proposal):** new borders made new states, and some moved or divided millions of people;
-  governments took charge of development, and ties to the old rulers did not simply end.
-- **Reasoning move:** Continuity and Change (pp. 141 and 142), answering LOs G and H. Suggested skill 3.D.
+- **Story spine (built 2027-01-01, `docs/TOPIC-8-6-STORY-DRAFT.md`):** when empires left, the keys changed hands: to
+  countries, to houses and to economies. New borders made new states and, in some places, millions of refugees. New
+  governments took charge of the economy. But old ties kept going, in what a country sold, who lent it money, and where its
+  people went to work.
+- **Reasoning move:** Continuity and Change (pp. 141 and 142), answering LOs G and H. Suggested skill 3.D (p. 149).
 - **This topic owns:** KC-6.2.III.A.i, KC-6.2.III.A.ii, KC-6.3.I.C and KC-6.2.III.B, with the Partition of
-  India and the creation of Israel.
+  India and the creation of Israel. All ten of the CED's optional examples appear; Pakistan, Israel, Egypt and Sri Lanka
+  carry the argument.
+- **Bridge only:** how each colony won independence, the Muslim League, and Ghana (8.5); the Non-Aligned Movement (8.2);
+  proxy wars (8.3); land reform in China and Vietnam (8.4); nonviolence, and attacks on civilians as a movement's method (8.7).
+- **Hands to 8.7:** "Governments changed. But inside new countries and old ones, many people still had no say. What do you
+  do about a power that will not listen?"
 
 ### 8.7 Global Resistance to Established Power Structures After 1900
 

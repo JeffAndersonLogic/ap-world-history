@@ -1740,7 +1740,7 @@ function stateLevers(s){
   const t=s.template||{},L=arr(t.levers).slice(0,6),n=Math.max(1,L.length);
   const levers=L.map(l=>{
     const p=Math.max(0,Math.min(1,num(l.pull,1)));
-    return `<div class="bht-sl-lv${l.key?' key':''}"><div class="nm"><b>${esc(l.name)}</b>${l.year?`<em>${esc(l.year)}</em>`:''}</div><div class="slot"><i class="rail"></i><i class="hd" style="top:calc(${Math.round(4+p*96)}*var(--u))"></i><span class="on">${esc(t.onLabel||'On')}</span><span class="off">${esc(t.offLabel||'Off')}</span></div><div class="tx"><span>${esc(t.tookLabel||'Took')}</span><p>${rich(l.took)}</p>${l.from?`<span>${esc(t.fromLabel||'From')}</span><p>${rich(l.from)}</p>`:''}</div></div>`;
+    return `<div class="bht-sl-lv${l.key?' key':''}"><div class="nm"><b>${esc(l.name)}</b>${l.year?`<em>${esc(l.year)}</em>`:''}</div><div class="slot"><i class="track"></i><i class="hd" style="top:calc(${Math.round(4+p*96)}*var(--u))"></i><span class="on">${esc(t.onLabel||'On')}</span><span class="off">${esc(t.offLabel||'Off')}</span></div><div class="tx"><span>${esc(t.tookLabel||'Took')}</span><p>${rich(l.took)}</p>${l.from?`<span>${esc(t.fromLabel||'From')}</span><p>${rich(l.from)}</p>`:''}</div></div>`;
   }).join('');
   const plate=t.plate?`<div class="bht-sl-plate"><i></i><b>${esc(t.plate)}</b><i></i></div>`:'';
   return board('state-levers','dark',pad(head(s)+grow(`<div class="bht-sl">${plate}<div class="bht-sl-row" style="grid-template-columns:repeat(${n},minmax(0,1fr))">${levers}</div></div>`)+foot(s.footer),'tight'));
@@ -2166,6 +2166,68 @@ function twoRoads(s){
   return board('two-roads','dark',pad(head(s)+grow(`<div class="bht-tr"><div class="bht-tr-h"><span></span><span>${esc(H[0]||'They asked')}</span><span>${esc(H[1]||'The empire answered')}</span><span>${esc(H[2]||'How it ended')}</span></div>${arr(t.roads).slice(0,2).map(road).join('')}<div class="bht-tr-o"><b>${rich(O.label)}</b>${arr(O.items).slice(0,3).map(x=>`<div><b>${esc(x.name)}</b><p>${rich(x.text)}</p></div>`).join('')}</div></div>`)+foot(s.footer),'tight'));
 }
 
+/* ── round 26: who holds the keys (Topic 8.6, 2027-01-01) ─────────────────
+   Six shapes for what changes hands when an empire leaves, and what does not.
+   Gold is a key or a new holder, green is what kept going, red is a loss or an
+   objection. A word or a mark always says it too. */
+
+/* The key itself, drawn. house: a door key. wood: a long wooden key with pegs,
+   the kind that fits a Nubian door lock. */
+function keyArt(kind){
+  return kind==='wood'
+    ?'<svg viewBox="0 0 300 120" aria-hidden="true"><path class="w" d="M14 62c0-14 10-20 24-20h226c12 0 22 6 22 18s-10 18-22 18H38C24 78 14 74 14 62z"></path><path class="p" d="M206 42V18M228 42V18M250 42V18M272 44V22"></path><circle class="h" cx="36" cy="60" r="7"></circle></svg>'
+    :'<svg viewBox="0 0 300 120" aria-hidden="true"><path class="k" d="M62 18a42 42 0 1 0 40 54h120v26h18V72h14v18h18V72h14V50H102A42 42 0 0 0 62 18zm0 24a18 18 0 1 1 0 36 18 18 0 0 1 0-36z" fill-rule="evenodd"></path></svg>';
+}
+
+/* Key tag: one real key on a luggage tag, with whose it was, where and when;
+   the story in up to three steps; the owner's or a witness's words; and what
+   the key opens now. Use it again each time a key comes back. An optional
+   `visual` puts a picture on the tag in place of the drawn key. */
+function keyTag(s){
+  const t=s.template||{},S=arr(t.steps).slice(0,3);
+  return board('key-tag','dark',pad(head(s)+grow('<div class="bht-kx'+(t.visual?' pic':'')+'"><div class="bht-kx-t"><i class="ho"></i>'+(t.visual?frame(t.visual,'bht-kx-img',{tagPos:'tl'}):keyArt(t.key))+'<b>'+esc(t.whose)+'</b><span>'+esc(t.place)+'</span><em>'+esc(t.when)+'</em></div><div class="bht-kx-s">'+(t.quote?'<blockquote>'+rich(t.quote)+(t.by?'<cite>'+esc(t.by)+'</cite>':'')+'</blockquote>':'')+'<ol>'+S.map(x=>'<li>'+rich(x)+'</li>').join('')+'</ol></div></div><div class="bht-kx-o"><span>'+esc(t.opensLabel||'What does it open now?')+'</span><p>'+rich(t.opens)+'</p></div>')+foot(s.footer),'tight'));
+}
+
+/* Line days: a strip of calendar pages. gap: true marks the days when people
+   did not know; they are hatched, and a bracket over them says so. */
+function lineDays(s){
+  const t=s.template||{},D=arr(t.days).slice(0,6);
+  const from=D.findIndex(d=>d.gap),count=D.filter(d=>d.gap).length;
+  const cols='grid-template-columns:repeat('+Math.max(1,D.length)+',minmax(0,1fr))';
+  return board('line-days','dark',pad(head(s)+grow('<div class="bht-ldy" style="'+cols+'">'+(count?'<div class="br" style="grid-column:'+(from+1)+'/span '+count+'"><b>'+esc(t.gapLabel)+'</b></div>':'')+D.map((d,i)=>'<div class="dy'+(d.gap?' gp':'')+(d.key?' ky':'')+'" style="grid-column:'+(i+1)+'"><div class="pg"><span>'+esc(d.month)+'</span><b>'+esc(d.day)+'</b></div><p>'+rich(d.text)+'</p></div>').join('')+'</div>'+(arr(t.notes).length?'<div class="bht-ldy-n">'+arr(t.notes).slice(0,3).map(n=>'<p>'+rich(n)+'</p>').join('')+'</div>':''))+foot(s.footer),'tight'));
+}
+
+/* Share bars: up to four bars cut into shares of one hundred, so a claim about
+   who had what can be checked by eye. tone a, b or c; each part is named. */
+function shareBars(s){
+  const t=s.template||{},R=arr(t.rows).slice(0,4);
+  return board('share-bars','dark',pad(head(s)+grow('<div class="bht-shb">'+R.map(r=>'<div class="rw"><div class="lb"><b>'+esc(r.label)+'</b><span>'+esc(r.when)+'</span></div><div><div class="ba">'+arr(r.parts).map(p=>'<div class="'+esc(p.tone||'a')+'" style="flex:'+num(p.share,1)+' 1 0">'+(p.name?'<b>'+esc(p.name)+'</b><span>'+esc(p.text)+'</span>':'')+'</div>').join('')+'</div>'+(r.note?'<p>'+rich(r.note)+'</p>':'')+'</div></div>').join('')+'</div>')+foot(s.footer),'tight'));
+}
+
+/* Both ways: one new border and the people who crossed it in both directions,
+   with what is known about how many. */
+function bothWays(s){
+  const t=s.template||{},L=t.left||{},R=t.right||{};
+  const row=f=>'<div class="ar '+(f.dir==='left'?'l':'r')+'"><b>'+esc(f.who)+'</b><span>'+rich(f.text)+'</span></div>';
+  return board('both-ways','dark',pad(head(s)+grow('<div class="bht-bwy"><div class="sd"><b>'+esc(L.name)+'</b><span>'+esc(L.note)+'</span></div><div class="md"><em>'+esc(t.border)+'</em>'+arr(t.flows).slice(0,3).map(row).join('')+'</div><div class="sd"><b>'+esc(R.name)+'</b><span>'+esc(R.note)+'</span></div></div><div class="bht-bwy-c">'+arr(t.counts).slice(0,3).map(c=>'<div><b>'+esc(c.number)+'</b><p>'+rich(c.text)+'</p></div>').join('')+'</div>')+foot(s.footer),'tight'));
+}
+
+/* Argument test: one writer's claim at the top, and up to three facts held up
+   against it, each stamped supports, modifies or refutes, with a because. */
+function argumentTest(s){
+  const t=s.template||{},W={supports:['Supports','&#10003;'],modifies:['Modifies','&#8644;'],refutes:['Refutes','&#10007;']};
+  return board('argument-test','dark',pad(head(s)+grow('<div class="bht-atx-q"><p>'+rich(t.claim)+'</p><cite>'+esc(t.by)+'</cite></div><div class="bht-atx" style="grid-template-columns:repeat('+Math.max(1,arr(t.cards).length)+',minmax(0,1fr))">'+arr(t.cards).slice(0,3).map(c=>{const w=W[c.verdict]||W.modifies;return '<div class="cd '+esc(c.verdict)+'"><div class="st"><i>'+w[1]+'</i>'+w[0]+'</div><b>'+esc(c.name)+'</b><p>'+rich(c.fact)+'</p><p class="bc"><span>because</span> '+rich(c.because)+'</p></div>';}).join('')+'</div>')+foot(s.footer),'tight'));
+}
+
+/* Key ring: a retelling slide. Up to four keys on one ring; under each, who
+   held it before, who held it after, and what kept going. */
+function keyRing(s){
+  const t=s.template||{},K=arr(t.keys).slice(0,4),H=arr(t.heads);
+  const cols='grid-template-columns:calc(132*var(--u)) repeat('+Math.max(1,K.length)+',minmax(0,1fr))';
+  const line=(k,i,c)=>'<div class="ln '+c+'" style="'+cols+'"><span>'+esc(H[i])+'</span>'+K.map(x=>'<p>'+rich(x[k])+'</p>').join('')+'</div>';
+  return board('key-ring','dark',pad(head(s)+grow('<div class="bht-krg"><div class="hd" style="'+cols+'"><i class="rg"></i>'+K.map(x=>'<div class="ky">'+keyArt('house')+'<b>'+esc(x.name)+'</b><em>'+esc(x.note)+'</em></div>').join('')+'</div>'+line('before',0,'bf')+line('after',1,'af')+line('kept',2,'kp')+'</div>')+foot(s.footer),'tight'));
+}
+
 const KINDS={
   'focus-lens':focusLens,'causal-fork':causalFork,'convergence':convergence,
   'perspective-bands':perspectiveBands,'scale-ladder':scaleLadder,
@@ -2230,7 +2292,9 @@ const KINDS={
   /* round 20 */
   'no-mans-land':noMansLand,'state-levers':stateLevers,'evidence-xray':evidenceXray,
   'asked-promised':askedPromised,'rewired':rewired,
-  /* round 25, round 24, round 23, round 22, then round 21 */
+  /* round 26, then round 25, round 24, round 23, round 22 and round 21 */
+  'key-tag':keyTag,'line-days':lineDays,'share-bars':shareBars,'both-ways':bothWays,
+  'argument-test':argumentTest,'key-ring':keyRing,
   'ballot':ballot,'asking-ladder':askingLadder,'eight-answers':eightAnswers,
   'fit-test':fitTest,'whose-border':whoseBorder,'two-roads':twoRoads,
   'good-for':goodFor,'one-field':oneField,'number-ladder':numberLadder,
@@ -4170,7 +4234,7 @@ a.bht-lp-mod:hover,a.bht-lp-mod:focus-visible{background:rgba(201,164,106,.16);o
 .bht-sl-lv .nm b{font:800 18u/1.15 'Cinzel',Georgia,serif;color:var(--head)}
 .bht-sl-lv .nm em{font:800 12.5u/1 'Montserrat',Helvetica,sans-serif;font-style:normal;letter-spacing:.1em;color:#101213;background:var(--acc);border-radius:999u;padding:3u 9u}
 .bht-sl-lv .slot{position:relative;width:64u;height:132u}
-.bht-sl-lv .rail{position:absolute;left:26u;top:0;width:12u;height:132u;border-radius:6u;background:#050606;box-shadow:inset 0 2u 4u rgba(0,0,0,.9),0 0 0 2u #3a4042}
+.bht-sl-lv .track{position:absolute;left:26u;top:0;width:12u;height:132u;border-radius:6u;background:#050606;box-shadow:inset 0 2u 4u rgba(0,0,0,.9),0 0 0 2u #3a4042}
 .bht-sl-lv .hd{position:absolute;left:8u;width:48u;height:28u;border-radius:8u;background:linear-gradient(180deg,#f0d49c,#b08a4f);box-shadow:0 4u 8u rgba(0,0,0,.6)}
 .bht-sl-lv.key .hd{background:linear-gradient(180deg,#f4ab98,#c4553c)}
 .bht-sl-lv .slot span{position:absolute;right:-30u;font:800 9.5u/1 'Montserrat',Helvetica,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#7e8789}
@@ -4366,6 +4430,104 @@ a.bht-lp-mod:hover,a.bht-lp-mod:focus-visible{background:rgba(201,164,106,.16);o
 .bht-mg-row p.why{font-size:16u;color:#d8ccb8;font-style:italic}
 .bht-mg-row p.why b{font-style:normal}
 .bht-mg.steps .st:not(.on) .ans{visibility:hidden}
+/* round 26: who holds the keys */
+.bht-key-tag .bht-h,.bht-line-days .bht-h,.bht-share-bars .bht-h,.bht-both-ways .bht-h,.bht-argument-test .bht-h,.bht-key-ring .bht-h{font-size:34u;max-width:none}
+.bht-kx{display:grid;grid-template-columns:372u minmax(0,1fr);gap:44u;align-items:center}
+.bht-kx-t{position:relative;background:#f3ead8;border-radius:14u 14u 8u 8u;padding:56u 26u 22u;text-align:center;box-shadow:0 14u 34u rgba(0,0,0,.5);transform:rotate(-1.8deg)}
+.bht-kx.pic{grid-template-columns:500u minmax(0,1fr);gap:40u}
+.bht-kx.pic{margin-top:10u}
+.bht-kx.pic .bht-kx-t{padding:48u 16u 14u;transform:rotate(-1.2deg)}
+.bht-kx-img{height:280u;border-radius:4u}
+.bht-kx-t .bht-kx-img .bht-ai{margin:0;font-size:16u;padding:5u 10u;background:rgba(16,18,19,.85);color:#f5f0e7}
+.bht-kx-t .ho{position:absolute;left:50%;top:16u;width:24u;height:24u;margin-left:-12u;border-radius:50%;background:#101213;border:4u solid #8c5a2b}
+.bht-kx-t svg{display:block;width:100%;height:auto}
+.bht-kx-t .k{fill:#6b4d1f}
+.bht-kx-t .w{fill:#8a5a2c;stroke:#4d3115;stroke-width:3}
+.bht-kx-t .p{fill:none;stroke:#4d3115;stroke-width:9;stroke-linecap:round}
+.bht-kx-t .h{fill:#f3ead8}
+.bht-slide .bht-kx-t b{display:block;margin-top:14u;font:800 23u/1.2 'Cinzel',Georgia,serif;color:#1f1a14}
+.bht-kx-t span{display:block;margin-top:6u;font:700 18u/1.3 'Montserrat',Helvetica,sans-serif;color:#3a2f22}
+.bht-kx-t em{display:block;margin-top:3u;font:800 18u/1.3 'Montserrat',Helvetica,sans-serif;font-style:normal;color:#6b3d12}
+.bht-kx-s blockquote{border-left:6u solid #c9a46a;padding:2u 0 2u 22u;margin:0 0 20u;font:700 25u/1.42 'Libre Baskerville',Georgia,serif;color:#fffdf7}
+.bht-kx-s blockquote b{color:#e6c78f}
+.bht-kx-s cite{display:block;margin-top:8u;font:700 16u/1.3 'Montserrat',Helvetica,sans-serif;font-style:normal;color:#c9a46a}
+.bht-kx-s ol{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:11u}
+.bht-kx-s li{font-size:22u;line-height:1.4;color:#f0e7d8;padding-left:28u;position:relative}
+.bht-kx-s li:before{content:'';position:absolute;left:2u;top:10u;width:11u;height:11u;border-radius:50%;background:#c9a46a}
+.bht-kx-o{margin-top:26u;display:grid;grid-template-columns:auto minmax(0,1fr);gap:24u;align-items:center;border:2.5u dashed #c9a46a;border-radius:8u;padding:13u 22u}
+.bht-kx-o span{font:800 17u/1.25 'Montserrat',Helvetica,sans-serif;color:#e6c78f}
+.bht-kx-o p{font-size:21u;line-height:1.38;color:#fffdf7}
+.bht-ldy{display:grid;gap:0 14u}
+.bht-ldy .br{grid-row:1;border:4u solid #f29c86;border-bottom:0;height:34u;margin-bottom:12u;position:relative;text-align:center}
+.bht-slide .bht-ldy .br b{position:relative;top:-15u;display:inline-block;background:#101213;padding:0 14u;font:800 19u/1.3 'Montserrat',Helvetica,sans-serif;color:#f6b9a8}
+.bht-ldy .dy{grid-row:2}
+.bht-ldy .pg{background:#f3ead8;border-radius:7u;overflow:hidden;text-align:center;box-shadow:0 8u 22u rgba(0,0,0,.45)}
+.bht-ldy .pg span{display:block;background:#8d2412;color:#fff;font:800 16u/1.2 'Montserrat',Helvetica,sans-serif;padding:7u 4u}
+.bht-slide .bht-ldy .pg b{display:block;font:800 66u/1 'Cinzel',Georgia,serif;padding:17u 0 15u;color:#1f1a14}
+.bht-ldy .gp .pg{background:repeating-linear-gradient(135deg,#f3ead8 0 12u,#dcc9b2 12u 20u)}
+.bht-ldy .ky .pg{outline:5u solid #c9a46a;outline-offset:4u}
+.bht-ldy p{margin-top:16u;font-size:19u;line-height:1.38;color:#f0e7d8;text-align:center}
+.bht-ldy-n{display:flex;gap:30u;margin-top:28u}
+.bht-ldy-n p{flex:1;border-left:5u solid #c9a46a;padding-left:16u;font-size:19.5u;line-height:1.42;color:#f0e7d8}
+.bht-shb{display:flex;flex-direction:column;gap:22u}
+.bht-shb .rw{display:grid;grid-template-columns:206u minmax(0,1fr);gap:24u;align-items:start}
+.bht-slide .bht-shb .lb b{display:block;font:800 21u/1.2 'Montserrat',Helvetica,sans-serif;color:#fffdf7}
+.bht-shb .lb{padding-top:8u}
+.bht-shb .lb span{display:block;margin-top:4u;font:700 16.5u/1.3 'Montserrat',Helvetica,sans-serif;color:#c9a46a}
+.bht-shb .ba{display:flex;height:74u;border:2u solid #f3ead8;border-radius:5u;overflow:hidden}
+.bht-shb .ba>div{min-width:0;display:flex;flex-direction:column;justify-content:center;padding:0 14u;border-right:3u solid #f3ead8}
+.bht-shb .ba>div:last-child{border-right:0}
+.bht-shb .ba .a{background:#24506b}.bht-shb .ba .b{background:#3c5a35}
+.bht-shb .ba .c{background:repeating-linear-gradient(135deg,#5b4a2c 0 9u,#6d5a38 9u 18u)}
+.bht-slide .bht-shb .ba b{font:800 19u/1.2 'Montserrat',Helvetica,sans-serif;color:#fff}
+.bht-shb .ba span{font:700 16.5u/1.25 'Montserrat',Helvetica,sans-serif;color:#f3ead8}
+.bht-shb .rw p{margin-top:8u;font-size:18.5u;line-height:1.4;color:#f0e7d8}
+.bht-bwy{display:grid;grid-template-columns:210u minmax(0,1fr) 210u;gap:20u;align-items:stretch}
+.bht-bwy .sd{background:#f3ead8;border-radius:8u;display:flex;flex-direction:column;justify-content:center;text-align:center;padding:16u 14u}
+.bht-slide .bht-bwy .sd b{font:800 29u/1.15 'Cinzel',Georgia,serif;color:#1f1a14}
+.bht-bwy .sd span{margin-top:8u;font-size:17u;line-height:1.35;color:#3a2f22}
+.bht-bwy .md{position:relative;display:flex;flex-direction:column;gap:13u;padding-bottom:4u}
+.bht-bwy .md:before{content:'';position:absolute;left:50%;top:30u;bottom:0;border-left:4u dashed #f29c86}
+.bht-bwy .md em{align-self:center;position:relative;font:800 17u/1.3 'Montserrat',Helvetica,sans-serif;font-style:normal;color:#f6b9a8;background:#101213;padding:2u 12u}
+.bht-bwy .ar{position:relative;padding:14u 62u 15u 24u;color:#fff}
+.bht-bwy .ar.r{background:#3c5a35;clip-path:polygon(0 0,calc(100% - 44u) 0,100% 50%,calc(100% - 44u) 100%,0 100%)}
+.bht-bwy .ar.l{background:#7a4a1c;padding:14u 24u 15u 62u;clip-path:polygon(44u 0,100% 0,100% 100%,44u 100%,0 50%)}
+.bht-slide .bht-bwy .ar b{display:block;font:800 22u/1.2 'Montserrat',Helvetica,sans-serif;color:#fff}
+.bht-bwy .ar span{display:block;margin-top:3u;font-size:18.5u;line-height:1.36;color:#fff}
+.bht-slide .bht-bwy .ar span b{display:inline;font:inherit;font-weight:700}
+.bht-bwy-c{display:flex;gap:26u;margin-top:24u}
+.bht-bwy-c>div{flex:1;border-top:4u solid #c9a46a;padding-top:11u}
+.bht-slide .bht-bwy-c>div>b{display:block;font:800 31u/1.15 'Cinzel',Georgia,serif;color:#e6c78f}
+.bht-bwy-c p{margin-top:5u;font-size:18.5u;line-height:1.4;color:#f0e7d8}
+.bht-atx-q{background:#f3ead8;border-radius:7u;padding:18u 26u 17u}
+.bht-atx-q p{font:700 25u/1.42 'Libre Baskerville',Georgia,serif;color:#1f1a14}
+.bht-atx-q p b{color:#6b3d12}
+.bht-atx-q cite{display:block;margin-top:8u;font:700 16.5u/1.3 'Montserrat',Helvetica,sans-serif;font-style:normal;color:#5b4326}
+.bht-atx{display:grid;gap:18u;margin-top:24u}
+.bht-atx .cd{background:#1b2024;border-radius:8u;padding:0 20u 18u;border-top:7u solid #c9a46a}
+.bht-atx .cd.supports{border-color:#8fb585}.bht-atx .cd.refutes{border-color:#f29c86}
+.bht-atx .st{display:inline-flex;align-items:center;gap:9u;margin:15u 0 12u;padding:6u 15u 7u;border-radius:4u;font:800 19u/1 'Montserrat',Helvetica,sans-serif;background:#e6c78f;color:#2b1f0c;transform:rotate(-1.5deg)}
+.bht-atx .supports .st{background:#b9d6b0;color:#14260f}.bht-atx .refutes .st{background:#f6b9a8;color:#3d0d04}
+.bht-atx .st i{font-style:normal;font-size:22u}
+.bht-slide .bht-atx .cd>b{display:block;font:800 21u/1.2 'Montserrat',Helvetica,sans-serif;color:#fffdf7}
+.bht-atx .cd p{margin-top:7u;font-size:19u;line-height:1.42;color:#f0e7d8}
+.bht-atx .cd .bc{border-top:1.5u solid #4a4335;margin-top:12u;padding-top:10u;color:#fffdf7}
+.bht-atx .cd .bc span{font:800 15.5u/1 'Montserrat',Helvetica,sans-serif;letter-spacing:.06em;color:#c9a46a}
+.bht-krg{display:flex;flex-direction:column}
+.bht-krg .hd,.bht-krg .ln{display:grid;gap:0 16u}
+.bht-krg .hd{position:relative;padding-top:30u}
+.bht-krg .hd .rg{grid-column:1}
+.bht-krg .hd:before{content:'';position:absolute;left:150u;right:20u;top:6u;height:40u;border:6u solid #c9a46a;border-bottom:0;border-radius:26u 26u 0 0}
+.bht-krg .ky{position:relative;text-align:center;padding:4u 4u 12u}
+.bht-krg .ky svg{display:block;width:118u;height:auto;margin:0 auto 8u}
+.bht-krg .ky .k{fill:#e6c78f}
+.bht-slide .bht-krg .ky b{display:block;font:800 21u/1.18 'Cinzel',Georgia,serif;color:#fffdf7}
+.bht-krg .ky em{display:block;margin-top:3u;font:700 15.5u/1.3 'Montserrat',Helvetica,sans-serif;font-style:normal;color:#c9a46a}
+.bht-krg .ln{padding:10u 0 11u 12u;border-top:2u solid #4a4335;align-items:center}
+.bht-krg .ln>span{font:800 17u/1.25 'Montserrat',Helvetica,sans-serif;color:#e6c78f}
+.bht-krg .ln p{font-size:18u;line-height:1.36;color:#f0e7d8}
+.bht-krg .kp{background:#22331f;border-top:3u solid #8fb585;border-radius:0 0 7u 7u}
+.bht-krg .kp>span{color:#cfe4c8}
 /* round 25: a question put to a people */
 .bht-ballot .bht-h,.bht-asking-ladder .bht-h,.bht-eight-answers .bht-h,.bht-fit-test .bht-h,.bht-whose-border .bht-h,.bht-two-roads .bht-h{font-size:34u;max-width:none}
 .bht-bv{display:grid;grid-template-columns:380u minmax(0,1fr);gap:38u;align-items:center}
